@@ -4,6 +4,12 @@
 * Add new [@hht233](https://github.com/heht24-cyber) schemes from [fmm-oblique-records](https://github.com/heht24-cyber/fmm-oblique-records);
 * Add new [@gsidebottom](https://github.com/gsidebottom) schemes from [mat_mul](https://github.com/gsidebottom/mat_mul);
 
+### Additions reducing
+* `2x4x15`: discovered [scheme](../schemes/results/addition_reduced_ZT/2x4x15_m96_cr308_cn831_ZT_reduced.json) with `96` multiplications and `308` additions;
+* `2x5x11`: discovered [scheme](../schemes/results/addition_reduced_ZT/2x5x11_m87_cr308_cn726_ZT_reduced.json) with `87` multiplications and `308` additions;
+* `4x6x10`: discovered [scheme](../schemes/results/addition_reduced_ZT/4x6x10_m175_cr595_cn2144_ZT_reduced.json) with `175` multiplications and `595` additions;
+* `4x7x9`: discovered [scheme](../schemes/results/addition_reduced_ZT/4x7x9_m187_cr678_cn1936_ZT_reduced.json) with `187` multiplications and `678` additions;
+
 
 ## 16/11/2026
 * Add new [@khoruzhii](https://github.com/khoruzhii) schemes from [lita](https://github.com/khoruzhii/lita);

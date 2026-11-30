@@ -3454,6 +3454,15 @@
           "buds_count": {"u": 37, "v": 0, "w": 0},
           "source": "schemes/results/addition_reduced_ZT/2x4x15_m96_cr328_cn779_ZT_reduced.json",
           "path": "schemes/status/ZT/2x4x15_m96_ZT_v4.json"
+        },
+        {
+          "rank": 96,
+          "omega": 2.860170901610032,
+          "complexity": 831,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 43, "v": 0, "w": 0},
+          "source": "schemes/results/addition_reduced_ZT/2x4x15_m96_cr308_cn831_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x4x15_m96_ZT_v7.json"
         }
       ]
     }
@@ -4270,6 +4279,15 @@
           "buds_count": {"u": 16, "v": 0, "w": 0},
           "source": "schemes/known/stapleton/additions_reduced_ZT/2x5x11_m87_cr314_cn640_ZT_reduced.json",
           "path": "schemes/status/ZT/2x5x11_m87_ZT_v3.json"
+        },
+        {
+          "rank": 87,
+          "omega": 2.850288335095542,
+          "complexity": 726,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 16, "v": 1, "w": 2},
+          "source": "schemes/results/addition_reduced_ZT/2x5x11_m87_cr308_cn726_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x5x11_m87_ZT_v4.json"
         },
         {
           "rank": 88,
@@ -17600,13 +17618,13 @@
   "3x12x16": {
     "ranks": {
       "Q": 428,
-      "ZT": 432,
-      "Z": 432
+      "ZT": 431,
+      "Z": 431
     },
     "omegas": {
       "Q": 2.85982720197588,
-      "ZT": 2.864217810108513,
-      "Z": 2.864217810108513
+      "ZT": 2.863123981181719,
+      "Z": 2.863123981181719
     },
     "schemes": {
       "Q": [
@@ -17621,6 +17639,16 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 431,
+          "omega": 2.863123981181719,
+          "complexity": 5798,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 162, "v": 0, "w": 228},
+          "source": "schemes/results/ZT/3x12x16_m431_ZT.json",
+          "path": "schemes/status/ZT/3x12x16_m431_ZT.json",
+          "duplicates": ["schemes/results/ZT/3x12x16_m431_ZT.m"]
+        },
         {
           "rank": 432,
           "omega": 2.864217810108513,
@@ -22833,6 +22861,15 @@
         {
           "rank": 175,
           "omega": 2.827107959216254,
+          "complexity": 2144,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 28, "v": 0, "w": 0},
+          "source": "schemes/results/addition_reduced_ZT/4x6x10_m175_cr595_cn2144_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x6x10_m175_ZT_v3.json"
+        },
+        {
+          "rank": 175,
+          "omega": 2.827107959216254,
           "complexity": 2271,
           "values": [-1, 0, 1],
           "buds_count": {"u": 14, "v": 0, "w": 0},
@@ -23631,6 +23668,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 187,
+          "omega": 2.838145783623152,
+          "complexity": 1936,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 13, "v": 3, "w": 17},
+          "source": "schemes/results/addition_reduced_ZT/4x7x9_m187_cr678_cn1936_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x7x9_m187_ZT_v5.json"
+        },
         {
           "rank": 187,
           "omega": 2.838145783623152,
