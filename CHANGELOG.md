@@ -1,5 +1,9 @@
 # Changelog
 
+## 30/11/2026
+* Add new [@hht233](https://github.com/heht24-cyber) schemes from [fmm-oblique-records](https://github.com/heht24-cyber/fmm-oblique-records);
+
+
 ## 16/11/2026
 * Add new [@khoruzhii](https://github.com/khoruzhii) schemes from [lita](https://github.com/khoruzhii/lita);
 * Add new [@gsidebottom](https://github.com/gsidebottom) schemes from [mat_mul](https://github.com/gsidebottom/mat_mul);
