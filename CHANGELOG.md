@@ -1,5 +1,12 @@
 # Changelog
 
+## 03/12/2026
+### Additions reducing
+* `2x5x10`: discovered [scheme](schemes/results/addition_reduced_ZT/2x5x10_m79_cr325_cn957_ZT_reduced.json) with `79` multiplications and `325` additions;
+* `3x3x9`: discovered [scheme](schemes/results/addition_reduced_ZT/3x3x9_m63_cr240_cn522_ZT_reduced.json) with `63` multiplications and `240` additions;
+* `3x3x10`: discovered [scheme](schemes/results/addition_reduced_ZT/3x3x10_m69_cr259_cn620_ZT_reduced.json) with `69` multiplications and `259` additions;
+
+
 ## 02/12/2026
 ### Additions reducing
 * `2x3x11`: discovered [scheme](schemes/results/addition_reduced_ZT/2x3x11_m55_cr135_cn259_ZT_reduced.json) with `55` multiplications and `135` additions;
