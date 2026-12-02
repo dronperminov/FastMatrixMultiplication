@@ -42,7 +42,7 @@ the additions in the factor matrices, `ω` is the exponent of the recursive algo
 |  `2x4x8`   |  51  | `ZT` |   [168](../schemes/known/stapleton/additions_reduced_ZT/2x4x8_m51_cr168_cn415_ZT_reduced.json)    |  415  |   36 / 58 / 74    |   2.836   |     7.00     |
 |  `2x4x9`   |  58  | `ZT` |   [193](../schemes/known/stapleton/additions_reduced_ZT/2x4x9_m58_cr193_cn481_ZT_reduced.json)    |  481  |   35 / 71 / 87    |   2.848   |     7.10     |
 |  `2x4x10`  |  64  | `ZT` |   [207](../schemes/known/stapleton/additions_reduced_ZT/2x4x10_m64_cr207_cn489_ZT_reduced.json)   |  489  |   35 / 78 / 94    |   2.847   |     7.01     |
-|  `2x4x11`  |  70  | `ZT` |   [242](../schemes/known/stapleton/additions_reduced_ZT/2x4x11_m70_cr242_cn677_ZT_reduced.json)   |  677  |  26 / 103 / 113   |   2.847   |     7.74     |
+|  `2x4x11`  |  70  | `ZT` |             [226](../schemes/known/mizar-107/2x4x11_m70_cr226_cn578_ZT_reduced.json)              |  578  |   26 / 90 / 110   |   2.847   |     7.17     |
 |  `2x4x12`  |  77  | `ZT` |             [231](../schemes/known/minimumnz/2x4x12_m77_cr231_cn573_ZT_reduced.json)              |  573  |   36 / 85 / 110   |   2.855   |     6.53     |
 |  `2x4x13`  |  83  | `ZT` |   [272](../schemes/known/stapleton/additions_reduced_ZT/2x4x13_m83_cr272_cn702_ZT_reduced.json)   |  702  |  51 / 101 / 120   |   2.854   |     7.04     |
 |  `2x4x14`  |  90  | `ZT` |       [263](../schemes/results/addition_reduced_ZT/2x4x14_m90_cr263_cn832_ZT_reduced.json)        |  832  |  25 / 104 / 134   |   2.861   |     6.52     |
@@ -52,7 +52,7 @@ the additions in the factor matrices, `ω` is the exponent of the recursive algo
 |  `2x5x6`   |  47  | `ZT` |        [173](../schemes/results/addition_reduced_ZT/2x5x6_m47_cr173_cn431_ZT_reduced.json)        |  431  |   37 / 63 / 73    |   2.821   |     7.79     |
 |  `2x5x7`   |  55  | `ZT` |   [193](../schemes/known/stapleton/additions_reduced_ZT/2x5x7_m55_cr193_cn449_ZT_reduced.json)    |  449  |   38 / 68 / 87    |   2.830   |     7.37     |
 |  `2x5x8`   |  63  | `ZT` |   [234](../schemes/known/stapleton/additions_reduced_ZT/2x5x8_m63_cr234_cn676_ZT_reduced.json)    |  676  |   43 / 91 / 100   |   2.836   |     7.90     |
-|  `2x5x9`   |  72  | `ZT` |   [239](../schemes/known/stapleton/additions_reduced_ZT/2x5x9_m72_cr239_cn550_ZT_reduced.json)    |  550  |   48 / 84 / 107   |   2.851   |     6.87     |
+|  `2x5x9`   |  72  | `ZT` |              [231](../schemes/known/mizar-107/2x5x9_m72_cr231_cn556_ZT_reduced.json)              |  556  |   39 / 84 / 108   |   2.851   |     6.74     |
 |  `2x5x11`  |  87  | `ZT` |             [291](../schemes/known/minimumnz/2x5x11_m87_cr291_cn726_ZT_reduced.json)              |  726  |  46 / 111 / 134   |   2.850   |     7.13     |
 |  `2x5x12`  |  94  | `ZT` |       [309](../schemes/results/addition_reduced_ZT/2x5x12_m94_cr309_cn862_ZT_reduced.json)        |  862  |  37 / 126 / 146   |   2.847   |     7.23     |
 |  `2x6x6`   |  56  | `ZT` |   [214](../schemes/known/stapleton/additions_reduced_ZT/2x6x6_m56_cr214_cn572_ZT_reduced.json)    |  572  |   45 / 80 / 89    |   2.824   |     8.05     |
@@ -83,14 +83,14 @@ the additions in the factor matrices, `ω` is the exponent of the recursive algo
 |  `3x6x8`   | 108  | `ZT` |       [345](../schemes/results/addition_reduced_ZT/3x6x8_m108_cr345_cn796_ZT_reduced.json)        |  796  |  51 / 118 / 176   |   2.826   |     5.63     |
 |  `3x7x7`   | 111  | `ZT` |   [395](../schemes/known/stapleton/additions_reduced_ZT/3x7x7_m111_cr395_cn790_ZT_reduced.json)   |  790  |  90 / 135 / 170   |   2.831   |     6.07     |
 |  `3x7x8`   | 128  | `ZT` |       [411](../schemes/results/addition_reduced_ZT/3x7x8_m128_cr411_cn812_ZT_reduced.json)        |  812  |  68 / 145 / 198   |   2.841   |     5.55     |
-|  `3x8x8`   | 146  | `ZT` |  [501](../schemes/known/stapleton/additions_reduced_ZT/3x8x8_m146_cr501_cn2134_ZT_reduced.json)   | 2134  |  115 / 181 / 205  |   2.844   |     5.83     |
+|  `3x8x8`   | 146  | `ZT` |             [489](../schemes/known/mizar-107/3x8x8_m146_cr489_cn2078_ZT_reduced.json)             | 2078  |  81 / 174 / 234   |   2.844   |     5.70     |
 |  `4x4x4`   |  49  | `ZT` |        [156](../schemes/results/addition_reduced_ZT/4x4x4_m49_cr156_cn474_ZT_reduced.json)        |  474  |   41 / 41 / 74    |   2.807   |     5.73     |
 |  `4x4x5`   |  61  | `ZT` |        [214](../schemes/results/addition_reduced_ZT/4x4x5_m61_cr214_cn573_ZT_reduced.json)        |  573  |   58 / 55 / 101   |   2.814   |     6.09     |
 |  `4x4x6`   |  73  | `ZT` |   [243](../schemes/known/stapleton/additions_reduced_ZT/4x4x6_m73_cr243_cn601_ZT_reduced.json)    |  601  |   58 / 66 / 119   |   2.820   |     5.79     |
 |  `4x4x7`   |  85  | `ZT` |   [281](../schemes/known/stapleton/additions_reduced_ZT/4x4x7_m85_cr281_cn690_ZT_reduced.json)    |  690  |   64 / 80 / 137   |   2.825   |     5.73     |
 |  `4x4x8`   |  96  | `ZT` |        [330](../schemes/results/addition_reduced_ZT/4x4x8_m96_cr330_cn906_ZT_reduced.json)        |  906  |   74 / 98 / 158   |   2.822   |     5.92     |
 |  `4x4x10`  | 115  | `ZT` |  [418](../schemes/known/stapleton/additions_reduced_ZT/4x4x10_m115_cr418_cn1038_ZT_reduced.json)  | 1038  |  91 / 126 / 201   | **2.805** |     6.28     |
-|  `4x5x5`   |  76  | `ZT` |        [268](../schemes/results/addition_reduced_ZT/4x5x5_m76_cr268_cn727_ZT_reduced.json)        |  727  |   67 / 78 / 123   |   2.821   |     5.92     |
+|  `4x5x5`   |  76  | `ZT` |              [256](../schemes/known/mizar-107/4x5x5_m76_cr256_cn673_ZT_reduced.json)              |  673  |   64 / 72 / 120   |   2.821   |     5.70     |
 |  `4x5x6`   |  90  | `ZT` |   [313](../schemes/known/stapleton/additions_reduced_ZT/4x5x6_m90_cr313_cn796_ZT_reduced.json)    |  796  |   76 / 89 / 148   |   2.820   |     5.81     |
 |  `4x5x7`   | 104  | `ZT` |  [358](../schemes/known/stapleton/additions_reduced_ZT/4x5x7_m104_cr358_cn1013_ZT_reduced.json)   | 1013  |  82 / 104 / 172   |   2.820   |     5.75     |
 |  `4x5x8`   | 118  | `ZT` |  [413](../schemes/known/stapleton/additions_reduced_ZT/4x5x8_m118_cr413_cn1128_ZT_reduced.json)   | 1128  |  95 / 119 / 199   |   2.820   |     5.81     |
@@ -100,7 +100,7 @@ the additions in the factor matrices, `ω` is the exponent of the recursive algo
 |  `4x6x10`  | 175  | `ZT` |      [595](../schemes/results/addition_reduced_ZT/4x6x10_m175_cr595_cn2144_ZT_reduced.json)       | 2144  |  133 / 174 / 288  |   2.827   |     5.53     |
 |  `4x7x7`   | 144  | `ZT` |  [545](../schemes/known/stapleton/additions_reduced_ZT/4x7x7_m144_cr545_cn1637_ZT_reduced.json)   | 1637  |  131 / 166 / 248  |   2.825   |     6.01     |
 |  `4x7x8`   | 161  | `ZT` |  [603](../schemes/known/stapleton/additions_reduced_ZT/4x7x8_m161_cr603_cn2174_ZT_reduced.json)   | 2174  |  147 / 182 / 274  |   2.817   |     5.96     |
-|  `4x7x9`   | 187  | `ZT` |       [678](../schemes/results/addition_reduced_ZT/4x7x9_m187_cr678_cn1936_ZT_reduced.json)       | 1936  |  180 / 194 / 304  |   2.838   |     5.71     |
+|  `4x7x9`   | 187  | `ZT` |             [657](../schemes/known/mizar-107/4x7x9_m187_cr657_cn1936_ZT_reduced.json)             | 1936  |  160 / 193 / 304  |   2.838   |     5.58     |
 |  `4x8x8`   | 180  | `ZT` |  [707](../schemes/known/stapleton/additions_reduced_ZT/4x8x8_m180_cr707_cn3134_ZT_reduced.json)   | 3134  |  164 / 226 / 317  |   2.809   |     6.20     |
 |  `5x5x5`   |  93  | `ZT` |   [315](../schemes/known/stapleton/additions_reduced_ZT/5x5x5_m93_cr315_cn976_ZT_reduced.json)    |  976  |   82 / 81 / 152   |   2.816   |     5.63     |
 |  `5x5x6`   | 110  | `ZT` |  [381](../schemes/known/stapleton/additions_reduced_ZT/5x5x6_m110_cr381_cn1092_ZT_reduced.json)   | 1092  |  98 / 101 / 182   |   2.814   |     5.69     |

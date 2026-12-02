@@ -98,6 +98,7 @@ This research consolidates and analyzes schemes from several leading sources in 
 | gsidebottom                         | Schemes from [mat_mul](https://github.com/gsidebottom/mat_mul) discovered by [@Greg Sidebottom](https://github.com/gsidebottom)                                                                  |
 | fmm-oblique-records                 | Schemes from [fmm-oblique-records](https://github.com/heht24-cyber/fmm-oblique-records) discovered by [@hht233](https://github.com/heht24-cyber)                                                 |
 | minimumnz                           | Schemes from [FastMatrixMultiplication](https://github.com/minimumnz/FastMatrixMultiplication) fork discovered by [@minimumnz](https://github.com/minimumnz)                                     |
+| mizar-107                           | Schemes from [FastMatrixMultiplication](https://github.com/Mizar-107/FastMatrixMultiplication) fork discovered by [@Mizar-107](https://github.com/Mizar-107)                                     |
 
 
 ## Scheme File Formats

@@ -3023,6 +3023,15 @@
         {
           "rank": 70,
           "omega": 2.846666724945385,
+          "complexity": 578,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 52, "v": 0, "w": 0},
+          "source": "schemes/known/mizar-107/2x4x11_m70_cr226_cn578_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x4x11_m70_ZT_v4.json"
+        },
+        {
+          "rank": 70,
+          "omega": 2.846666724945385,
           "complexity": 599,
           "values": [-1, 0, 1],
           "buds_count": {"u": 52, "v": 0, "w": 0},
@@ -4196,6 +4205,15 @@
           "buds_count": {"u": 15, "v": 0, "w": 4},
           "source": "schemes/known/stapleton/additions_reduced_ZT/2x5x9_m72_cr239_cn550_ZT_reduced.json",
           "path": "schemes/status/ZT/2x5x9_m72_ZT_v4.json"
+        },
+        {
+          "rank": 72,
+          "omega": 2.851231340214997,
+          "complexity": 556,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 25, "v": 0, "w": 4},
+          "source": "schemes/known/mizar-107/2x5x9_m72_cr231_cn556_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x5x9_m72_ZT_v5.json"
         },
         {
           "rank": 73,
@@ -15505,6 +15523,15 @@
         {
           "rank": 146,
           "omega": 2.8437152688084204,
+          "complexity": 2078,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 73, "v": 2, "w": 18},
+          "source": "schemes/known/mizar-107/3x8x8_m146_cr489_cn2078_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x8x8_m146_ZT_v4.json"
+        },
+        {
+          "rank": 146,
+          "omega": 2.8437152688084204,
           "complexity": 2134,
           "values": [-1, 0, 1],
           "buds_count": {"u": 18, "v": 4, "w": 71},
@@ -20192,6 +20219,15 @@
         {
           "rank": 76,
           "omega": 2.8212203884211866,
+          "complexity": 673,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 6, "v": 3, "w": 6},
+          "source": "schemes/known/mizar-107/4x5x5_m76_cr256_cn673_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x5x5_m76_ZT_v8.json"
+        },
+        {
+          "rank": 76,
+          "omega": 2.8212203884211866,
           "complexity": 727,
           "values": [-1, 0, 1],
           "buds_count": {"u": 6, "v": 3, "w": 6},
@@ -23766,6 +23802,15 @@
           "buds_count": {"u": 13, "v": 3, "w": 17},
           "source": "schemes/results/addition_reduced_ZT/4x7x9_m187_cr678_cn1936_ZT_reduced.json",
           "path": "schemes/status/ZT/4x7x9_m187_ZT_v5.json"
+        },
+        {
+          "rank": 187,
+          "omega": 2.838145783623152,
+          "complexity": 1936,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 26, "v": 3, "w": 17},
+          "source": "schemes/known/mizar-107/4x7x9_m187_cr657_cn1936_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x7x9_m187_ZT_v6.json"
         },
         {
           "rank": 187,
