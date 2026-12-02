@@ -1744,6 +1744,15 @@
         {
           "rank": 55,
           "omega": 2.8694487483908255,
+          "complexity": 259,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 48, "v": 0, "w": 0},
+          "source": "schemes/results/addition_reduced_ZT/2x3x11_m55_cr135_cn259_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x3x11_m55_ZT_v12.json"
+        },
+        {
+          "rank": 55,
+          "omega": 2.8694487483908255,
           "complexity": 263,
           "values": [-1, 0, 1],
           "buds_count": {"u": 74, "v": 0, "w": 2},

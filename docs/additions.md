@@ -29,7 +29,7 @@ the additions in the factor matrices, `ω` is the exponent of the recursive algo
 |  `2x3x8`   |  40  | `ZT` |         [96](../schemes/results/addition_reduced_ZT/2x3x8_m40_cr96_cn180_ZT_reduced.json)         |  180  |   12 / 32 / 52    |   2.859   |     5.52     |
 |  `2x3x9`   |  45  | `ZT` |        [107](../schemes/results/addition_reduced_ZT/2x3x9_m45_cr107_cn237_ZT_reduced.json)        |  237  |   11 / 39 / 57    |   2.863   |     5.56     |
 |  `2x3x10`  |  50  | `ZT` |       [122](../schemes/results/addition_reduced_ZT/2x3x10_m50_cr122_cn242_ZT_reduced.json)        |  242  |   16 / 42 / 64    |   2.866   |     5.60     |
-|  `2x3x11`  |  55  | `ZT` |       [136](../schemes/results/addition_reduced_ZT/2x3x11_m55_cr136_cn251_ZT_reduced.json)        |  251  |   18 / 46 / 72    |   2.869   |     5.64     |
+|  `2x3x11`  |  55  | `ZT` |       [135](../schemes/results/addition_reduced_ZT/2x3x11_m55_cr135_cn259_ZT_reduced.json)        |  259  |   18 / 45 / 72    |   2.869   |     5.59     |
 |  `2x3x12`  |  60  | `ZT` |       [138](../schemes/results/addition_reduced_ZT/2x3x12_m60_cr138_cn270_ZT_reduced.json)        |  270  |   12 / 48 / 78    |   2.872   |     5.39     |
 |  `2x3x13`  |  65  | `ZT` |       [157](../schemes/results/addition_reduced_ZT/2x3x13_m65_cr157_cn327_ZT_reduced.json)        |  327  |   19 / 55 / 83    |   2.874   |     5.57     |
 |  `2x3x14`  |  70  | `ZT` |       [162](../schemes/results/addition_reduced_ZT/2x3x14_m70_cr162_cn330_ZT_reduced.json)        |  330  |   12 / 58 / 92    |   2.877   |     5.45     |

@@ -1,5 +1,10 @@
 # Changelog
 
+## 02/12/2026
+### Additions reducing
+* `2x3x11`: discovered [scheme](schemes/results/addition_reduced_ZT/2x3x11_m55_cr135_cn259_ZT_reduced.json) with `55` multiplications and `135` additions;
+
+
 ## 01/12/2026
 * Add new [@minimumnz](https://github.com/minimumnz) schemes from [FastMatrixMultiplication](https://github.com/minimumnz/FastMatrixMultiplication) fork;
 
