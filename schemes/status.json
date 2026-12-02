@@ -23810,7 +23810,8 @@
           "values": [-1, 0, 1],
           "buds_count": {"u": 26, "v": 3, "w": 17},
           "source": "schemes/known/mizar-107/4x7x9_m187_cr657_cn1936_ZT_reduced.json",
-          "path": "schemes/status/ZT/4x7x9_m187_ZT_v6.json"
+          "path": "schemes/status/ZT/4x7x9_m187_ZT_v6.json",
+          "duplicates": ["schemes/results/addition_reduced_ZT/4x7x9_m187_cr655_cn1936_ZT_reduced.json"]
         },
         {
           "rank": 187,
