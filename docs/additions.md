@@ -14,12 +14,12 @@ the additions in the factor matrices, `ω` is the exponent of the recursive algo
 |  `2x2x7`   |  25  | `ZT` |       [39](../schemes/results/addition_reduced_ZT/2x2x7_m25_cr39_fv16_cn74_ZT_reduced.json)       |  74   |    4 / 12 / 23    |   2.898   |     4.37     |
 |  `2x2x8`   |  28  | `ZT` |       [48](../schemes/results/addition_reduced_ZT/2x2x8_m28_cr48_fv20_cn96_ZT_reduced.json)       |  96   |    4 / 16 / 28    |   2.884   |     4.83     |
 |  `2x2x9`   |  32  | `ZT` |         [50](../schemes/results/addition_reduced_ZT/2x2x9_m32_cr50_cn98_ZT_reduced.json)          |  98   |    4 / 16 / 30    |   2.901   |     4.43     |
-|  `2x2x10`  |  35  | `ZT` |        [60](../schemes/results/addition_reduced_ZT/2x2x10_m35_cr60_cn110_ZT_reduced.json)         |  110  |    5 / 20 / 35    |   2.891   |     4.83     |
-|  `2x2x11`  |  39  | `ZT` |        [62](../schemes/results/addition_reduced_ZT/2x2x11_m39_cr62_cn112_ZT_reduced.json)         |  112  |    5 / 20 / 37    |   2.904   |     4.50     |
+|  `2x2x10`  |  35  | `ZT` |        [59](../schemes/results/addition_reduced_ZT/2x2x10_m35_cr59_cn120_ZT_reduced.json)         |  120  |    4 / 20 / 35    |   2.891   |     4.80     |
+|  `2x2x11`  |  39  | `ZT` |        [61](../schemes/results/addition_reduced_ZT/2x2x11_m39_cr61_cn122_ZT_reduced.json)         |  122  |    4 / 20 / 37    |   2.904   |     4.47     |
 |  `2x2x12`  |  42  | `ZT` |        [70](../schemes/results/addition_reduced_ZT/2x2x12_m42_cr70_cn144_ZT_reduced.json)         |  144  |    4 / 24 / 42    |   2.897   |     4.77     |
 |  `2x2x13`  |  46  | `ZT` |        [72](../schemes/results/addition_reduced_ZT/2x2x13_m46_cr72_cn146_ZT_reduced.json)         |  146  |    4 / 24 / 44    |   2.907   |     4.50     |
-|  `2x2x14`  |  49  | `ZT` |        [83](../schemes/results/addition_reduced_ZT/2x2x14_m49_cr83_cn168_ZT_reduced.json)         |  168  |    6 / 28 / 49    |   2.900   |     4.80     |
-|  `2x2x15`  |  53  | `ZT` |        [84](../schemes/results/addition_reduced_ZT/2x2x15_m53_cr84_cn168_ZT_reduced.json)         |  168  |    4 / 28 / 52    |   2.909   |     4.56     |
+|  `2x2x14`  |  49  | `ZT` |        [81](../schemes/results/addition_reduced_ZT/2x2x14_m49_cr81_cn168_ZT_reduced.json)         |  168  |    4 / 28 / 49    |   2.900   |     4.76     |
+|  `2x2x15`  |  53  | `ZT` |        [83](../schemes/results/addition_reduced_ZT/2x2x15_m53_cr83_cn170_ZT_reduced.json)         |  170  |    4 / 28 / 51    |   2.909   |     4.52     |
 |  `2x2x16`  |  56  | `ZT` |        [92](../schemes/results/addition_reduced_ZT/2x2x16_m56_cr92_cn192_ZT_reduced.json)         |  192  |    4 / 32 / 56    |   2.904   |     4.74     |
 |  `2x3x3`   |  15  | `ZT` |         [43](../schemes/results/addition_reduced_ZT/2x3x3_m15_cr43_cn77_ZT_reduced.json)          |  77   |   10 / 13 / 20    |   2.811   |     6.50     |
 |  `2x3x4`   |  20  | `ZT` |       [54](../schemes/results/addition_reduced_ZT/2x3x4_m20_cr54_fv22_cn90_ZT_reduced.json)       |  90   |   12 / 16 / 26    |   2.828   |     6.02     |
