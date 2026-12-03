@@ -28,10 +28,10 @@ the additions in the factor matrices, `ω` is the exponent of the recursive algo
 |  `2x3x7`   |  35  | `ZT` |         [87](../schemes/results/addition_reduced_ZT/2x3x7_m35_cr87_cn165_ZT_reduced.json)         |  165  |   12 / 29 / 46    |   2.854   |     5.68     |
 |  `2x3x8`   |  40  | `ZT` |         [96](../schemes/results/addition_reduced_ZT/2x3x8_m40_cr96_cn180_ZT_reduced.json)         |  180  |   12 / 32 / 52    |   2.859   |     5.52     |
 |  `2x3x9`   |  45  | `ZT` |        [107](../schemes/results/addition_reduced_ZT/2x3x9_m45_cr107_cn237_ZT_reduced.json)        |  237  |   11 / 39 / 57    |   2.863   |     5.56     |
-|  `2x3x10`  |  50  | `ZT` |              [121](../schemes/known/viftode4/2x3x10_m50_cr121_cn248_ZT_reduced.json)              |  248  |   15 / 42 / 64    |   2.866   |     5.57     |
+|  `2x3x10`  |  50  | `ZT` |              [119](../schemes/known/viftode4/2x3x10_m50_cr119_cn242_ZT_reduced.json)              |  242  |   12 / 42 / 65    |   2.866   |     5.54     |
 |  `2x3x11`  |  55  | `ZT` |              [131](../schemes/known/viftode4/2x3x11_m55_cr131_cn259_ZT_reduced.json)              |  259  |   15 / 45 / 71    |   2.869   |     5.50     |
 |  `2x3x12`  |  60  | `ZT` |       [138](../schemes/results/addition_reduced_ZT/2x3x12_m60_cr138_cn270_ZT_reduced.json)        |  270  |   12 / 48 / 78    |   2.872   |     5.39     |
-|  `2x3x13`  |  65  | `ZT` |              [153](../schemes/known/viftode4/2x3x13_m65_cr153_cn327_ZT_reduced.json)              |  327  |   15 / 55 / 83    |   2.874   |     5.50     |
+|  `2x3x13`  |  65  | `ZT` |              [151](../schemes/known/viftode4/2x3x13_m65_cr151_cn319_ZT_reduced.json)              |  319  |   12 / 55 / 84    |   2.874   |     5.47     |
 |  `2x3x14`  |  70  | `ZT` |       [162](../schemes/results/addition_reduced_ZT/2x3x14_m70_cr162_cn330_ZT_reduced.json)        |  330  |   12 / 58 / 92    |   2.877   |     5.45     |
 |  `2x3x15`  |  75  | `ZT` |       [171](../schemes/results/addition_reduced_ZT/2x3x15_m75_cr171_cn395_ZT_reduced.json)        |  395  |   11 / 65 / 95    |   2.878   |     5.44     |
 |  `2x3x16`  |  80  | `ZT` |       [180](../schemes/results/addition_reduced_ZT/2x3x16_m80_cr180_cn360_ZT_reduced.json)        |  360  |   12 / 64 / 104   |   2.880   |     5.33     |
@@ -46,7 +46,7 @@ the additions in the factor matrices, `ω` is the exponent of the recursive algo
 |  `2x4x12`  |  77  | `ZT` |             [231](../schemes/known/minimumnz/2x4x12_m77_cr231_cn573_ZT_reduced.json)              |  573  |   36 / 85 / 110   |   2.855   |     6.53     |
 |  `2x4x13`  |  83  | `ZT` |   [272](../schemes/known/stapleton/additions_reduced_ZT/2x4x13_m83_cr272_cn702_ZT_reduced.json)   |  702  |  51 / 101 / 120   |   2.854   |     7.04     |
 |  `2x4x14`  |  90  | `ZT` |       [263](../schemes/results/addition_reduced_ZT/2x4x14_m90_cr263_cn832_ZT_reduced.json)        |  832  |  25 / 104 / 134   |   2.861   |     6.52     |
-|  `2x4x15`  |  96  | `ZT` |             [294](../schemes/known/minimumnz/2x4x15_m96_cr294_cn831_ZT_reduced.json)              |  831  |  43 / 110 / 141   |   2.860   |     6.68     |
+|  `2x4x15`  |  96  | `ZT` |              [290](../schemes/known/viftode4/2x4x15_m96_cr290_cn736_ZT_reduced.json)              |  736  |  27 / 117 / 146   |   2.860   |     6.77     |
 |  `2x4x16`  | 102  | `ZT` |       [300](../schemes/results/addition_reduced_ZT/2x4x16_m102_cr300_cn830_ZT_reduced.json)       |  830  |  36 / 116 / 148   |   2.860   |     6.55     |
 |  `2x5x5`   |  40  | `ZT` |        [139](../schemes/results/addition_reduced_ZT/2x5x5_m40_cr139_cn295_ZT_reduced.json)        |  295  |   31 / 48 / 60    |   2.829   |     7.23     |
 |  `2x5x6`   |  47  | `ZT` |        [173](../schemes/results/addition_reduced_ZT/2x5x6_m47_cr173_cn431_ZT_reduced.json)        |  431  |   37 / 63 / 73    |   2.821   |     7.79     |
