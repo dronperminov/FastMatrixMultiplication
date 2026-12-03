@@ -99,6 +99,7 @@ This research consolidates and analyzes schemes from several leading sources in 
 | fmm-oblique-records                 | Schemes from [fmm-oblique-records](https://github.com/heht24-cyber/fmm-oblique-records) discovered by [@hht233](https://github.com/heht24-cyber)                                                 |
 | minimumnz                           | Schemes from [FastMatrixMultiplication](https://github.com/minimumnz/FastMatrixMultiplication) fork discovered by [@minimumnz](https://github.com/minimumnz)                                     |
 | mizar-107                           | Schemes from [FastMatrixMultiplication](https://github.com/Mizar-107/FastMatrixMultiplication) fork discovered by [@Mizar-107](https://github.com/Mizar-107)                                     |
+| viftode4                            | Schemes from [FastMatrixMultiplication](https://github.com/viftode4/FastMatrixMultiplication) fork discovered by [@viftode4](https://github.com/viftode4)                                        |
 
 
 ## Scheme File Formats
