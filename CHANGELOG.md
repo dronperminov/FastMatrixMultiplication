@@ -1,5 +1,10 @@
 # Changelog
 
+## 04/12/2026
+### Additions reducing
+* Add new [@viftode4](https://github.com/viftode4) schemes;
+
+
 ## 03/12/2026
 ### Additions reducing
 * `2x5x10`: discovered [scheme](schemes/results/addition_reduced_ZT/2x5x10_m79_cr325_cn957_ZT_reduced.json) with `79` multiplications and `325` additions;

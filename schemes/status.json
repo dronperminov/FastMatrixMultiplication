@@ -4174,6 +4174,15 @@
         {
           "rank": 63,
           "omega": 2.8364510796953697,
+          "complexity": 668,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 15, "v": 0, "w": 0},
+          "source": "schemes/known/viftode4/2x5x8_m63_cr233_cn668_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x5x8_m63_ZT_v5.json"
+        },
+        {
+          "rank": 63,
+          "omega": 2.8364510796953697,
           "complexity": 676,
           "values": [-1, 0, 1],
           "buds_count": {"u": 15, "v": 0, "w": 0},
@@ -4359,6 +4368,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 79,
+          "omega": 2.846440636935662,
+          "complexity": 898,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 2, "v": 0, "w": 0},
+          "source": "schemes/known/viftode4/2x5x10_m79_cr312_cn898_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x5x10_m79_ZT_v2.json"
+        },
         {
           "rank": 79,
           "omega": 2.846440636935662,
@@ -10128,6 +10146,16 @@
           "source": "schemes/results/naive_addition_reduced_ZT/3x3x9_m63_c411_ZT.json",
           "path": "schemes/status/ZT/3x3x9_m63_ZT.json",
           "duplicates": ["schemes/results/naive_addition_reduced_ZT/3x3x9_m63_c411_ZT.m"]
+        },
+        {
+          "rank": 63,
+          "omega": 2.828432811871066,
+          "complexity": 451,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 27, "v": 0, "w": 0},
+          "source": "schemes/known/viftode4/3x3x9_m63_cr221_cn451_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x3x9_m63_ZT_v4.json",
+          "duplicates": ["schemes/results/addition_reduced_ZT/3x3x9_m63_cr218_cn451_ZT_reduced.json"]
         },
         {
           "rank": 63,
@@ -28694,6 +28722,15 @@
         {
           "rank": 127,
           "omega": 2.813778021538398,
+          "complexity": 1277,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 9, "v": 4, "w": 2},
+          "source": "schemes/known/viftode4/5x5x7_m127_cr450_cn1277_ZT_reduced.json",
+          "path": "schemes/status/ZT/5x5x7_m127_ZT_v7.json"
+        },
+        {
+          "rank": 127,
+          "omega": 2.813778021538398,
           "complexity": 1282,
           "values": [-1, 0, 1],
           "buds_count": {"u": 13, "v": 5, "w": 3},
@@ -32876,6 +32913,15 @@
         {
           "rank": 204,
           "omega": 2.8314029635745808,
+          "complexity": 2526,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 21, "v": 2, "w": 8},
+          "source": "schemes/known/viftode4/5x7x8_m204_cr797_cn2526_ZT_reduced.json",
+          "path": "schemes/status/ZT/5x7x8_m204_ZT_v4.json"
+        },
+        {
+          "rank": 204,
+          "omega": 2.8314029635745808,
           "complexity": 2541,
           "values": [-1, 0, 1],
           "buds_count": {"u": 23, "v": 3, "w": 12},
@@ -33439,6 +33485,15 @@
           "buds_count": {"u": 16, "v": 0, "w": 20},
           "source": "schemes/known/tensor/5x8x8_tensor.mpl",
           "path": "schemes/status/ZT/5x8x8_m230_ZT.json"
+        },
+        {
+          "rank": 230,
+          "omega": 2.8282472384365986,
+          "complexity": 2871,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 18, "v": 1, "w": 10},
+          "source": "schemes/known/viftode4/5x8x8_m230_cr913_cn2871_ZT_reduced.json",
+          "path": "schemes/status/ZT/5x8x8_m230_ZT_v6.json"
         },
         {
           "rank": 230,
@@ -36539,6 +36594,15 @@
         {
           "rank": 183,
           "omega": 2.8264144835173233,
+          "complexity": 2137,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 13, "v": 22, "w": 8},
+          "source": "schemes/known/viftode4/6x6x7_m183_cr657_cn2137_ZT_reduced.json",
+          "path": "schemes/status/ZT/6x6x7_m183_ZT_v4.json"
+        },
+        {
+          "rank": 183,
+          "omega": 2.8264144835173233,
           "complexity": 2175,
           "values": [-1, 0, 1],
           "buds_count": {"u": 15, "v": 24, "w": 16},
@@ -37045,6 +37109,15 @@
         {
           "rank": 212,
           "omega": 2.8274009483182905,
+          "complexity": 2482,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 6, "v": 15, "w": 7},
+          "source": "schemes/known/viftode4/6x7x7_m212_cr793_cn2482_ZT_reduced.json",
+          "path": "schemes/status/ZT/6x7x7_m212_ZT_v3.json"
+        },
+        {
+          "rank": 212,
+          "omega": 2.8274009483182905,
           "complexity": 2486,
           "values": [-1, 0, 1],
           "buds_count": {"u": 12, "v": 18, "w": 13},
@@ -37105,6 +37178,15 @@
           "source": "schemes/results/ZT/6x7x8_m238_ZT.json",
           "path": "schemes/status/ZT/6x7x8_m238_ZT.json",
           "duplicates": ["schemes/results/ZT/6x7x8_m238_ZT.m", "schemes/results/addition_reduced_ZT/6x7x8_m238_cr983_cn2644_ZT_reduced.json"]
+        },
+        {
+          "rank": 238,
+          "omega": 2.822158898046272,
+          "complexity": 3013,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 9, "v": 6, "w": 7},
+          "source": "schemes/known/viftode4/6x7x8_m238_cr921_cn3013_ZT_reduced.json",
+          "path": "schemes/status/ZT/6x7x8_m238_ZT_v3.json"
         },
         {
           "rank": 238,
@@ -40775,6 +40857,15 @@
           "source": "schemes/results/ZT/7x7x8_m278_ZT.json",
           "path": "schemes/status/ZT/7x7x8_m278_ZT.json",
           "duplicates": ["schemes/results/ZT/7x7x8_m278_ZT.m", "schemes/results/addition_reduced_ZT/7x7x8_m278_cr1144_cn3229_ZT_reduced.json"]
+        },
+        {
+          "rank": 278,
+          "omega": 2.8273527093670956,
+          "complexity": 3649,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 16, "v": 6, "w": 4},
+          "source": "schemes/known/viftode4/7x7x8_m278_cr1090_cn3649_ZT_reduced.json",
+          "path": "schemes/status/ZT/7x7x8_m278_ZT_v3.json"
         },
         {
           "rank": 278,
