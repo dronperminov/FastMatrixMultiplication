@@ -10198,6 +10198,15 @@
         {
           "rank": 65,
           "omega": 2.8497682801430395,
+          "complexity": 331,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 14, "v": 4, "w": 2},
+          "source": "schemes/known/viftode4/3x3x9_m65_cr202_cn331_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x3x9_m65_ZT_v3.json"
+        },
+        {
+          "rank": 65,
+          "omega": 2.8497682801430395,
           "complexity": 347,
           "values": [-1, 0, 1],
           "buds_count": {"u": 14, "v": 3, "w": 2},
