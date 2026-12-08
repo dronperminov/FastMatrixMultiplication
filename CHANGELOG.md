@@ -3,6 +3,7 @@
 ## 08/12/2026
 ### Additions reducing
 * Add new [@viftode4](https://github.com/viftode4) schemes;
+* `3x3x9`: discovered [scheme](schemes/results/addition_reduced_ZT/3x3x9_m63_cr209_cn414_ZT_reduced.json) with `63` multiplications and `209` additions;
 
 
 ## 04/12/2026
