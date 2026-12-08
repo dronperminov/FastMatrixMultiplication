@@ -1,5 +1,10 @@
 # Changelog
 
+## 08/12/2026
+### Additions reducing
+* Add new [@viftode4](https://github.com/viftode4) schemes;
+
+
 ## 04/12/2026
 ### Additions reducing
 * Add new [@viftode4](https://github.com/viftode4) schemes;

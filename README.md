@@ -6,15 +6,16 @@
 [![arXiv:2512.13365](https://img.shields.io/badge/arXiv-2512.13365-b31b1b.svg)](https://arxiv.org/abs/2512.13365)
 [![arXiv:2511.20317](https://img.shields.io/badge/arXiv-2511.20317-b31b1b.svg)](https://arxiv.org/abs/2511.20317)
 
-A research project investigating fast matrix multiplication algorithms for small matrix formats, from `2x2x2` to `16x16x16`. The primary goal is to discover efficient schemes
-with coefficients restricted to the ternary set `{-1, 0, 1}`, focusing on all tensor shapes satisfying `max(n₁, n₂, n₃) ≤ 16`.
+A research project investigating fast matrix multiplication algorithms for small matrix formats, from `2x2x2` to `16x16x16`. The primary goal is to discover 
+efficient schemes with coefficients restricted to the ternary set `{-1, 0, 1}`, focusing on all tensor shapes satisfying `max(n₁, n₂, n₃) ≤ 16`.
 
 ## Overview
-This repository documents the search for fast matrix multiplication (FMM) schemes using a custom meta flip graph method. The search focuses on schemes that use only the
-coefficients `-1`, `0`, and `1`, denoted as `ZT`. This constraint is significant for practical implementations where computational complexity and hardware efficiency are critical.
+This repository documents the search for fast matrix multiplication (FMM) schemes using a custom meta flip graph method. The search focuses on schemes that 
+use only the coefficients `-1`, `0`, and `1`, denoted as `ZT`. This constraint is significant for practical implementations where computational complexity 
+and hardware efficiency are critical.
 
-Key insight: several known optimal schemes originally found over the rationals (`Q`) or integers (`Z`) have been successfully rediscovered with minimal, ternary
-coefficients. This can lead to more efficient and hardware-friendly implementations.
+Key insight: several known optimal schemes originally found over the rationals (`Q`) or integers (`Z`) have been successfully rediscovered with minimal, 
+ternary coefficients. This can lead to more efficient and hardware-friendly implementations.
 
 ## Latest progress
 
@@ -42,8 +43,8 @@ A comprehensive CPU-based toolkit for discovering fast matrix multiplication alg
 for transforming schemes between dimensions.
 
 ### [ternary_addition_reducer](https://github.com/dronperminov/ternary_addition_reducer): addition reduction tool
-A high-performance tool for optimizing the number of arithmetic additions in fast matrix multiplication algorithms with ternary coefficients. It implements multiple
-heuristic strategies to find near-optimal computation schemes, significantly reducing the additive cost of matrix multiplications schemes.
+A high-performance tool for optimizing the number of arithmetic additions in fast matrix multiplication algorithms with ternary coefficients. It implements 
+multiple heuristic strategies to find near-optimal computation schemes, significantly reducing the additive cost of matrix multiplications schemes.
 
 ### Alternative scheme finding
 This script starts from an existing binary (`Z2`) scheme and discovers new, non-identical schemes for the same dimensions. It works by:
@@ -100,6 +101,25 @@ This research consolidates and analyzes schemes from several leading sources in 
 | minimumnz                           | Schemes from [FastMatrixMultiplication](https://github.com/minimumnz/FastMatrixMultiplication) fork discovered by [@minimumnz](https://github.com/minimumnz)                                     |
 | mizar-107                           | Schemes from [FastMatrixMultiplication](https://github.com/Mizar-107/FastMatrixMultiplication) fork discovered by [@Mizar-107](https://github.com/Mizar-107)                                     |
 | viftode4                            | Schemes from [FastMatrixMultiplication](https://github.com/viftode4/FastMatrixMultiplication) fork discovered by [@viftode4](https://github.com/viftode4)                                        |
+
+
+## Contributing
+
+Found a scheme that beats what is in the catalogue: a lower rank, a better set of coefficients
+(e.g. ternary `{-1, 0, 1}` instead of `Z` or `Q`), or fewer additions? Please **open an issue** and attach your schemes
+(`.json` or any other format supported by `Scheme.load`) instead of sending a pull request.
+
+Why an issue and not a PR? Besides the public files, I also maintain some private ones that have to be updated
+together with the catalogue, so merging a pull request alone would not be enough. I will add your schemes myself.
+Your authorship is kept: the schemes are placed in `schemes/known`, and a corresponding entry with your name
+and a link is added to the [data sources](#analyzed-schemes--data-sources) table above.
+
+Please describe in detail how the result was obtained: which method or tool you used, the key parameters,
+the starting scheme (if any), and the steps you took. It also helps if the issue states:
+* the format `(n₁, n₂, n₃)` and the rank;
+* the coefficient set (`ZT`, `Z`, `Q`);
+* the number of additions, if you reduced it;
+* what exactly is improved compared to the current best known result.
 
 
 ## Scheme File Formats
