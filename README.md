@@ -44,39 +44,23 @@ A comprehensive CPU-based toolkit for discovering fast matrix multiplication alg
 (`{0, 1}`, `{0, 1, 2}`, `{-1, 0, 1}`) and provides tools for rank minimization, complexity optimization, alternative scheme discovery, and meta operations
 for transforming schemes between dimensions.
 
+### [numerical-fast-matmul](https://github.com/dronperminov/numerical-fast-matmul): numerical decomposition search
+An experimental framework for finding low-rank decompositions of matrix multiplication tensors using numerical optimization. It combines gradient-based
+optimization, alternating least squares, coefficient projection, rationalization and sparsity regularization, and randomized restarts. The tool can run a
+single strategy, compare different strategies under identical conditions, or search for decompositions across multiple dimensions and ranks at once,
+automatically saving every valid decomposition found.
+
 ### [ternary_addition_reducer](https://github.com/dronperminov/ternary_addition_reducer): addition reduction tool
-A high-performance tool for optimizing the number of arithmetic additions in fast matrix multiplication algorithms with ternary coefficients. It implements 
-multiple heuristic strategies to find near-optimal computation schemes, significantly reducing the additive cost of matrix multiplications schemes.
+A high-performance tool for optimizing the number of arithmetic additions in fast matrix multiplication algorithms with ternary coefficients. It is based on
+the common subexpression elimination (CSE) approach and implements multiple heuristic strategies to find near-optimal computation schemes, significantly
+reducing the additive cost of matrix multiplication schemes.
 
-### Alternative scheme finding
-This script starts from an existing binary (`Z2`) scheme and discovers new, non-identical schemes for the same dimensions. It works by:
-* Randomly preserving coefficients from the original `U`, `V`, `W` matrices with configurable probabilities;
-* Solving the resulting Brent equations using the CryptoMiniSat SAT solver;
-* Exploring the solution space around known schemes.
+### [linear-expressions-optimization (LEO)](https://github.com/dronperminov/linear-expressions-optimization): advanced addition reduction library
+A C++ library and command-line tool for reducing the number of additions in systems of linear expressions with small integer coefficients, including the
+encoding and decoding matrices of fast matrix multiplication schemes. In addition to CSE, it uses a vector covering solver, which can find solutions with
+fewer additions where CSE-based methods cannot reach them in principle. It also offers multi-round optimization, refinement and post-processing tools,
+making it a stronger alternative to `ternary_addition_reducer`.
 
-```bash
-python find_alternative_schemes.py -i <input_scheme_path> -o <output_dir> [options]
-```
-
-#### Options:
-* `-pu`, `-pv`, `-pw` - probability thresholds for preserving `U`, `V`, `W` coefficients (default: `0.8`)
-* `--max-time` - sat solver timeout in seconds (default: `20`)
-* `-f` - maximum flip iterations for more effective search
-* `-t` - number of sat solver threads
-
-### Ternary coefficient Lifting
-This script lifts binary (`Z2`) schemes to the ternary integer coefficient set (`ZT`, coefficients `{-1, 0, 1}`)
-using OR-Tools SAT solver.
-
-```bash
-python lift_schemes.py -i <input_dir> -o <output_dir> [options]
-```
-
-#### Options:
-* `--max-time` - maximum lifting time per scheme in seconds
-* `--max-solutions` - maximum number of ternary solutions to find
-* `--sort-scheme` - output schemes in "canonical" form
-* `-f` - force re-lifting of existing schemes
 
 ## Analyzed Schemes & Data Sources
 This research consolidates and analyzes schemes from several leading sources in the field:
