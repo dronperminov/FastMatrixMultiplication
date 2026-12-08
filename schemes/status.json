@@ -4174,6 +4174,15 @@
         {
           "rank": 63,
           "omega": 2.8364510796953697,
+          "complexity": 662,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 15, "v": 0, "w": 0},
+          "source": "schemes/results/addition_reduced_ZT/2x5x8_m63_cr230_cn662_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x5x8_m63_ZT_v6.json"
+        },
+        {
+          "rank": 63,
+          "omega": 2.8364510796953697,
           "complexity": 668,
           "values": [-1, 0, 1],
           "buds_count": {"u": 15, "v": 0, "w": 0},
