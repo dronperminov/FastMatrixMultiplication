@@ -1,5 +1,6 @@
 # FastMatrixMultiplication
 
+[![arXiv:2611.31155](https://img.shields.io/badge/arXiv-2611.31155-b31b1b.svg)](https://arxiv.org/abs/2611.31155)
 [![arXiv:2606.02480](https://img.shields.io/badge/arXiv-2606.02480-b31b1b.svg)](https://arxiv.org/abs/2606.02480)
 [![arXiv:2603.02398](https://img.shields.io/badge/arXiv-2603.02398-b31b1b.svg)](https://arxiv.org/abs/2603.02398)
 [![arXiv:2512.21980](https://img.shields.io/badge/arXiv-2512.21980-b31b1b.svg)](https://arxiv.org/abs/2512.21980)
@@ -23,6 +24,7 @@ For a detailed history of discoveries and improvements, see the [CHANGELOG.md](C
 
 ## Publications
 
+* [So Many Ways to Multiply 3×3 Matrices: A Large Dataset of Rank-23 Schemes](https://arxiv.org/abs/2611.31155) (arxiv)
 * [Meta Flip Graph meets Serendipitous Product: new Fast Matrix Multiplication results](https://arxiv.org/abs/2606.02480) (arxiv)
 * [Fast Matrix Multiplication in Small Formats: Discovering New Schemes with an Open-Source Flip Graph Framework](https://arxiv.org/abs/2603.02398) (arxiv)
 * [A 58-Addition, Rank-23 Scheme for General 3x3 Matrix Multiplication](https://arxiv.org/abs/2512.21980) (arxiv)
