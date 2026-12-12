@@ -6,6 +6,18 @@ Add new [@avivorly](https://github.com/avivorly) schemes from [matmul-explicit-s
 
 ### Rank improvement
 * `4x11x14`: found [scheme](schemes/results/Z/4x11x14_m425_Z.json) with `425` multiplications;
+* `5x11x13`: found [scheme](schemes/results/Q/5x11x13_m497_Q.json) with `497` multiplications;
+* `5x11x14`: found [scheme](schemes/results/Q/5x11x14_m531_Q.json) with `531` multiplications;
+* `5x11x15`: found [scheme](schemes/results/Q/5x11x15_m573_Q.json) with `573` multiplications;
+* `5x12x13`: found [scheme](schemes/results/Q/5x12x13_m534_Q.json) with `534` multiplications;
+* `5x12x14`: found [scheme](schemes/results/Q/5x12x14_m571_Q.json) with `571` multiplications;
+* `5x12x16`: found [scheme](schemes/results/Z/5x12x16_m654_Z.json) with `654` multiplications;
+* `5x13x13`: found [scheme](schemes/results/Q/5x13x13_m584_Q.json) with `584` multiplications;
+* `5x13x14`: found [scheme](schemes/results/Q/5x13x14_m625_Q.json) with `625` multiplications;
+* `5x13x16`: found [scheme](schemes/results/Q/5x13x16_m712_Q.json) with `712` multiplications;
+* `5x14x14`: found [scheme](schemes/results/Z/5x14x14_m669_Z.json) with `669` multiplications;
+* `5x14x15`: found [scheme](schemes/results/Q/5x14x15_m719_Q.json) with `719` multiplications;
+* `5x14x16`: found [scheme](schemes/results/Q/5x14x16_m759_Q.json) with `759` multiplications;
 * `8x13x14`: found [scheme](schemes/results/Q/8x13x14_m937_Q.json) with `937` multiplications;
 * `9x10x14`: found [scheme](schemes/results/Q/9x10x14_m802_Q.json) with `802` multiplications;
 * `9x14x16`: found [scheme](schemes/results/Q/9x14x16_m1248_Q.json) with `1248` multiplications;
