@@ -23,7 +23,8 @@
 * `9x10x14`: found [scheme](schemes/results/Q/9x10x14_m802_Q.json) with `802` multiplications;
 * `9x14x16`: found [scheme](schemes/results/Q/9x14x16_m1248_Q.json) with `1248` multiplications;
 * `10x11x12`: found [scheme](schemes/results/Q/10x11x12_m844_Q.json) with `844` multiplications;
-* `14x14x16`: found [scheme](schemes/results/Q/14x14x16_m1873_Q.json) with `1873` multiplications;
+* `11x13x14`: found [scheme](schemes/results/Q/11x13x14_m1268_Q.json) with `1268` multiplications;
+* `14x14x16`: found [scheme](schemes/results/Q/14x14x16_m1866_Q.json) with `1866` multiplications;
 * `14x15x16`: found [scheme](schemes/results/Q/14x15x16_m2010_Q.json) with `2010` multiplications;
 
 ### Ternary coefficient rediscovery (`ZT`)
