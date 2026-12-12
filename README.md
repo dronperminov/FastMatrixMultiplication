@@ -87,6 +87,7 @@ This research consolidates and analyzes schemes from several leading sources in 
 | minimumnz                           | Schemes from [FastMatrixMultiplication](https://github.com/minimumnz/FastMatrixMultiplication) fork discovered by [@minimumnz](https://github.com/minimumnz)                                     |
 | mizar-107                           | Schemes from [FastMatrixMultiplication](https://github.com/Mizar-107/FastMatrixMultiplication) fork discovered by [@Mizar-107](https://github.com/Mizar-107)                                     |
 | viftode4                            | Schemes from [FastMatrixMultiplication](https://github.com/viftode4/FastMatrixMultiplication) fork discovered by [@viftode4](https://github.com/viftode4)                                        |
+| aviv-stack                          | Schemes from [matmul-explicit-schemes](https://github.com/aviv-stack/matmul-explicit-schemes) discovered by [@aviv-stack](https://github.com/aviv-stack)                                         |
 
 
 ## Contributing

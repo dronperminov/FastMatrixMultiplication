@@ -1,5 +1,9 @@
 # Changelog
 
+## 12/12/2026
+Add new [@aviv-stack](https://github.com/aviv-stack) schemes from [matmul-explicit-schemes](https://github.com/aviv-stack/matmul-explicit-schemes);
+
+
 ## 08/12/2026
 ### Additions reducing
 * Add new [@viftode4](https://github.com/viftode4) schemes;
