@@ -2,6 +2,7 @@
 
 ## 12/12/2026
 Add new [@aviv-stack](https://github.com/aviv-stack) schemes from [matmul-explicit-schemes](https://github.com/aviv-stack/matmul-explicit-schemes);
+Add new [@avivorly](https://github.com/avivorly) schemes from [matmul-explicit-schemes](https://github.com/avivorly/matmul-explicit-schemes);
 
 
 ## 08/12/2026
@@ -28,7 +29,7 @@ Add new [@aviv-stack](https://github.com/aviv-stack) schemes from [matmul-explic
 ## 02/12/2026
 ### Additions reducing
 * `2x3x11`: discovered [scheme](schemes/results/addition_reduced_ZT/2x3x11_m55_cr135_cn259_ZT_reduced.json) with `55` multiplications and `135` additions;
-* `4x7x9`: discovered [scheme](schemes/results/addition_reduced_ZT/4x7x9_m187_cr655_cn1936_ZT_reduced.json) with `187` multiplications` and `655` additions;
+* `4x7x9`: discovered [scheme](schemes/results/addition_reduced_ZT/4x7x9_m187_cr655_cn1936_ZT_reduced.json) with `187` multiplications and `655` additions;
 * Add new [@Mizar-107](https://github.com/Mizar-107) schemes from [FastMatrixMultiplication](https://github.com/Mizar-107/FastMatrixMultiplication) fork;
 
 
