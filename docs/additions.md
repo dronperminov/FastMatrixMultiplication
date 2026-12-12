@@ -52,12 +52,10 @@ the additions in the factor matrices, `ω` is the exponent of the recursive algo
 |  `2x5x6`   |  47  | `ZT` |        [173](../schemes/results/addition_reduced_ZT/2x5x6_m47_cr173_cn431_ZT_reduced.json)        |  431  |   37 / 63 / 73    |   2.821   |     7.79     |
 |  `2x5x7`   |  55  | `ZT` |   [193](../schemes/known/stapleton/additions_reduced_ZT/2x5x7_m55_cr193_cn449_ZT_reduced.json)    |  449  |   38 / 68 / 87    |   2.830   |     7.37     |
 |  `2x5x8`   |  63  | `ZT` |        [230](../schemes/results/addition_reduced_ZT/2x5x8_m63_cr230_cn662_ZT_reduced.json)        |  662  |   43 / 88 / 99    |   2.836   |     7.74     |
-|  `2x5x9`   |  72  | `ZT` |              [231](../schemes/known/mizar-107/2x5x9_m72_cr231_cn556_ZT_reduced.json)              |  556  |   39 / 84 / 108   |   2.851   |     6.74     |
 |  `2x5x10`  |  79  | `ZT` |              [312](../schemes/known/viftode4/2x5x10_m79_cr312_cn898_ZT_reduced.json)              |  898  |  63 / 121 / 128   |   2.846   |     8.25     |
 |  `2x5x11`  |  87  | `ZT` |             [291](../schemes/known/minimumnz/2x5x11_m87_cr291_cn726_ZT_reduced.json)              |  726  |  46 / 111 / 134   |   2.850   |     7.13     |
 |  `2x5x12`  |  94  | `ZT` |       [309](../schemes/results/addition_reduced_ZT/2x5x12_m94_cr309_cn862_ZT_reduced.json)        |  862  |  37 / 126 / 146   |   2.847   |     7.23     |
 |  `2x6x6`   |  56  | `ZT` |   [214](../schemes/known/stapleton/additions_reduced_ZT/2x6x6_m56_cr214_cn572_ZT_reduced.json)    |  572  |   45 / 80 / 89    |   2.824   |     8.05     |
-|  `2x6x7`   |  66  | `ZT` |   [257](../schemes/known/stapleton/additions_reduced_ZT/2x6x7_m66_cr257_cn729_ZT_reduced.json)    |  729  |  51 / 102 / 104   |   2.837   |     8.19     |
 |  `2x6x8`   |  75  | `ZT` |   [308](../schemes/known/stapleton/additions_reduced_ZT/2x6x8_m75_cr308_cn942_ZT_reduced.json)    |  942  |  59 / 127 / 122   |   2.838   |     8.71     |
 |  `2x6x9`   |  86  | `ZT` |   [281](../schemes/known/stapleton/additions_reduced_ZT/2x6x9_m86_cr281_cn590_ZT_reduced.json)    |  590  |  40 / 108 / 133   |   2.854   |     6.87     |
 |  `2x6x10`  |  94  | `ZT` |       [312](../schemes/results/addition_reduced_ZT/2x6x10_m94_cr312_cn866_ZT_reduced.json)        |  866  |  38 / 126 / 148   |   2.847   |     7.17     |

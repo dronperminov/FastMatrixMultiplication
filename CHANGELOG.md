@@ -1,8 +1,9 @@
 # Changelog
 
 ## 12/12/2026
-Add new [@aviv-stack](https://github.com/aviv-stack) schemes from [matmul-explicit-schemes](https://github.com/aviv-stack/matmul-explicit-schemes);
-Add new [@avivorly](https://github.com/avivorly) schemes from [matmul-explicit-schemes](https://github.com/avivorly/matmul-explicit-schemes);
+* Add new [@aviv-stack](https://github.com/aviv-stack) schemes from [matmul-explicit-schemes](https://github.com/aviv-stack/matmul-explicit-schemes);
+* Add new [@avivorly](https://github.com/avivorly) schemes from [matmul-explicit-schemes](https://github.com/avivorly/matmul-explicit-schemes);
+* Add new [@khoruzhii](https://github.com/khoruzhii) schemes from [lita](https://github.com/khoruzhii/lita);
 
 ### Rank improvement
 * `4x11x14`: found [scheme](schemes/results/Z/4x11x14_m425_Z.json) with `425` multiplications;
@@ -24,6 +25,10 @@ Add new [@avivorly](https://github.com/avivorly) schemes from [matmul-explicit-s
 * `10x11x12`: found [scheme](schemes/results/Q/10x11x12_m844_Q.json) with `m844` multiplications;
 * `14x14x16`: found [scheme](schemes/results/Q/14x14x16_m1873_Q.json) with `1873` multiplications;
 * `14x15x16`: found [scheme](schemes/results/Q/14x15x16_m2010_Q.json) with `2010` multiplications;
+
+### Ternary coefficient rediscovery (`ZT`)
+`2x5x9`: rediscovered [scheme](schemes/results/ZT/2x5x9_m71_ZT.json) with `71` multiplications;
+`2x6x7`: rediscovered [scheme](schemes/results/ZT/2x6x7_m65_ZT.json) with `65` multiplications;
 
 
 ## 08/12/2026
