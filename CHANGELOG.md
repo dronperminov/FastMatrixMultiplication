@@ -1,5 +1,10 @@
 # Changelog
 
+## 14/12/2026
+### Additions reducing
+* `2x6x7`: discovered [scheme](schemes/results/addition_reduced_ZT/2x6x7_m65_cr262_cn778_ZT_reduced.json) with `65` multiplications and `262` additions;
+
+
 ## 12/12/2026
 * Add new [@aviv-stack](https://github.com/aviv-stack) schemes from [matmul-explicit-schemes](https://github.com/aviv-stack/matmul-explicit-schemes);
 * Add new [@avivorly](https://github.com/avivorly) schemes from [matmul-explicit-schemes](https://github.com/avivorly/matmul-explicit-schemes);

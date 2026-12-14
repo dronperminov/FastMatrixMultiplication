@@ -57,7 +57,7 @@ the additions in the factor matrices, `ω` is the exponent of the recursive algo
 |  `2x5x11`  |  87  | `ZT` |             [291](../schemes/known/minimumnz/2x5x11_m87_cr291_cn726_ZT_reduced.json)              |  726  |  46 / 111 / 134   |   2.850   |     7.13     |
 |  `2x5x12`  |  94  | `ZT` |       [309](../schemes/results/addition_reduced_ZT/2x5x12_m94_cr309_cn862_ZT_reduced.json)        |  862  |  37 / 126 / 146   |   2.847   |     7.23     |
 |  `2x6x6`   |  56  | `ZT` |   [214](../schemes/known/stapleton/additions_reduced_ZT/2x6x6_m56_cr214_cn572_ZT_reduced.json)    |  572  |   45 / 80 / 89    |   2.824   |     8.05     |
-|  `2x6x7`   |  65  | `ZT` |        [264](../schemes/results/addition_reduced_ZT/2x6x7_m65_cr264_cn704_ZT_reduced.json)        |  704  |  55 / 103 / 106   |   2.826   |     8.59     |
+|  `2x6x7`   |  65  | `ZT` |        [262](../schemes/results/addition_reduced_ZT/2x6x7_m65_cr262_cn778_ZT_reduced.json)        |  778  |  54 / 102 / 106   |   2.826   |     8.53     |
 |  `2x6x8`   |  75  | `ZT` |   [308](../schemes/known/stapleton/additions_reduced_ZT/2x6x8_m75_cr308_cn942_ZT_reduced.json)    |  942  |  59 / 127 / 122   |   2.838   |     8.71     |
 |  `2x6x9`   |  86  | `ZT` |   [281](../schemes/known/stapleton/additions_reduced_ZT/2x6x9_m86_cr281_cn590_ZT_reduced.json)    |  590  |  40 / 108 / 133   |   2.854   |     6.87     |
 |  `2x6x10`  |  94  | `ZT` |       [312](../schemes/results/addition_reduced_ZT/2x6x10_m94_cr312_cn866_ZT_reduced.json)        |  866  |  38 / 126 / 148   |   2.847   |     7.17     |
