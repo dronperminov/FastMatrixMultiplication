@@ -85,6 +85,29 @@ class Scheme:
             f.write("\n")
             f.write("}\n")
 
+    def save_json(self, path: str, with_invariants: bool = False) -> None:
+        u = pretty_matrix(self.u, '"u":', "    ")
+        v = pretty_matrix(self.v, '"v":', "    ")
+        w = pretty_matrix(self.w, '"w":', "    ")
+
+        with open(path, "w", encoding="utf-8") as f:
+            f.write("{\n")
+            f.write(f'    "dimension": {self.n},\n')
+            f.write(f'    "rank": {self.m},\n')
+            f.write(f'    "nnz": {self.nnz()},\n')
+            f.write(f'    {u},\n')
+            f.write(f'    {v},\n')
+            f.write(f'    {w}')
+
+            if with_invariants:
+                f.write(",\n")
+                f.write(f'    "f(x,y,z)": "{self.invariant_f()}",\n')
+                f.write(f'    "g(w)": "{self.invariant_g()}",\n')
+                f.write(f'    "type": "{self.invariant_type().lower()}"')
+
+            f.write("\n")
+            f.write("}\n")
+
     def save_maple(self, path: str) -> None:
         with open(path, "w", encoding="utf-8") as f:
             f.write("{\n")
@@ -573,11 +596,14 @@ class Scheme:
     def omega(self) -> float:
         return 3 * math.log(self.m) / math.log(self.n[0] * self.n[1] * self.n[2])
 
-    def complexity(self) -> int:
+    def nnz(self) -> int:
         u_ones = sum(bool(value) for row in self.u for value in row)
         v_ones = sum(bool(value) for row in self.v for value in row)
         w_ones = sum(bool(value) for row in self.w for value in row)
-        return u_ones + v_ones + w_ones - self.m * 2 - self.nn[2]
+        return u_ones + v_ones + w_ones
+
+    def complexity(self) -> int:
+        return self.nnz() - self.m * 2 - self.nn[2]
 
     def hash_filename(self) -> str:
         n1, n2, n3 = self.n
@@ -972,6 +998,16 @@ class Scheme:
             uvw[k][index2][index] -= uvw[k][index1][index]
 
         self.__remove_zeroes()
+
+    def reduce(self, i: int, j: int, k: int, index1: int, index2: int) -> None:
+        uvw = [self.u, self.v, self.w]
+        assert uvw[i][index1] == uvw[i][index2]
+        assert uvw[j][index1] == uvw[j][index2]
+
+        for index in range(self.nn[k]):
+            uvw[k][index1][index] += uvw[k][index2][index]
+
+        self.__remove_at(index2)
 
     def try_flip(self) -> bool:
         candidates = []
