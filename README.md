@@ -89,6 +89,7 @@ This research consolidates and analyzes schemes from several leading sources in 
 | viftode4                            | Schemes from [FastMatrixMultiplication](https://github.com/viftode4/FastMatrixMultiplication) fork discovered by [@viftode4](https://github.com/viftode4)                                        |
 | aviv-stack                          | Schemes from [matmul-explicit-schemes](https://github.com/aviv-stack/matmul-explicit-schemes) discovered by [@aviv-stack](https://github.com/aviv-stack)                                         |
 | avivorly                            | Schemes from [matmul-explicit-schemes](https://github.com/avivorly/matmul-explicit-schemes) discovered by [@avivorly](https://github.com/avivorly)                                               |
+| paradigma                           | Schemes from [paradigma-inc/matmul](https://github.com/paradigma-inc/matmul) discovered by [@alemorosini](https://github.com/alemorosini)                                                        |
 
 
 ## Contributing

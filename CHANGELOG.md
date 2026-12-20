@@ -1,5 +1,9 @@
 # Changelog
 
+## 20/12/2026
+* Add new [@alemorosini](https://github.com/alemorosini) schemes from [paradigma-inc/matmul](https://github.com/paradigma-inc/matmul);
+
+
 ## 14/12/2026
 ### Additions reducing
 * `2x6x7`: discovered [scheme](schemes/results/addition_reduced_ZT/2x6x7_m65_cr262_cn778_ZT_reduced.json) with `65` multiplications and `262` additions;
