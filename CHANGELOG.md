@@ -4,6 +4,7 @@
 * Add new [@alemorosini](https://github.com/alemorosini) schemes from [paradigma-inc/matmul](https://github.com/paradigma-inc/matmul);
 * Add `Z` and `ZT` schemes by merging existing ones
 * Add new [@hawktalktech](https://github.com/hawktalktech) schemes from [FastMatrixMultiplication](https://github.com/hawktalktech/FastMatrixMultiplication) fork;
+* Add new [@lclarko](https://github.com/lclarko) schemes from [lclarko/smrt-fmm-schemes](https://github.com/lclarko/smrt-fmm-schemes);
 
 
 ## 14/12/2026

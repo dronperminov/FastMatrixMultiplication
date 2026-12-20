@@ -91,6 +91,7 @@ This research consolidates and analyzes schemes from several leading sources in 
 | avivorly                            | Schemes from [matmul-explicit-schemes](https://github.com/avivorly/matmul-explicit-schemes) discovered by [@avivorly](https://github.com/avivorly)                                               |
 | paradigma                           | Schemes from [paradigma-inc/matmul](https://github.com/paradigma-inc/matmul) discovered by [@alemorosini](https://github.com/alemorosini)                                                        |
 | hawktalktech                        | Schemes from [FastMatrixMultiplication](https://github.com/hawktalktech/FastMatrixMultiplication) fork discovered by [@hawktalktech](https://github.com/hawktalktech)                            |
+| smrt-fmm-schemes                    | Schemes from [smrt-fmm-schemes](https://github.com/lclarko/smrt-fmm-schemes) discovered by [@lclarko](https://github.com/lclarko)                                                                |
 
 
 ## Contributing
