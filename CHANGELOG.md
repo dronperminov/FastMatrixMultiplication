@@ -2,7 +2,7 @@
 
 ## 20/12/2026
 * Add new [@alemorosini](https://github.com/alemorosini) schemes from [paradigma-inc/matmul](https://github.com/paradigma-inc/matmul);
-
+* Add `Z` and `ZT` schemes by merging existing ones
 
 ## 14/12/2026
 ### Additions reducing
