@@ -90,6 +90,7 @@ This research consolidates and analyzes schemes from several leading sources in 
 | aviv-stack                          | Schemes from [matmul-explicit-schemes](https://github.com/aviv-stack/matmul-explicit-schemes) discovered by [@aviv-stack](https://github.com/aviv-stack)                                         |
 | avivorly                            | Schemes from [matmul-explicit-schemes](https://github.com/avivorly/matmul-explicit-schemes) discovered by [@avivorly](https://github.com/avivorly)                                               |
 | paradigma                           | Schemes from [paradigma-inc/matmul](https://github.com/paradigma-inc/matmul) discovered by [@alemorosini](https://github.com/alemorosini)                                                        |
+| hawktalktech                        | Schemes from [FastMatrixMultiplication](https://github.com/hawktalktech/FastMatrixMultiplication) fork discovered by [@hawktalktech](https://github.com/hawktalktech)                            |
 
 
 ## Contributing
