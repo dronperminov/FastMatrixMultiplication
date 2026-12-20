@@ -467,7 +467,7 @@ schemes (`ZT`) match or approximate the known minimal ranks from other fields.
 | `6x16x16`  |    972    |   972    |   972    |   2.812899669   |
 |  `7x7x7`   |    250    |   250    |   246    |   2.829180751   |
 |  `7x7x8`   |    278    |   278    |   274    |   2.820071330   |
-|  `7x7x9`   |    314    |   314    |   313    |   2.831085979   |
+|  `7x7x9`   |    314    |   313    |   313    |   2.831085979   |
 |  `7x7x10`  |    346    |   346    |   345    |   2.830075228   |
 |  `7x7x11`  |    378    |   378    |   376    |   2.828230821   |
 |  `7x7x12`  |    404    |   404    |   402    |   2.821095589   |
@@ -689,5 +689,5 @@ schemes (`ZT`) match or approximate the known minimal ranks from other fields.
 ## Coefficient set status
 * total schemes: 680 (71 better Strassen)
 * `ZT` schemes: 248 (36.47%)
-* `Z` schemes: 54 (7.94%)
-* `Q` schemes: 378 (55.59%)
+* `Z` schemes: 55 (8.09%)
+* `Q` schemes: 377 (55.44%)
