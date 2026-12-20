@@ -289,9 +289,14 @@ class Scheme:
         w = [{} for _ in range(m)]
 
         for index, line in enumerate(lines):
-            for sign, matrix, row, column in re.findall(r"(?P<sign>[-+]?\d*)?\*?(?P<matrix>[abc])(?P<row>\d)(?P<column>\d)", line):
+            for sign, matrix, row, column in re.findall(r"(?P<sign>[-+]?\d*/?\d*)?\*?(?P<matrix>[abc])(?P<row>\d)(?P<column>\d)", line):
                 row, column = int(row), int(column)
-                sign = {"": 1, "+": 1, "-": -1}[sign] if sign in {"", "+", "-"} else int(sign)
+                if sign in {"", "+", "-"}:
+                    sign = {"": 1, "+": 1, "-": -1}[sign]
+                elif "/" in sign:
+                    sign = Fraction(sign)
+                else:
+                    sign = int(sign)
 
                 if matrix == "a":
                     u[index][(row - 1, column - 1)] = abs(sign) % 2 if z2 else sign
