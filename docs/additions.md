@@ -54,7 +54,6 @@ the additions in the factor matrices, `ω` is the exponent of the recursive algo
 |  `2x5x8`   |  63  | `ZT` |          [229](../schemes/known/smrt-fmm-schemes/2x5x8_m63_cr229_cn671_ZT_reduced.json)           |  671  |   43 / 86 / 100   |   2.836   |     7.68     |
 |  `2x5x9`   |  71  | `ZT` |          [270](../schemes/known/smrt-fmm-schemes/2x5x9_m71_cr270_cn755_ZT_reduced.json)           |  755  |  54 / 103 / 113   |   2.842   |     7.98     |
 |  `2x5x10`  |  79  | `ZT` |          [304](../schemes/known/smrt-fmm-schemes/2x5x10_m79_cr304_cn906_ZT_reduced.json)          |  906  |  64 / 118 / 122   |   2.846   |     8.06     |
-|  `2x5x11`  |  87  | `ZT` |          [283](../schemes/known/smrt-fmm-schemes/2x5x11_m87_cr283_cn785_ZT_reduced.json)          |  785  |  43 / 111 / 129   |   2.850   |     7.01     |
 |  `2x5x12`  |  94  | `ZT` |          [306](../schemes/known/smrt-fmm-schemes/2x5x12_m94_cr306_cn802_ZT_reduced.json)          |  802  |  38 / 122 / 146   |   2.847   |     7.13     |
 |  `2x6x6`   |  56  | `ZT` |          [213](../schemes/known/smrt-fmm-schemes/2x6x6_m56_cr213_cn611_ZT_reduced.json)           |  611  |   44 / 81 / 88    |   2.824   |     8.05     |
 |  `2x6x7`   |  65  | `ZT` |          [261](../schemes/known/smrt-fmm-schemes/2x6x7_m65_cr261_cn805_ZT_reduced.json)           |  805  |  54 / 101 / 106   |   2.826   |     8.49     |
