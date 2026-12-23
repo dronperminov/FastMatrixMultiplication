@@ -1426,6 +1426,15 @@
         {
           "rank": 35,
           "omega": 2.8536615789404434,
+          "complexity": 169,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 23, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x3x7_m35_cr86_cn169_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x3x7_m35_ZT_v9.json"
+        },
+        {
+          "rank": 35,
+          "omega": 2.8536615789404434,
           "complexity": 179,
           "values": [-1, 0, 1],
           "buds_count": {"u": 23, "v": 0, "w": 0},
@@ -1701,6 +1710,15 @@
         {
           "rank": 50,
           "omega": 2.866409711720742,
+          "complexity": 246,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 57, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x3x10_m50_cr118_cn246_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x3x10_m50_ZT_v11.json"
+        },
+        {
+          "rank": 50,
+          "omega": 2.866409711720742,
           "complexity": 248,
           "values": [-1, 0, 1],
           "buds_count": {"u": 30, "v": 0, "w": 0},
@@ -1812,6 +1830,15 @@
           "buds_count": {"u": 48, "v": 0, "w": 0},
           "source": "schemes/results/addition_reduced_ZT/2x3x11_m55_cr135_cn259_ZT_reduced.json",
           "path": "schemes/status/ZT/2x3x11_m55_ZT_v12.json"
+        },
+        {
+          "rank": 55,
+          "omega": 2.8694487483908255,
+          "complexity": 261,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 74, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x3x11_m55_cr128_cn261_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x3x11_m55_ZT_v14.json"
         },
         {
           "rank": 55,
@@ -1987,6 +2014,15 @@
         {
           "rank": 65,
           "omega": 2.8744546188097058,
+          "complexity": 323,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 106, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x3x13_m65_cr150_cn323_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x3x13_m65_ZT_v15.json"
+        },
+        {
+          "rank": 65,
+          "omega": 2.8744546188097058,
           "complexity": 327,
           "values": [-1, 0, 1],
           "buds_count": {"u": 67, "v": 0, "w": 0},
@@ -2158,6 +2194,15 @@
         {
           "rank": 70,
           "omega": 2.876554437880472,
+          "complexity": 338,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 127, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x3x14_m70_cr160_cn338_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x3x14_m70_ZT_v9.json"
+        },
+        {
+          "rank": 70,
+          "omega": 2.876554437880472,
           "complexity": 593,
           "values": [-1, 0, 1],
           "buds_count": {"u": 102, "v": 0, "w": 0},
@@ -2264,6 +2309,15 @@
           "buds_count": {"u": 111, "v": 0, "w": 0},
           "source": "schemes/results/addition_reduced_ZT/2x3x15_m75_cr177_cn333_ZT_reduced.json",
           "path": "schemes/status/ZT/2x3x15_m75_ZT_v8.json"
+        },
+        {
+          "rank": 75,
+          "omega": 2.878447154334481,
+          "complexity": 353,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 153, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x3x15_m75_cr170_cn353_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x3x15_m75_ZT_v11.json"
         },
         {
           "rank": 75,
@@ -2550,6 +2604,15 @@
           "duplicates": ["schemes/results/ZT/2x4x5_m33_ZT.json", "schemes/results/ZT/2x4x5_m33_ZT.m", "schemes/results/addition_reduced_ZT/2x4x5_m33_cr108_cn184_ZT_reduced.json"]
         },
         {
+          "rank": 33,
+          "omega": 2.8435525787380356,
+          "complexity": 213,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 6, "v": 1, "w": 6},
+          "source": "schemes/known/smrt-fmm-schemes/2x4x5_m33_cr94_cn213_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x4x5_m33_ZT_v3.json"
+        },
+        {
           "rank": 34,
           "omega": 2.867830653032159,
           "complexity": 251,
@@ -2631,6 +2694,15 @@
           "buds_count": {"u": 7, "v": 0, "w": 0},
           "source": "schemes/known/smrt-fmm-schemes/2x4x6_m39_cr123_cn231_ZT_reduced.json",
           "path": "schemes/status/ZT/2x4x6_m39_ZT_v4.json"
+        },
+        {
+          "rank": 39,
+          "omega": 2.839089188967574,
+          "complexity": 269,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 11, "v": 0, "w": 1},
+          "source": "schemes/known/smrt-fmm-schemes/2x4x6_m39_cr117_cn269_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x4x6_m39_ZT_v5.json"
         }
       ],
       "Q": [
@@ -2707,6 +2779,15 @@
           "source": "schemes/results/serendipitous_base/2x4x7_m45_1a4cfcb6d8d8a3a1dbda82e8b421e007f1230349_ZT.json",
           "path": "schemes/status/ZT/2x4x7_m45_ZT_v4.json",
           "duplicates": ["schemes/results/addition_reduced_ZT/2x4x7_m45_cr157_cn345_ZT_reduced.json"]
+        },
+        {
+          "rank": 45,
+          "omega": 2.8370160787678476,
+          "complexity": 353,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 14, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x4x7_m45_cr141_cn353_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x4x7_m45_ZT_v8.json"
         },
         {
           "rank": 45,
@@ -2851,6 +2932,15 @@
         {
           "rank": 51,
           "omega": 2.836212670985748,
+          "complexity": 428,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 24, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x4x8_m51_cr155_cn428_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x4x8_m51_ZT_v7.json"
+        },
+        {
+          "rank": 51,
+          "omega": 2.836212670985748,
           "complexity": 436,
           "values": [-1, 0, 1],
           "buds_count": {"u": 8, "v": 0, "w": 0},
@@ -2941,6 +3031,15 @@
           "buds_count": {"u": 30, "v": 0, "w": 1},
           "source": "schemes/results/serendipitous_base/2x4x9_m58_590f9257528bef78149b6ef72265127a895ab077_ZT.json",
           "path": "schemes/status/ZT/2x4x9_m58_ZT_v4.json"
+        },
+        {
+          "rank": 58,
+          "omega": 2.8483235989537223,
+          "complexity": 508,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 14, "v": 1, "w": 2},
+          "source": "schemes/known/smrt-fmm-schemes/2x4x9_m58_cr184_cn508_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x4x9_m58_ZT_v7.json"
         },
         {
           "rank": 58,
@@ -3150,6 +3249,15 @@
         {
           "rank": 70,
           "omega": 2.846666724945385,
+          "complexity": 647,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 52, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x4x11_m70_cr224_cn647_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x4x11_m70_ZT_v5.json"
+        },
+        {
+          "rank": 70,
+          "omega": 2.846666724945385,
           "complexity": 677,
           "values": [-1, 0, 1],
           "buds_count": {"u": 52, "v": 0, "w": 0},
@@ -3312,6 +3420,15 @@
           "buds_count": {"u": 24, "v": 0, "w": 2},
           "source": "schemes/results/addition_reduced_ZT/2x4x12_m77_cr259_cn594_ZT_reduced.json",
           "path": "schemes/status/ZT/2x4x12_m77_ZT_v3.json"
+        },
+        {
+          "rank": 77,
+          "omega": 2.855044295244775,
+          "complexity": 625,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 78, "v": 1, "w": 2},
+          "source": "schemes/known/smrt-fmm-schemes/2x4x12_m77_cr218_cn625_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x4x12_m77_ZT_v8.json"
         }
       ]
     }
@@ -3500,6 +3617,15 @@
         {
           "rank": 90,
           "omega": 2.8609584063089084,
+          "complexity": 706,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 101, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x4x14_m90_cr257_cn706_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x4x14_m90_ZT_v6.json"
+        },
+        {
+          "rank": 90,
+          "omega": 2.8609584063089084,
           "complexity": 719,
           "values": [-1, 0, 1],
           "buds_count": {"u": 101, "v": 0, "w": 0},
@@ -3638,6 +3764,15 @@
         {
           "rank": 96,
           "omega": 2.860170901610032,
+          "complexity": 783,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 101, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x4x15_m96_cr281_cn783_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x4x15_m96_ZT_v11.json"
+        },
+        {
+          "rank": 96,
+          "omega": 2.860170901610032,
           "complexity": 831,
           "values": [-1, 0, 1],
           "buds_count": {"u": 43, "v": 0, "w": 0},
@@ -3718,6 +3853,15 @@
         {
           "rank": 102,
           "omega": 2.859610860844927,
+          "complexity": 856,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 147, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x4x16_m102_cr288_cn856_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x4x16_m102_ZT_v7.json"
+        },
+        {
+          "rank": 102,
+          "omega": 2.859610860844927,
           "complexity": 872,
           "values": [-1, 0, 1],
           "buds_count": {"u": 83, "v": 0, "w": 0},
@@ -3790,6 +3934,15 @@
         {
           "rank": 40,
           "omega": 2.8288786510166846,
+          "complexity": 384,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 6, "v": 0, "w": 4},
+          "source": "schemes/known/smrt-fmm-schemes/2x5x5_m40_cr134_cn384_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x5x5_m40_ZT_v7.json"
+        },
+        {
+          "rank": 40,
+          "omega": 2.8288786510166846,
           "complexity": 388,
           "values": [-1, 0, 1],
           "buds_count": {"u": 1, "v": 1, "w": 0},
@@ -3843,6 +3996,15 @@
           "source": "schemes/results/addition_reduced_ZT/2x5x6_m47_cr181_fv63_cn332_ZT_reduced.json",
           "path": "schemes/status/ZT/2x5x6_m47_ZT_v2.json",
           "duplicates": ["schemes/results/addition_reduced_ZT/2x5x6_m47_cr179_cn332_ZT_reduced.json"]
+        },
+        {
+          "rank": 47,
+          "omega": 2.8210724890387504,
+          "complexity": 401,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 1, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x5x6_m47_cr172_cn401_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x5x6_m47_ZT_v4.json"
         },
         {
           "rank": 47,
@@ -4076,6 +4238,15 @@
         {
           "rank": 55,
           "omega": 2.829707666071982,
+          "complexity": 437,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 7, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x5x7_m55_cr192_cn437_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x5x7_m55_ZT_v4.json"
+        },
+        {
+          "rank": 55,
+          "omega": 2.829707666071982,
           "complexity": 449,
           "values": [-1, 0, 1],
           "buds_count": {"u": 7, "v": 0, "w": 0},
@@ -4246,6 +4417,15 @@
         {
           "rank": 63,
           "omega": 2.8364510796953697,
+          "complexity": 671,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 15, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x5x8_m63_cr229_cn671_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x5x8_m63_ZT_v7.json"
+        },
+        {
+          "rank": 63,
+          "omega": 2.8364510796953697,
           "complexity": 676,
           "values": [-1, 0, 1],
           "buds_count": {"u": 15, "v": 0, "w": 0},
@@ -4339,6 +4519,15 @@
           "source": "schemes/results/ZT/2x5x9_m71_ZT.json",
           "path": "schemes/status/ZT/2x5x9_m71_ZT.json",
           "duplicates": ["schemes/results/addition_reduced_ZT/2x5x9_m71_cr290_cn725_ZT_reduced.json"]
+        },
+        {
+          "rank": 71,
+          "omega": 2.8419067845119246,
+          "complexity": 755,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 10, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x5x9_m71_cr270_cn755_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x5x9_m71_ZT_v3.json"
         },
         {
           "rank": 71,
@@ -4473,6 +4662,15 @@
         {
           "rank": 79,
           "omega": 2.846440636935662,
+          "complexity": 906,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 9, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x5x10_m79_cr304_cn906_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x5x10_m79_ZT_v3.json"
+        },
+        {
+          "rank": 79,
+          "omega": 2.846440636935662,
           "complexity": 957,
           "values": [-1, 0, 1],
           "buds_count": {"u": 10, "v": 0, "w": 0},
@@ -4572,6 +4770,15 @@
           "path": "schemes/status/ZT/2x5x11_m87_ZT_v5.json"
         },
         {
+          "rank": 87,
+          "omega": 2.850288335095542,
+          "complexity": 785,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 42, "v": 0, "w": 6},
+          "source": "schemes/known/smrt-fmm-schemes/2x5x11_m87_cr283_cn785_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x5x11_m87_ZT_v6.json"
+        },
+        {
           "rank": 88,
           "omega": 2.8575825018195187,
           "complexity": 768,
@@ -4652,6 +4859,15 @@
           "buds_count": {"u": 51, "v": 0, "w": 0},
           "source": "schemes/known/stapleton/additions_reduced_ZT/2x5x12_m94_cr315_cn774_ZT_reduced.json",
           "path": "schemes/status/ZT/2x5x12_m94_ZT_v3.json"
+        },
+        {
+          "rank": 94,
+          "omega": 2.846978142021732,
+          "complexity": 802,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 51, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x5x12_m94_cr306_cn802_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x5x12_m94_ZT_v5.json"
         },
         {
           "rank": 94,
@@ -4984,6 +5200,15 @@
           "buds_count": {"u": 2, "v": 0, "w": 1},
           "source": "schemes/known/stapleton/additions_reduced_ZT/2x6x6_m56_cr214_cn572_ZT_reduced.json",
           "path": "schemes/status/ZT/2x6x6_m56_ZT_v4.json"
+        },
+        {
+          "rank": 56,
+          "omega": 2.8237077050531645,
+          "complexity": 611,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 2, "v": 0, "w": 1},
+          "source": "schemes/known/smrt-fmm-schemes/2x6x6_m56_cr213_cn611_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x6x6_m56_ZT_v5.json"
         },
         {
           "rank": 57,
@@ -5619,6 +5844,15 @@
           "path": "schemes/status/ZT/2x6x7_m65_ZT_v3.json"
         },
         {
+          "rank": 65,
+          "omega": 2.826377703757949,
+          "complexity": 805,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 1, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x6x7_m65_cr261_cn805_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x6x7_m65_ZT_v4.json"
+        },
+        {
           "rank": 66,
           "omega": 2.836714943700779,
           "complexity": 729,
@@ -5758,6 +5992,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 75,
+          "omega": 2.837746770682625,
+          "complexity": 914,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 9, "v": 0, "w": 2},
+          "source": "schemes/known/smrt-fmm-schemes/2x6x8_m75_cr307_cn914_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x6x8_m75_ZT_v4.json"
+        },
         {
           "rank": 75,
           "omega": 2.837746770682625,
@@ -5915,6 +6158,24 @@
         {
           "rank": 86,
           "omega": 2.854051123417176,
+          "complexity": 660,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 39, "v": 0, "w": 5},
+          "source": "schemes/known/smrt-fmm-schemes/2x6x9_m86_cr276_cn660_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x6x9_m86_ZT_v7.json"
+        },
+        {
+          "rank": 86,
+          "omega": 2.854051123417176,
+          "complexity": 667,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 39, "v": 0, "w": 5},
+          "source": "schemes/known/smrt-fmm-schemes/2x6x9_m86_cr276_cn667_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x6x9_m86_ZT_v8.json"
+        },
+        {
+          "rank": 86,
+          "omega": 2.854051123417176,
           "complexity": 711,
           "values": [-1, 0, 1],
           "buds_count": {"u": 39, "v": 0, "w": 2},
@@ -6002,6 +6263,15 @@
           "buds_count": {"u": 47, "v": 0, "w": 2},
           "source": "schemes/known/stapleton/additions_reduced_ZT/2x6x10_m94_cr314_cn747_ZT_reduced.json",
           "path": "schemes/status/ZT/2x6x10_m94_ZT_v3.json"
+        },
+        {
+          "rank": 94,
+          "omega": 2.846978142021732,
+          "complexity": 806,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 47, "v": 0, "w": 2},
+          "source": "schemes/known/smrt-fmm-schemes/2x6x10_m94_cr310_cn806_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x6x10_m94_ZT_v5.json"
         },
         {
           "rank": 94,
@@ -6571,6 +6841,15 @@
         {
           "rank": 76,
           "omega": 2.833651510354034,
+          "complexity": 1115,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 1, "v": 0, "w": 1},
+          "source": "schemes/known/smrt-fmm-schemes/2x7x7_m76_cr314_cn1115_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x7x7_m76_ZT_v5.json"
+        },
+        {
+          "rank": 76,
+          "omega": 2.833651510354034,
           "complexity": 1209,
           "values": [-1, 0, 1],
           "buds_count": {"u": 1, "v": 0, "w": 1},
@@ -6681,6 +6960,15 @@
           "source": "schemes/results/ZT/2x7x8_m88_ZT.json",
           "path": "schemes/status/ZT/2x7x8_m88_ZT.json",
           "duplicates": ["schemes/results/ZT/2x7x8_m88_ZT.m", "schemes/results/addition_reduced_ZT/2x7x8_m88_cr392_cn745_ZT_reduced.json", "schemes/results/addition_reduced_ZT/2x7x8_m88_cr391_cn745_ZT_reduced.json"]
+        },
+        {
+          "rank": 88,
+          "omega": 2.846670267348801,
+          "complexity": 868,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 0, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x7x8_m88_cr369_cn868_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x7x8_m88_ZT_v3.json"
         },
         {
           "rank": 88,
@@ -7427,6 +7715,15 @@
           "source": "schemes/known/stapleton/additions_reduced_ZT/2x8x8_m100_cr413_cn628_ZT_reduced.json",
           "path": "schemes/status/ZT/2x8x8_m100_ZT_v4.json",
           "duplicates": ["schemes/known/smrt-fmm-schemes/2x8x8_m100_cr410_cn628_ZT_reduced.json"]
+        },
+        {
+          "rank": 100,
+          "omega": 2.8473669384748823,
+          "complexity": 678,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 0, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/2x8x8_m100_cr406_cn678_ZT_reduced.json",
+          "path": "schemes/status/ZT/2x8x8_m100_ZT_v5.json"
         }
       ],
       "Q": [
@@ -11733,6 +12030,15 @@
         {
           "rank": 56,
           "omega": 2.8237077050531645,
+          "complexity": 397,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 16, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/3x3x8_m56_cr177_cn397_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x3x8_m56_ZT_v5.json"
+        },
+        {
+          "rank": 56,
+          "omega": 2.8237077050531645,
           "complexity": 455,
           "values": [-1, 0, 1],
           "buds_count": {"u": 14, "v": 1, "w": 0},
@@ -11904,6 +12210,15 @@
           "duplicates": ["schemes/results/ZT/3x3x9_m63_ZT.m", "schemes/results/addition_reduced_ZT/3x3x9_m63_cr240_cn522_ZT_reduced.json"]
         },
         {
+          "rank": 63,
+          "omega": 2.828432811871066,
+          "complexity": 534,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 27, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/3x3x9_m63_cr202_cn534_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x3x9_m63_ZT_v8.json"
+        },
+        {
           "rank": 64,
           "omega": 2.8391838910715577,
           "complexity": 462,
@@ -11990,6 +12305,15 @@
           "buds_count": {"u": 20, "v": 0, "w": 0},
           "source": "schemes/known/smrt-fmm-schemes/3x3x10_m69_cr256_cn623_ZT_reduced.json",
           "path": "schemes/status/ZT/3x3x10_m69_ZT_v2.json"
+        },
+        {
+          "rank": 69,
+          "omega": 2.822857063832099,
+          "complexity": 775,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 20, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/3x3x10_m69_cr250_cn775_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x3x10_m69_ZT_v3.json"
         },
         {
           "rank": 71,
@@ -12687,6 +13011,15 @@
         {
           "rank": 38,
           "omega": 2.8189594000493012,
+          "complexity": 284,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 2, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/3x4x4_m38_cr122_cn284_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x4x4_m38_ZT_v5.json"
+        },
+        {
+          "rank": 38,
+          "omega": 2.8189594000493012,
           "complexity": 306,
           "values": [-1, 0, 1],
           "buds_count": {"u": 0, "v": 0, "w": 2},
@@ -13062,6 +13395,15 @@
         {
           "rank": 54,
           "omega": 2.798196493872216,
+          "complexity": 478,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 0, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/3x4x6_m54_cr189_cn478_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x4x6_m54_ZT_v4.json"
+        },
+        {
+          "rank": 54,
+          "omega": 2.798196493872216,
           "complexity": 700,
           "values": [-1, 0, 1],
           "buds_count": {"u": 0, "v": 0, "w": 0},
@@ -13249,6 +13591,15 @@
         {
           "rank": 64,
           "omega": 2.8158801901572876,
+          "complexity": 481,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 6, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/3x4x7_m64_cr228_cn481_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x4x7_m64_ZT_v5.json"
+        },
+        {
+          "rank": 64,
+          "omega": 2.8158801901572876,
           "complexity": 496,
           "values": [-1, 0, 1],
           "buds_count": {"u": 6, "v": 0, "w": 0},
@@ -13334,6 +13685,15 @@
           "source": "schemes/results/ZT/3x4x8_m73_ZT.json",
           "path": "schemes/status/ZT/3x4x8_m73_ZT.json",
           "duplicates": ["schemes/results/ZT/3x4x8_m73_ZT.m", "schemes/results/addition_reduced_ZT/3x4x8_m73_cr295_cn976_ZT_reduced.json"]
+        },
+        {
+          "rank": 73,
+          "omega": 2.819981689281663,
+          "complexity": 989,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 9, "v": 1, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/3x4x8_m73_cr272_cn989_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x4x8_m73_ZT_v5.json"
         },
         {
           "rank": 73,
@@ -14189,6 +14549,15 @@
           "path": "schemes/status/ZT/3x5x5_m58_ZT_v6.json"
         },
         {
+          "rank": 58,
+          "omega": 2.821392604057904,
+          "complexity": 546,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 4, "v": 2, "w": 4},
+          "source": "schemes/known/smrt-fmm-schemes/3x5x5_m58_cr200_cn546_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x5x5_m58_ZT_v8.json"
+        },
+        {
           "rank": 60,
           "omega": 2.8449490452923745,
           "complexity": 876,
@@ -14550,6 +14919,15 @@
           "source": "schemes/results/ZT/3x5x7_m79_ZT.json",
           "path": "schemes/status/ZT/3x5x7_m79_ZT.json",
           "duplicates": ["schemes/results/ZT/3x5x7_m79_ZT.m", "schemes/results/addition_reduced_ZT/3x5x7_m79_cr294_cn520_ZT_reduced.json"]
+        },
+        {
+          "rank": 79,
+          "omega": 2.8165997497072324,
+          "complexity": 584,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 6, "v": 4, "w": 2},
+          "source": "schemes/known/smrt-fmm-schemes/3x5x7_m79_cr290_cn584_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x5x7_m79_ZT_v6.json"
         },
         {
           "rank": 79,
@@ -15025,6 +15403,15 @@
           "buds_count": {"u": 4, "v": 4, "w": 0},
           "source": "schemes/results/serendipitous_base/3x5x8_m90_809d251e06e17ef5f4d704261a6236b0a53db335_ZT.json",
           "path": "schemes/status/ZT/3x5x8_m90_ZT_v2.json"
+        },
+        {
+          "rank": 90,
+          "omega": 2.8197289387169113,
+          "complexity": 895,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 6, "v": 2, "w": 2},
+          "source": "schemes/known/smrt-fmm-schemes/3x5x8_m90_cr337_cn895_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x5x8_m90_ZT_v5.json"
         },
         {
           "rank": 92,
@@ -15711,6 +16098,15 @@
           "path": "schemes/status/ZT/3x6x6_m82_ZT_v2.json"
         },
         {
+          "rank": 82,
+          "omega": 2.8235342198882845,
+          "complexity": 1080,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 7, "v": 4, "w": 4},
+          "source": "schemes/known/smrt-fmm-schemes/3x6x6_m82_cr301_cn1080_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x6x6_m82_ZT_v3.json"
+        },
+        {
           "rank": 83,
           "omega": 2.8313007859739105,
           "complexity": 912,
@@ -15794,6 +16190,15 @@
           "buds_count": {"u": 12, "v": 0, "w": 4},
           "source": "schemes/known/stapleton/additions_reduced_ZT/3x6x7_m96_cr339_cn694_ZT_reduced.json",
           "path": "schemes/status/ZT/3x6x7_m96_ZT_v4.json"
+        },
+        {
+          "rank": 96,
+          "omega": 2.831316461251292,
+          "complexity": 757,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 16, "v": 0, "w": 4},
+          "source": "schemes/known/smrt-fmm-schemes/3x6x7_m96_cr327_cn757_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x6x7_m96_ZT_v6.json"
         },
         {
           "rank": 96,
@@ -15966,6 +16371,15 @@
           "buds_count": {"u": 54, "v": 0, "w": 0},
           "source": "schemes/results/addition_reduced_ZT/3x6x8_m108_cr345_cn796_ZT_reduced.json",
           "path": "schemes/status/ZT/3x6x8_m108_ZT_v5.json"
+        },
+        {
+          "rank": 108,
+          "omega": 2.8263423260932212,
+          "complexity": 968,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 54, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/3x6x8_m108_cr342_cn968_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x6x8_m108_ZT_v6.json"
         },
         {
           "rank": 108,
@@ -16572,6 +16986,15 @@
         {
           "rank": 111,
           "omega": 2.8311354493332286,
+          "complexity": 826,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 15, "v": 0, "w": 30},
+          "source": "schemes/known/smrt-fmm-schemes/3x7x7_m111_cr392_cn826_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x7x7_m111_ZT_v5.json"
+        },
+        {
+          "rank": 111,
+          "omega": 2.8311354493332286,
           "complexity": 869,
           "values": [-1, 0, 1],
           "buds_count": {"u": 9, "v": 0, "w": 23},
@@ -16724,6 +17147,15 @@
           "source": "schemes/results/ZT/3x7x8_m128_ZT.json",
           "path": "schemes/status/ZT/3x7x8_m128_ZT_v2.json",
           "duplicates": ["schemes/results/ZT/3x7x8_m128_ZT.m"]
+        },
+        {
+          "rank": 128,
+          "omega": 2.840787103552993,
+          "complexity": 980,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 64, "v": 0, "w": 12},
+          "source": "schemes/known/smrt-fmm-schemes/3x7x8_m128_cr407_cn980_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x7x8_m128_ZT_v6.json"
         },
         {
           "rank": 132,
@@ -17403,6 +17835,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 146,
+          "omega": 2.8437152688084204,
+          "complexity": 1862,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 73, "v": 2, "w": 18},
+          "source": "schemes/known/smrt-fmm-schemes/3x8x8_m146_cr487_cn1862_ZT_reduced.json",
+          "path": "schemes/status/ZT/3x8x8_m146_ZT_v5.json"
+        },
         {
           "rank": 146,
           "omega": 2.8437152688084204,
@@ -21037,6 +21478,15 @@
         {
           "rank": 49,
           "omega": 2.807354922057604,
+          "complexity": 458,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 0, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/4x4x4_m49_cr155_cn458_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x4x4_m49_ZT_v4.json"
+        },
+        {
+          "rank": 49,
+          "omega": 2.807354922057604,
           "complexity": 468,
           "values": [-1, 0, 1],
           "buds_count": {"u": 0, "v": 0, "w": 0},
@@ -21642,6 +22092,15 @@
           "buds_count": {"u": 10, "v": 4, "w": 3},
           "source": "schemes/results/addition_reduced_ZT/4x4x7_m85_cr292_cn706_ZT_reduced.json",
           "path": "schemes/status/ZT/4x4x7_m85_ZT_v4.json"
+        },
+        {
+          "rank": 85,
+          "omega": 2.824617348231516,
+          "complexity": 788,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 12, "v": 3, "w": 3},
+          "source": "schemes/known/smrt-fmm-schemes/4x4x7_m85_cr277_cn788_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x4x7_m85_ZT_v6.json"
         }
       ],
       "Z": [
@@ -21700,6 +22159,15 @@
           "source": "schemes/known/stapleton/additions_reduced_ZT/4x4x8_m96_cr331_cn906_ZT_reduced.json",
           "path": "schemes/status/ZT/4x4x8_m96_ZT_v5.json",
           "duplicates": ["schemes/results/addition_reduced_ZT/4x4x8_m96_cr330_cn906_ZT_reduced.json"]
+        },
+        {
+          "rank": 96,
+          "omega": 2.8221267860233525,
+          "complexity": 936,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 13, "v": 2, "w": 2},
+          "source": "schemes/known/smrt-fmm-schemes/4x4x8_m96_cr321_cn936_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x4x8_m96_ZT_v6.json"
         },
         {
           "rank": 96,
@@ -21832,6 +22300,15 @@
           "buds_count": {"u": 15, "v": 0, "w": 0},
           "source": "schemes/known/stapleton/additions_reduced_ZT/4x4x10_m115_cr418_cn1038_ZT_reduced.json",
           "path": "schemes/status/ZT/4x4x10_m115_ZT_v3.json"
+        },
+        {
+          "rank": 115,
+          "omega": 2.804789925098145,
+          "complexity": 1079,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 15, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/4x4x10_m115_cr410_cn1079_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x4x10_m115_ZT_v4.json"
         },
         {
           "rank": 115,
@@ -22449,11 +22926,47 @@
         {
           "rank": 76,
           "omega": 2.8212203884211866,
+          "complexity": 693,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 10, "v": 1, "w": 10},
+          "source": "schemes/known/smrt-fmm-schemes/4x5x5_m76_cr250_cn693_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x5x5_m76_ZT_v9.json"
+        },
+        {
+          "rank": 76,
+          "omega": 2.8212203884211866,
+          "complexity": 706,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 5, "v": 5, "w": 7},
+          "source": "schemes/known/smrt-fmm-schemes/4x5x5_m76_cr250_cn706_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x5x5_m76_ZT_v10.json"
+        },
+        {
+          "rank": 76,
+          "omega": 2.8212203884211866,
+          "complexity": 711,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 9, "v": 2, "w": 7},
+          "source": "schemes/known/smrt-fmm-schemes/4x5x5_m76_cr250_cn711_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x5x5_m76_ZT_v11.json"
+        },
+        {
+          "rank": 76,
+          "omega": 2.8212203884211866,
           "complexity": 727,
           "values": [-1, 0, 1],
           "buds_count": {"u": 6, "v": 3, "w": 6},
           "source": "schemes/results/addition_reduced_ZT/4x5x5_m76_cr268_cn727_ZT_reduced.json",
           "path": "schemes/status/ZT/4x5x5_m76_ZT_v7.json"
+        },
+        {
+          "rank": 76,
+          "omega": 2.8212203884211866,
+          "complexity": 739,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 8, "v": 3, "w": 7},
+          "source": "schemes/known/smrt-fmm-schemes/4x5x5_m76_cr250_cn739_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x5x5_m76_ZT_v12.json"
         },
         {
           "rank": 76,
@@ -22567,6 +23080,15 @@
           "buds_count": {"u": 10, "v": 3, "w": 5},
           "source": "schemes/known/stapleton/additions_reduced_ZT/4x5x6_m90_cr313_cn796_ZT_reduced.json",
           "path": "schemes/status/ZT/4x5x6_m90_ZT_v7.json"
+        },
+        {
+          "rank": 90,
+          "omega": 2.8197289387169113,
+          "complexity": 871,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 10, "v": 3, "w": 5},
+          "source": "schemes/known/smrt-fmm-schemes/4x5x6_m90_cr303_cn871_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x5x6_m90_ZT_v8.json"
         },
         {
           "rank": 90,
@@ -23271,6 +23793,15 @@
         {
           "rank": 104,
           "omega": 2.819542877824631,
+          "complexity": 1052,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 12, "v": 3, "w": 6},
+          "source": "schemes/known/smrt-fmm-schemes/4x5x7_m104_cr353_cn1052_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x5x7_m104_ZT_v12.json"
+        },
+        {
+          "rank": 104,
+          "omega": 2.819542877824631,
           "complexity": 1141,
           "values": [-1, 0, 1],
           "buds_count": {"u": 10, "v": 5, "w": 2},
@@ -23665,6 +24196,15 @@
           "buds_count": {"u": 16, "v": 4, "w": 3},
           "source": "schemes/known/smrt-fmm-schemes/4x5x8_m118_cr412_cn1149_ZT_reduced.json",
           "path": "schemes/status/ZT/4x5x8_m118_ZT_v8.json"
+        },
+        {
+          "rank": 118,
+          "omega": 2.8200125541390153,
+          "complexity": 1175,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 18, "v": 3, "w": 4},
+          "source": "schemes/known/smrt-fmm-schemes/4x5x8_m118_cr405_cn1175_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x5x8_m118_ZT_v9.json"
         },
         {
           "rank": 118,
@@ -24400,6 +24940,15 @@
         {
           "rank": 105,
           "omega": 2.809337133784025,
+          "complexity": 1270,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 0, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/4x6x6_m105_cr372_cn1270_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x6x6_m105_ZT_v7.json"
+        },
+        {
+          "rank": 105,
+          "omega": 2.809337133784025,
           "complexity": 1348,
           "values": [-1, 0, 1],
           "buds_count": {"u": 0, "v": 0, "w": 0},
@@ -25042,6 +25591,15 @@
         {
           "rank": 123,
           "omega": 2.8174579532853286,
+          "complexity": 1582,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 10, "v": 2, "w": 6},
+          "source": "schemes/known/smrt-fmm-schemes/4x6x7_m123_cr432_cn1582_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x6x7_m123_ZT_v5.json"
+        },
+        {
+          "rank": 123,
+          "omega": 2.8174579532853286,
           "complexity": 1586,
           "values": [-1, 0, 1],
           "buds_count": {"u": 8, "v": 2, "w": 4},
@@ -25222,6 +25780,15 @@
           "source": "schemes/results/addition_reduced_ZT/4x6x10_m175_cr715_fv423_cn1878_ZT_reduced.json",
           "path": "schemes/status/ZT/4x6x10_m175_ZT.json",
           "duplicates": ["schemes/results/ZT/4x6x10_m175_ZT.json", "schemes/results/ZT/4x6x10_m175_ZT.m", "schemes/results/addition_reduced_ZT/4x6x10_m175_cr677_cn1878_ZT_reduced.json"]
+        },
+        {
+          "rank": 175,
+          "omega": 2.827107959216254,
+          "complexity": 2140,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 28, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/4x6x10_m175_cr594_cn2140_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x6x10_m175_ZT_v4.json"
         },
         {
           "rank": 175,
@@ -25856,6 +26423,15 @@
         {
           "rank": 144,
           "omega": 2.8247662018205593,
+          "complexity": 1687,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 11, "v": 5, "w": 17},
+          "source": "schemes/known/smrt-fmm-schemes/4x7x7_m144_cr528_cn1687_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x7x7_m144_ZT_v4.json"
+        },
+        {
+          "rank": 144,
+          "omega": 2.8247662018205593,
           "complexity": 1983,
           "values": [-1, 0, 1],
           "buds_count": {"u": 8, "v": 3, "w": 15},
@@ -25916,6 +26492,15 @@
           "buds_count": {"u": 4, "v": 0, "w": 0},
           "source": "schemes/known/stapleton/additions_reduced_ZT/4x7x8_m161_cr603_cn2174_ZT_reduced.json",
           "path": "schemes/status/ZT/4x7x8_m161_ZT_v3.json"
+        },
+        {
+          "rank": 161,
+          "omega": 2.8169272248926696,
+          "complexity": 2198,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 4, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/4x7x8_m161_cr598_cn2198_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x7x8_m161_ZT_v4.json"
         },
         {
           "rank": 161,
@@ -26107,6 +26692,15 @@
           "source": "schemes/results/addition_reduced_ZT/4x7x9_m187_cr785_cn2059_ZT_reduced.json",
           "path": "schemes/status/ZT/4x7x9_m187_ZT.json",
           "duplicates": ["schemes/results/addition_reduced_ZT/4x7x9_m187_cr714_cn2059_ZT_reduced.json"]
+        },
+        {
+          "rank": 187,
+          "omega": 2.838145783623152,
+          "complexity": 2102,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 28, "v": 3, "w": 14},
+          "source": "schemes/known/smrt-fmm-schemes/4x7x9_m187_cr643_cn2102_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x7x9_m187_ZT_v8.json"
         },
         {
           "rank": 188,
@@ -26536,6 +27130,15 @@
           "buds_count": {"u": 0, "v": 6, "w": 4},
           "source": "schemes/known/smrt-fmm-schemes/4x8x8_m180_cr705_cn3034_ZT_reduced.json",
           "path": "schemes/status/ZT/4x8x8_m180_ZT_v3.json"
+        },
+        {
+          "rank": 180,
+          "omega": 2.809444911123628,
+          "complexity": 3056,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 0, "v": 6, "w": 4},
+          "source": "schemes/known/smrt-fmm-schemes/4x8x8_m180_cr701_cn3056_ZT_reduced.json",
+          "path": "schemes/status/ZT/4x8x8_m180_ZT_v4.json"
         },
         {
           "rank": 180,
@@ -31020,6 +31623,15 @@
         {
           "rank": 110,
           "omega": 2.8143020335150255,
+          "complexity": 1169,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 9, "v": 10, "w": 5},
+          "source": "schemes/known/smrt-fmm-schemes/5x5x6_m110_cr378_cn1169_ZT_reduced.json",
+          "path": "schemes/status/ZT/5x5x6_m110_ZT_v12.json"
+        },
+        {
+          "rank": 110,
+          "omega": 2.8143020335150255,
           "complexity": 1192,
           "values": [-1, 0, 1],
           "buds_count": {"u": 7, "v": 6, "w": 5},
@@ -31133,6 +31745,15 @@
           "buds_count": {"u": 13, "v": 5, "w": 3},
           "source": "schemes/known/stapleton/additions_reduced_ZT/5x5x7_m127_cr451_cn1282_ZT_reduced.json",
           "path": "schemes/status/ZT/5x5x7_m127_ZT_v6.json"
+        },
+        {
+          "rank": 127,
+          "omega": 2.813778021538398,
+          "complexity": 1516,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 13, "v": 5, "w": 4},
+          "source": "schemes/known/smrt-fmm-schemes/5x5x7_m127_cr441_cn1516_ZT_reduced.json",
+          "path": "schemes/status/ZT/5x5x7_m127_ZT_v8.json"
         },
         {
           "rank": 127,
@@ -32190,6 +32811,15 @@
         {
           "rank": 144,
           "omega": 2.8139952492958744,
+          "complexity": 1714,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 13, "v": 5, "w": 5},
+          "source": "schemes/known/smrt-fmm-schemes/5x5x8_m144_cr508_cn1714_ZT_reduced.json",
+          "path": "schemes/status/ZT/5x5x8_m144_ZT_v8.json"
+        },
+        {
+          "rank": 144,
+          "omega": 2.8139952492958744,
           "complexity": 1872,
           "values": [-1, 0, 1],
           "buds_count": {"u": 11, "v": 5, "w": 5},
@@ -32622,6 +33252,15 @@
           "buds_count": {"u": 18, "v": 0, "w": 0},
           "source": "schemes/results/serendipitous_base/5x5x12_m204_4bc13589b5dd63c6face241aded4891b28516621_ZT.json",
           "path": "schemes/status/ZT/5x5x12_m204_ZT_v2.json"
+        },
+        {
+          "rank": 204,
+          "omega": 2.7971543536982986,
+          "complexity": 2496,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 18, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/5x5x12_m204_cr781_cn2496_ZT_reduced.json",
+          "path": "schemes/status/ZT/5x5x12_m204_ZT_v3.json"
         },
         {
           "rank": 206,
@@ -33830,6 +34469,15 @@
         {
           "rank": 130,
           "omega": 2.8120016727779036,
+          "complexity": 1486,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 9, "v": 7, "w": 9},
+          "source": "schemes/known/smrt-fmm-schemes/5x6x6_m130_cr458_cn1486_ZT_reduced.json",
+          "path": "schemes/status/ZT/5x6x6_m130_ZT_v7.json"
+        },
+        {
+          "rank": 130,
+          "omega": 2.8120016727779036,
           "complexity": 1662,
           "values": [-1, 0, 1],
           "buds_count": {"u": 7, "v": 4, "w": 9},
@@ -34294,6 +34942,15 @@
         {
           "rank": 150,
           "omega": 2.811221916884062,
+          "complexity": 1933,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 9, "v": 6, "w": 6},
+          "source": "schemes/known/smrt-fmm-schemes/5x6x7_m150_cr534_cn1933_ZT_reduced.json",
+          "path": "schemes/status/ZT/5x6x7_m150_ZT_v7.json"
+        },
+        {
+          "rank": 150,
+          "omega": 2.811221916884062,
           "complexity": 1994,
           "values": [-1, 0, 1],
           "buds_count": {"u": 8, "v": 5, "w": 5},
@@ -34456,6 +35113,15 @@
           "buds_count": {"u": 15, "v": 5, "w": 6},
           "source": "schemes/known/smrt-fmm-schemes/5x6x8_m170_cr623_cn2033_ZT_reduced.json",
           "path": "schemes/status/ZT/5x6x8_m170_ZT_v8.json"
+        },
+        {
+          "rank": 170,
+          "omega": 2.811240719677925,
+          "complexity": 2033,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 15, "v": 5, "w": 6},
+          "source": "schemes/known/smrt-fmm-schemes/5x6x8_m170_cr614_cn2033_ZT_reduced.json",
+          "path": "schemes/status/ZT/5x6x8_m170_ZT_v9.json"
         },
         {
           "rank": 170,
@@ -35207,6 +35873,15 @@
         {
           "rank": 176,
           "omega": 2.819618965599968,
+          "complexity": 2193,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 11, "v": 13, "w": 9},
+          "source": "schemes/known/smrt-fmm-schemes/5x7x7_m176_cr639_cn2193_ZT_reduced.json",
+          "path": "schemes/status/ZT/5x7x7_m176_ZT_v11.json"
+        },
+        {
+          "rank": 176,
+          "omega": 2.819618965599968,
           "complexity": 2535,
           "values": [-1, 0, 1],
           "buds_count": {"u": 14, "v": 10, "w": 8},
@@ -35316,6 +35991,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 204,
+          "omega": 2.8314029635745808,
+          "complexity": 2406,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 24, "v": 4, "w": 13},
+          "source": "schemes/known/smrt-fmm-schemes/5x7x8_m204_cr777_cn2406_ZT_reduced.json",
+          "path": "schemes/status/ZT/5x7x8_m204_ZT_v6.json"
+        },
         {
           "rank": 204,
           "omega": 2.8314029635745808,
@@ -35891,6 +36575,15 @@
           "source": "schemes/results/addition_reduced_ZT/5x8x8_m230_cr974_fv447_cn2747_ZT_reduced.json",
           "path": "schemes/status/ZT/5x8x8_m230_ZT_v2.json",
           "duplicates": ["schemes/results/addition_reduced_ZT/5x8x8_m230_cr924_cn2747_ZT_reduced.json"]
+        },
+        {
+          "rank": 230,
+          "omega": 2.8282472384365986,
+          "complexity": 2823,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 22, "v": 3, "w": 25},
+          "source": "schemes/known/smrt-fmm-schemes/5x8x8_m230_cr893_cn2823_ZT_reduced.json",
+          "path": "schemes/status/ZT/5x8x8_m230_ZT_v7.json"
         },
         {
           "rank": 230,
@@ -39327,6 +40020,15 @@
         {
           "rank": 183,
           "omega": 2.8264144835173233,
+          "complexity": 2143,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 16, "v": 28, "w": 20},
+          "source": "schemes/known/smrt-fmm-schemes/6x6x7_m183_cr646_cn2143_ZT_reduced.json",
+          "path": "schemes/status/ZT/6x6x7_m183_ZT_v5.json"
+        },
+        {
+          "rank": 183,
+          "omega": 2.8264144835173233,
           "complexity": 2175,
           "values": [-1, 0, 1],
           "buds_count": {"u": 15, "v": 24, "w": 16},
@@ -39460,6 +40162,15 @@
           "buds_count": {"u": 0, "v": 0, "w": 0},
           "source": "schemes/known/stapleton/additions_reduced_ZT/6x6x9_m225_cr852_cn3804_ZT_reduced.json",
           "path": "schemes/status/ZT/6x6x9_m225_ZT_v3.json"
+        },
+        {
+          "rank": 225,
+          "omega": 2.810763211034145,
+          "complexity": 5171,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 0, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/6x6x9_m225_cr828_cn5171_ZT_reduced.json",
+          "path": "schemes/status/ZT/6x6x9_m225_ZT_v4.json"
         }
       ]
     }
@@ -39876,6 +40587,15 @@
           "path": "schemes/status/ZT/6x7x7_m212_ZT_v2.json"
         },
         {
+          "rank": 212,
+          "omega": 2.8274009483182905,
+          "complexity": 2623,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 14, "v": 16, "w": 15},
+          "source": "schemes/known/smrt-fmm-schemes/6x7x7_m212_cr766_cn2623_ZT_reduced.json",
+          "path": "schemes/status/ZT/6x7x7_m212_ZT_v6.json"
+        },
+        {
           "rank": 213,
           "omega": 2.8298848886675345,
           "complexity": 2378,
@@ -39929,6 +40649,15 @@
           "source": "schemes/results/ZT/6x7x8_m238_ZT.json",
           "path": "schemes/status/ZT/6x7x8_m238_ZT.json",
           "duplicates": ["schemes/results/ZT/6x7x8_m238_ZT.m", "schemes/results/addition_reduced_ZT/6x7x8_m238_cr983_cn2644_ZT_reduced.json"]
+        },
+        {
+          "rank": 238,
+          "omega": 2.822158898046272,
+          "complexity": 2991,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 18, "v": 10, "w": 11},
+          "source": "schemes/known/smrt-fmm-schemes/6x7x8_m238_cr902_cn2991_ZT_reduced.json",
+          "path": "schemes/status/ZT/6x7x8_m238_ZT_v5.json"
         },
         {
           "rank": 238,
@@ -43758,6 +44487,15 @@
           "buds_count": {"u": 13, "v": 13, "w": 13},
           "source": "schemes/known/stapleton/additions_reduced_ZT/7x7x7_m250_cr982_cn2921_ZT_reduced.json",
           "path": "schemes/status/ZT/7x7x7_m250_ZT_v3.json"
+        },
+        {
+          "rank": 250,
+          "omega": 2.8374696131487704,
+          "complexity": 2927,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 12, "v": 12, "w": 13},
+          "source": "schemes/known/smrt-fmm-schemes/7x7x7_m250_cr965_cn2927_ZT_reduced.json",
+          "path": "schemes/status/ZT/7x7x7_m250_ZT_v4.json"
         }
       ]
     }
@@ -43832,6 +44570,15 @@
           "buds_count": {"u": 19, "v": 9, "w": 8},
           "source": "schemes/known/smrt-fmm-schemes/7x7x8_m278_cr1079_cn3706_ZT_reduced.json",
           "path": "schemes/status/ZT/7x7x8_m278_ZT_v4.json"
+        },
+        {
+          "rank": 278,
+          "omega": 2.8273527093670956,
+          "complexity": 4215,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 19, "v": 9, "w": 9},
+          "source": "schemes/known/smrt-fmm-schemes/7x7x8_m278_cr1042_cn4215_ZT_reduced.json",
+          "path": "schemes/status/ZT/7x7x8_m278_ZT_v5.json"
         },
         {
           "rank": 279,
@@ -44435,6 +45182,15 @@
           "buds_count": {"u": 17, "v": 1, "w": 14},
           "source": "schemes/known/smrt-fmm-schemes/7x8x8_m310_cr1257_cn4241_ZT_reduced.json",
           "path": "schemes/status/ZT/7x8x8_m310_ZT_v4.json"
+        },
+        {
+          "rank": 310,
+          "omega": 2.81904992310929,
+          "complexity": 4857,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 18, "v": 2, "w": 17},
+          "source": "schemes/known/smrt-fmm-schemes/7x8x8_m310_cr1203_cn4857_ZT_reduced.json",
+          "path": "schemes/status/ZT/7x8x8_m310_ZT_v5.json"
         }
       ]
     }
@@ -47778,6 +48534,24 @@
           "source": "schemes/known/stapleton/additions_reduced_ZT/8x8x8_m343_cr1305_cn6866_ZT_reduced.json",
           "path": "schemes/status/ZT/8x8x8_m343_ZT_v3.json",
           "duplicates": ["schemes/results/addition_reduced_ZT/8x8x8_m343_cr1304_cn6866_ZT_reduced.json"]
+        },
+        {
+          "rank": 343,
+          "omega": 2.807354922057604,
+          "complexity": 7230,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 0, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/8x8x8_m343_cr1272_cn7230_ZT_reduced.json",
+          "path": "schemes/status/ZT/8x8x8_m343_ZT_v4.json"
+        },
+        {
+          "rank": 343,
+          "omega": 2.807354922057604,
+          "complexity": 7258,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 0, "v": 0, "w": 0},
+          "source": "schemes/known/smrt-fmm-schemes/8x8x8_m343_cr1256_cn7258_ZT_reduced.json",
+          "path": "schemes/status/ZT/8x8x8_m343_ZT_v5.json"
         }
       ]
     }

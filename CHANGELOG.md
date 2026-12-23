@@ -1,5 +1,9 @@
 # Changelog
 
+## 23/12/2026
+* Add new [@lclarko](https://github.com/lclarko) schemes from [lclarko/smrt-fmm-schemes](https://github.com/lclarko/smrt-fmm-schemes);
+
+
 ## 20/12/2026
 * Add new [@alemorosini](https://github.com/alemorosini) schemes from [paradigma-inc/matmul](https://github.com/paradigma-inc/matmul);
 * Add `Z` and `ZT` schemes by merging existing ones
