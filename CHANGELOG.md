@@ -1,5 +1,9 @@
 # Changelog
 
+## 26/12/2026
+* Add new [@DzialoC](https://github.com/DzialoC) schemes from [DzialoC/fmm-schemes](https://github.com/DzialoC/fmm-schemes);
+
+
 ## 23/12/2026
 * Add new [@lclarko](https://github.com/lclarko) schemes from [lclarko/smrt-fmm-schemes](https://github.com/lclarko/smrt-fmm-schemes);
 * Add new [@Ganador1](https://github.com/Ganador1) schemes from [FastMatrixMultiplication](https://github.com/Ganador1/FastMatrixMultiplication) fork;

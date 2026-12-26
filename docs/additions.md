@@ -61,8 +61,6 @@ the additions in the factor matrices, `ω` is the exponent of the recursive algo
 |  `2x6x9`   |  86  | `ZT` |          [276](../schemes/known/smrt-fmm-schemes/2x6x9_m86_cr276_cn660_ZT_reduced.json)           |  660  |  38 / 104 / 134   |   2.854   |     6.73     |
 |  `2x6x10`  |  94  | `ZT` |          [310](../schemes/known/smrt-fmm-schemes/2x6x10_m94_cr310_cn806_ZT_reduced.json)          |  806  |  38 / 122 / 150   |   2.847   |     7.08     |
 |  `2x7x7`   |  76  | `ZT` |          [314](../schemes/known/smrt-fmm-schemes/2x7x7_m76_cr314_cn1115_ZT_reduced.json)          | 1115  |  64 / 124 / 126   |   2.834   |     8.66     |
-|  `2x7x8`   |  88  | `ZT` |          [369](../schemes/known/smrt-fmm-schemes/2x7x8_m88_cr369_cn868_ZT_reduced.json)           |  868  |  78 / 143 / 148   |   2.847   |     8.58     |
-|  `2x8x8`   | 100  | `ZT` |          [406](../schemes/known/smrt-fmm-schemes/2x8x8_m100_cr406_cn678_ZT_reduced.json)          |  678  |  88 / 145 / 173   |   2.847   |     8.13     |
 |  `3x3x3`   |  23  | `ZT` |         [55](../schemes/results/addition_reduced_ZT/3x3x3_m23_cr55_cn122_ZT_reduced.json)         |  122  |   13 / 14 / 28    |   2.854   |     4.93     |
 |  `3x3x4`   |  29  | `ZT` |         [87](../schemes/results/addition_reduced_ZT/3x3x4_m29_cr87_cn164_ZT_reduced.json)         |  164  |   21 / 24 / 42    |   2.819   |     5.93     |
 |  `3x3x5`   |  36  | `ZT` |        [107](../schemes/results/addition_reduced_ZT/3x3x5_m36_cr107_cn228_ZT_reduced.json)        |  228  |   26 / 29 / 52    |   2.824   |     5.82     |
@@ -125,4 +123,3 @@ the additions in the factor matrices, `ω` is the exponent of the recursive algo
 |  `7x7x7`   | 250  | `ZT` |         [965](../schemes/known/smrt-fmm-schemes/7x7x7_m250_cr965_cn2927_ZT_reduced.json)          | 2927  |  254 / 255 / 456  |   2.837   |     5.80     |
 |  `7x7x8`   | 278  | `ZT` |        [1042](../schemes/known/smrt-fmm-schemes/7x7x8_m278_cr1042_cn4215_ZT_reduced.json)         | 4215  |  251 / 290 / 501  |   2.827   |     5.66     |
 |  `7x8x8`   | 310  | `ZT` |        [1203](../schemes/known/smrt-fmm-schemes/7x8x8_m310_cr1203_cn4857_ZT_reduced.json)         | 4857  |  298 / 356 / 549  |   2.819   |     5.78     |
-|  `8x8x8`   | 343  | `ZT` |        [1256](../schemes/known/smrt-fmm-schemes/8x8x8_m343_cr1256_cn7258_ZT_reduced.json)         | 7258  |  323 / 327 / 606  |   2.807   |     5.50     |

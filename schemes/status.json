@@ -6931,12 +6931,12 @@
     "ranks": {
       "Z": 85,
       "Q": 85,
-      "ZT": 88
+      "ZT": 85
     },
     "omegas": {
       "Z": 2.824617348231516,
       "Q": 2.824617348231516,
-      "ZT": 2.846670267348801
+      "ZT": 2.824617348231516
     },
     "schemes": {
       "Z": [
@@ -6960,6 +6960,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 85,
+          "omega": 2.824617348231516,
+          "complexity": 986,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 4, "v": 2, "w": 3},
+          "source": "schemes/known/DzialoC/ZT/2x7x8_m85_ZT.json",
+          "path": "schemes/status/ZT/2x7x8_m85_ZT.json"
+        },
         {
           "rank": 88,
           "omega": 2.846670267348801,
@@ -7132,12 +7141,12 @@
     "ranks": {
       "Z": 107,
       "Q": 107,
-      "ZT": 110
+      "ZT": 109
     },
     "omegas": {
       "Z": 2.8368071391097587,
       "Q": 2.8368071391097587,
-      "ZT": 2.853593985849619
+      "ZT": 2.848049786503169
     },
     "schemes": {
       "Z": [
@@ -7161,6 +7170,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 109,
+          "omega": 2.848049786503169,
+          "complexity": 1293,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 12, "v": 1, "w": 23},
+          "source": "schemes/known/DzialoC/ZT/2x7x10_m109_ZT.json",
+          "path": "schemes/status/ZT/2x7x10_m109_ZT.json"
+        },
         {
           "rank": 110,
           "omega": 2.853593985849619,
@@ -7367,12 +7385,12 @@
     "ranks": {
       "Q": 139,
       "Z": 139,
-      "ZT": 141
+      "ZT": 140
     },
     "omegas": {
       "Q": 2.844620057109781,
       "Z": 2.844620057109781,
-      "ZT": 2.8528556098904607
+      "ZT": 2.8487525399694285
     },
     "schemes": {
       "Q": [
@@ -7416,6 +7434,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 140,
+          "omega": 2.8487525399694285,
+          "complexity": 1526,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 21, "v": 2, "w": 10},
+          "source": "schemes/known/DzialoC/ZT/2x7x13_m140_ZT.json",
+          "path": "schemes/status/ZT/2x7x13_m140_ZT.json"
+        },
         {
           "rank": 141,
           "omega": 2.8528556098904607,
@@ -7461,12 +7488,12 @@
     "ranks": {
       "Q": 149,
       "Z": 149,
-      "ZT": 152
+      "ZT": 150
     },
     "omegas": {
       "Q": 2.8441668828817974,
       "Z": 2.8441668828817974,
-      "ZT": 2.8554971870838606
+      "ZT": 2.847968801890376
     },
     "schemes": {
       "Q": [
@@ -7502,6 +7529,15 @@
       ],
       "ZT": [
         {
+          "rank": 150,
+          "omega": 2.847968801890376,
+          "complexity": 1631,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 15, "v": 2, "w": 4},
+          "source": "schemes/known/DzialoC/ZT/2x7x14_m150_ZT.json",
+          "path": "schemes/status/ZT/2x7x14_m150_ZT.json"
+        },
+        {
           "rank": 152,
           "omega": 2.8554971870838606,
           "complexity": 2534,
@@ -7527,12 +7563,12 @@
     "ranks": {
       "Q": 158,
       "Z": 159,
-      "ZT": 164
+      "ZT": 161
     },
     "omegas": {
       "Q": 2.840373980106404,
       "Z": 2.8439137457593406,
-      "ZT": 2.8612851332390754
+      "ZT": 2.85092697451475
     },
     "schemes": {
       "Q": [
@@ -7586,6 +7622,15 @@
       ],
       "ZT": [
         {
+          "rank": 161,
+          "omega": 2.85092697451475,
+          "complexity": 2253,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 17, "v": 2, "w": 5},
+          "source": "schemes/known/DzialoC/ZT/2x7x15_m161_ZT.json",
+          "path": "schemes/status/ZT/2x7x15_m161_ZT.json"
+        },
+        {
           "rank": 164,
           "omega": 2.8612851332390754,
           "complexity": 2012,
@@ -7611,12 +7656,12 @@
     "ranks": {
       "Q": 168,
       "Z": 168,
-      "ZT": 175
+      "ZT": 170
     },
     "omegas": {
       "Q": 2.840520571913697,
       "Z": 2.840520571913697,
-      "ZT": 2.863150652001582
+      "ZT": 2.8470811216246004
     },
     "schemes": {
       "Q": [
@@ -7653,6 +7698,15 @@
       ],
       "ZT": [
         {
+          "rank": 170,
+          "omega": 2.8470811216246004,
+          "complexity": 1972,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 101, "v": 4, "w": 6},
+          "source": "schemes/known/DzialoC/ZT/2x7x16_m170_ZT.json",
+          "path": "schemes/status/ZT/2x7x16_m170_ZT.json"
+        },
+        {
           "rank": 175,
           "omega": 2.863150652001582,
           "complexity": 2071,
@@ -7676,17 +7730,26 @@
   },
   "2x8x8": {
     "ranks": {
-      "ZT": 100,
-      "Z": 100,
+      "ZT": 98,
+      "Z": 97,
       "Q": 96
     },
     "omegas": {
-      "ZT": 2.8473669384748823,
-      "Z": 2.8473669384748823,
+      "ZT": 2.8348756474779466,
+      "Z": 2.8285340752230548,
       "Q": 2.8221267860233525
     },
     "schemes": {
       "ZT": [
+        {
+          "rank": 98,
+          "omega": 2.8348756474779466,
+          "complexity": 1385,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 1, "v": 1, "w": 4},
+          "source": "schemes/known/DzialoC/ZT/2x8x8_m98_ZT.json",
+          "path": "schemes/status/ZT/2x8x8_m98_ZT.json"
+        },
         {
           "rank": 100,
           "omega": 2.8473669384748823,
@@ -7754,19 +7817,30 @@
           "source": "schemes/known/aviv-stack/2x8x8_m99_Q.json",
           "path": "schemes/status/Q/2x8x8_m99_Q.json"
         }
+      ],
+      "Z": [
+        {
+          "rank": 97,
+          "omega": 2.8285340752230548,
+          "complexity": 1263,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 2, "v": 0, "w": 3},
+          "source": "schemes/known/DzialoC/Z/2x8x8_m97_Z.json",
+          "path": "schemes/status/Z/2x8x8_m97_Z.json"
+        }
       ]
     }
   },
   "2x8x9": {
     "ranks": {
       "Q": 108,
-      "Z": 113,
-      "ZT": 113
+      "Z": 109,
+      "ZT": 109
     },
     "omegas": {
       "Q": 2.8263423260932212,
-      "Z": 2.853661214465938,
-      "ZT": 2.853661214465938
+      "Z": 2.8319059083946185,
+      "ZT": 2.8319059083946185
     },
     "schemes": {
       "Q": [
@@ -7811,6 +7885,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 109,
+          "omega": 2.8319059083946185,
+          "complexity": 1701,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 5, "v": 0, "w": 1},
+          "source": "schemes/known/DzialoC/ZT/2x8x9_m109_ZT.json",
+          "path": "schemes/status/ZT/2x8x9_m109_ZT.json"
+        },
         {
           "rank": 113,
           "omega": 2.853661214465938,
@@ -7931,17 +8014,26 @@
   },
   "2x8x11": {
     "ranks": {
-      "Z": 136,
+      "Z": 133,
       "Q": 131,
-      "ZT": 138
+      "ZT": 136
     },
     "omegas": {
-      "Z": 2.8504033029309106,
+      "Z": 2.8374611349235996,
       "Q": 2.8286698080177572,
-      "ZT": 2.8588737668769335
+      "ZT": 2.8504033029309106
     },
     "schemes": {
       "Z": [
+        {
+          "rank": 133,
+          "omega": 2.8374611349235996,
+          "complexity": 2494,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 6, "v": 0, "w": 2},
+          "source": "schemes/known/DzialoC/Z/2x8x11_m133_Z.json",
+          "path": "schemes/status/Z/2x8x11_m133_Z.json"
+        },
         {
           "rank": 136,
           "omega": 2.8504033029309106,
@@ -7971,6 +8063,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 136,
+          "omega": 2.8504033029309106,
+          "complexity": 1350,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 16, "v": 2, "w": 14},
+          "source": "schemes/known/DzialoC/ZT/2x8x11_m136_ZT.json",
+          "path": "schemes/status/ZT/2x8x11_m136_ZT.json"
+        },
         {
           "rank": 138,
           "omega": 2.8588737668769335,
@@ -8008,12 +8109,12 @@
     "ranks": {
       "Z": 144,
       "Q": 144,
-      "ZT": 150
+      "ZT": 148
     },
     "omegas": {
       "Z": 2.835844607311091,
       "Q": 2.835844607311091,
-      "ZT": 2.8591382052878647
+      "ZT": 2.8514788431492555
     },
     "schemes": {
       "Z": [
@@ -8037,6 +8138,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 148,
+          "omega": 2.8514788431492555,
+          "complexity": 1564,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 16, "v": 2, "w": 19},
+          "source": "schemes/known/DzialoC/ZT/2x8x12_m148_ZT.json",
+          "path": "schemes/status/ZT/2x8x12_m148_ZT.json"
+        },
         {
           "rank": 150,
           "omega": 2.8591382052878647,
@@ -8074,12 +8184,12 @@
     "ranks": {
       "Q": 156,
       "Z": 159,
-      "ZT": 163
+      "ZT": 160
     },
     "omegas": {
       "Q": 2.8383063119235605,
       "Z": 2.8490124809585704,
-      "ZT": 2.862977345404795
+      "ZT": 2.852536360087848
     },
     "schemes": {
       "Q": [
@@ -8133,6 +8243,15 @@
       ],
       "ZT": [
         {
+          "rank": 160,
+          "omega": 2.852536360087848,
+          "complexity": 1918,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 21, "v": 2, "w": 13},
+          "source": "schemes/known/DzialoC/ZT/2x8x13_m160_ZT.json",
+          "path": "schemes/status/ZT/2x8x13_m160_ZT.json"
+        },
+        {
           "rank": 163,
           "omega": 2.862977345404795,
           "complexity": 1184,
@@ -8168,12 +8287,12 @@
     "ranks": {
       "Q": 167,
       "Z": 167,
-      "ZT": 175
+      "ZT": 170
     },
     "omegas": {
       "Q": 2.8372109502592333,
       "Z": 2.8372109502592333,
-      "ZT": 2.863150652001582
+      "ZT": 2.8470811216246004
     },
     "schemes": {
       "Q": [
@@ -8218,6 +8337,15 @@
       ],
       "ZT": [
         {
+          "rank": 170,
+          "omega": 2.8470811216246004,
+          "complexity": 1976,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 97, "v": 4, "w": 8},
+          "source": "schemes/known/DzialoC/ZT/2x8x14_m170_ZT.json",
+          "path": "schemes/status/ZT/2x8x14_m170_ZT.json"
+        },
+        {
           "rank": 175,
           "omega": 2.863150652001582,
           "complexity": 1538,
@@ -8243,12 +8371,12 @@
     "ranks": {
       "Z": 179,
       "Q": 179,
-      "ZT": 188
+      "ZT": 182
     },
     "omegas": {
       "Z": 2.8394786876477447,
       "Q": 2.8394786876477447,
-      "ZT": 2.866331117268823
+      "ZT": 2.848576649474012
     },
     "schemes": {
       "Z": [
@@ -8272,6 +8400,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 182,
+          "omega": 2.848576649474012,
+          "complexity": 2592,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 13, "v": 1, "w": 8},
+          "source": "schemes/known/DzialoC/ZT/2x8x15_m182_ZT.json",
+          "path": "schemes/status/ZT/2x8x15_m182_ZT.json"
+        },
         {
           "rank": 188,
           "omega": 2.866331117268823,
@@ -8297,17 +8434,26 @@
   },
   "2x8x16": {
     "ranks": {
-      "ZT": 200,
+      "ZT": 194,
       "Z": 191,
       "Q": 191
     },
     "omegas": {
-      "ZT": 2.8664460711655213,
+      "ZT": 2.849967315820173,
       "Z": 2.8415358105134056,
       "Q": 2.8415358105134056
     },
     "schemes": {
       "ZT": [
+        {
+          "rank": 194,
+          "omega": 2.849967315820173,
+          "complexity": 2689,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 23, "v": 2, "w": 5},
+          "source": "schemes/known/DzialoC/ZT/2x8x16_m194_ZT.json",
+          "path": "schemes/status/ZT/2x8x16_m194_ZT.json"
+        },
         {
           "rank": 200,
           "omega": 2.8664460711655213,
@@ -8333,17 +8479,26 @@
   },
   "2x9x9": {
     "ranks": {
-      "ZT": 126,
+      "ZT": 123,
       "Z": 121,
       "Q": 121
     },
     "omegas": {
-      "ZT": 2.8518075658594326,
+      "ZT": 2.8375979765025603,
       "Z": 2.827931048136715,
       "Q": 2.827931048136715
     },
     "schemes": {
       "ZT": [
+        {
+          "rank": 123,
+          "omega": 2.8375979765025603,
+          "complexity": 2267,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 2, "v": 0, "w": 3},
+          "source": "schemes/known/DzialoC/ZT/2x9x9_m123_ZT.json",
+          "path": "schemes/status/ZT/2x9x9_m123_ZT.json"
+        },
         {
           "rank": 126,
           "omega": 2.8518075658594326,
@@ -8380,17 +8535,26 @@
   },
   "2x9x10": {
     "ranks": {
-      "Z": 139,
+      "Z": 136,
       "Q": 134,
       "ZT": 140
     },
     "omegas": {
-      "Z": 2.850672983515042,
+      "Z": 2.8380679987128485,
       "Q": 2.8295092414129868,
       "ZT": 2.854814259680692
     },
     "schemes": {
       "Z": [
+        {
+          "rank": 136,
+          "omega": 2.8380679987128485,
+          "complexity": 2484,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 2, "v": 1, "w": 1},
+          "source": "schemes/known/DzialoC/Z/2x9x10_m136_Z.json",
+          "path": "schemes/status/Z/2x9x10_m136_Z.json"
+        },
         {
           "rank": 139,
           "omega": 2.850672983515042,
@@ -8534,12 +8698,12 @@
     "ranks": {
       "Z": 160,
       "Q": 160,
-      "ZT": 168
+      "ZT": 167
     },
     "omegas": {
       "Z": 2.8325084378766348,
       "Q": 2.8325084378766348,
-      "ZT": 2.8597387469707747
+      "ZT": 2.856406733333322
     },
     "schemes": {
       "Z": [
@@ -8563,6 +8727,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 167,
+          "omega": 2.856406733333322,
+          "complexity": 2152,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 16, "v": 0, "w": 26},
+          "source": "schemes/known/DzialoC/ZT/2x9x12_m167_ZT.json",
+          "path": "schemes/status/ZT/2x9x12_m167_ZT.json"
+        },
         {
           "rank": 168,
           "omega": 2.8597387469707747,
@@ -8599,12 +8772,12 @@
   "2x9x13": {
     "ranks": {
       "Q": 174,
-      "ZT": 182,
+      "ZT": 180,
       "Z": 178
     },
     "omegas": {
       "Q": 2.837076969506452,
-      "ZT": 2.861796717571724,
+      "ZT": 2.85572017178115,
       "Z": 2.8495757302193123
     },
     "schemes": {
@@ -8638,6 +8811,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 180,
+          "omega": 2.85572017178115,
+          "complexity": 2436,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 10, "v": 0, "w": 15},
+          "source": "schemes/known/DzialoC/ZT/2x9x13_m180_ZT.json",
+          "path": "schemes/status/ZT/2x9x13_m180_ZT.json"
+        },
         {
           "rank": 182,
           "omega": 2.861796717571724,
@@ -8693,12 +8875,12 @@
   "2x9x14": {
     "ranks": {
       "Q": 187,
-      "ZT": 196,
+      "ZT": 194,
       "Z": 192
     },
     "omegas": {
       "Q": 2.838145783623152,
-      "ZT": 2.863648982035858,
+      "ZT": 2.8580843025699325,
       "Z": 2.852461957005025
     },
     "schemes": {
@@ -8732,6 +8914,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 194,
+          "omega": 2.8580843025699325,
+          "complexity": 3000,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 13, "v": 0, "w": 13},
+          "source": "schemes/known/DzialoC/ZT/2x9x14_m194_ZT.json",
+          "path": "schemes/status/ZT/2x9x14_m194_ZT.json"
+        },
         {
           "rank": 196,
           "omega": 2.863648982035858,
@@ -8777,12 +8968,12 @@
   "2x9x15": {
     "ranks": {
       "Q": 200,
-      "ZT": 210,
+      "ZT": 207,
       "Z": 205
     },
     "omegas": {
       "Q": 2.839184365890117,
-      "ZT": 2.8653293213043893,
+      "ZT": 2.857618896353852,
       "Z": 2.8524162798675996
     },
     "schemes": {
@@ -8816,6 +9007,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 207,
+          "omega": 2.857618896353852,
+          "complexity": 2788,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 40, "v": 0, "w": 10},
+          "source": "schemes/known/DzialoC/ZT/2x9x15_m207_ZT.json",
+          "path": "schemes/status/ZT/2x9x15_m207_ZT.json"
+        },
         {
           "rank": 210,
           "omega": 2.8653293213043893,
@@ -8863,12 +9063,12 @@
     "ranks": {
       "Q": 213,
       "Z": 218,
-      "ZT": 224
+      "ZT": 218
     },
     "omegas": {
       "Q": 2.8401887234682173,
       "Z": 2.8524806494816795,
-      "ZT": 2.866864109773088
+      "ZT": 2.8524806494816795
     },
     "schemes": {
       "Q": [
@@ -8942,6 +9142,15 @@
       ],
       "ZT": [
         {
+          "rank": 218,
+          "omega": 2.8524806494816795,
+          "complexity": 3406,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 113, "v": 0, "w": 10},
+          "source": "schemes/known/DzialoC/ZT/2x9x16_m218_ZT.json",
+          "path": "schemes/status/ZT/2x9x16_m218_ZT.json"
+        },
+        {
           "rank": 224,
           "omega": 2.866864109773088,
           "complexity": 2446,
@@ -8996,17 +9205,26 @@
   },
   "2x10x10": {
     "ranks": {
-      "ZT": 155,
-      "Z": 155,
+      "ZT": 154,
+      "Z": 151,
       "Q": 148
     },
     "omegas": {
-      "ZT": 2.855675548294954,
-      "Z": 2.855675548294954,
+      "ZT": 2.8520106973293533,
+      "Z": 2.8408716332240695,
       "Q": 2.829509027893455
     },
     "schemes": {
       "ZT": [
+        {
+          "rank": 154,
+          "omega": 2.8520106973293533,
+          "complexity": 2210,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 4, "v": 1, "w": 11},
+          "source": "schemes/known/DzialoC/ZT/2x10x10_m154_ZT.json",
+          "path": "schemes/status/ZT/2x10x10_m154_ZT.json"
+        },
         {
           "rank": 155,
           "omega": 2.855675548294954,
@@ -9045,22 +9263,42 @@
           "source": "schemes/known/aviv-stack/2x10x10_m154_Q.json",
           "path": "schemes/status/Q/2x10x10_m154_Q.json"
         }
+      ],
+      "Z": [
+        {
+          "rank": 151,
+          "omega": 2.8408716332240695,
+          "complexity": 3569,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 3, "v": 0, "w": 4},
+          "source": "schemes/known/DzialoC/Z/2x10x10_m151_Z.json",
+          "path": "schemes/status/Z/2x10x10_m151_Z.json"
+        }
       ]
     }
   },
   "2x10x11": {
     "ranks": {
-      "Z": 169,
+      "Z": 164,
       "Q": 162,
-      "ZT": 171
+      "ZT": 170
     },
     "omegas": {
-      "Z": 2.8533108770510243,
+      "Z": 2.8366065606104947,
       "Q": 2.8297817886997354,
-      "ZT": 2.859854622319944
+      "ZT": 2.856592372895789
     },
     "schemes": {
       "Z": [
+        {
+          "rank": 164,
+          "omega": 2.8366065606104947,
+          "complexity": 2847,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 3, "v": 0, "w": 2},
+          "source": "schemes/known/DzialoC/Z/2x10x11_m164_Z.json",
+          "path": "schemes/status/Z/2x10x11_m164_Z.json"
+        },
         {
           "rank": 169,
           "omega": 2.8533108770510243,
@@ -9081,6 +9319,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 170,
+          "omega": 2.856592372895789,
+          "complexity": 3160,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 12, "v": 1, "w": 8},
+          "source": "schemes/known/DzialoC/ZT/2x10x11_m170_ZT.json",
+          "path": "schemes/status/ZT/2x10x11_m170_ZT.json"
+        },
         {
           "rank": 171,
           "omega": 2.859854622319944,
@@ -9137,12 +9384,12 @@
     "ranks": {
       "Z": 176,
       "Q": 176,
-      "ZT": 186
+      "ZT": 184
     },
     "omegas": {
       "Z": 2.830226950192125,
       "Q": 2.830226950192125,
-      "ZT": 2.860476714561578
+      "ZT": 2.854559019787979
     },
     "schemes": {
       "Z": [
@@ -9175,6 +9422,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 184,
+          "omega": 2.854559019787979,
+          "complexity": 2090,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 2, "v": 0, "w": 0},
+          "source": "schemes/known/DzialoC/ZT/2x10x12_m184_ZT.json",
+          "path": "schemes/status/ZT/2x10x12_m184_ZT.json"
+        },
         {
           "rank": 186,
           "omega": 2.860476714561578,
@@ -9636,12 +9892,12 @@
     "ranks": {
       "Q": 193,
       "Z": 200,
-      "ZT": 205
+      "ZT": 203
     },
     "omegas": {
       "Q": 2.831458873576517,
       "Z": 2.8506271857243344,
-      "ZT": 2.8639124285414392
+      "ZT": 2.8586376314179742
     },
     "schemes": {
       "Q": [
@@ -9705,6 +9961,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 203,
+          "omega": 2.8586376314179742,
+          "complexity": 3814,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 9, "v": 3, "w": 11},
+          "source": "schemes/known/DzialoC/ZT/2x11x12_m203_ZT.json",
+          "path": "schemes/status/ZT/2x11x12_m203_ZT.json"
+        },
         {
           "rank": 205,
           "omega": 2.8639124285414392,
@@ -9964,12 +10229,12 @@
     "ranks": {
       "Q": 240,
       "Z": 248,
-      "ZT": 257
+      "ZT": 256
     },
     "omegas": {
       "Q": 2.835256780623989,
       "Z": 2.8522196874665466,
-      "ZT": 2.8706608510352054
+      "ZT": 2.868643997374835
     },
     "schemes": {
       "Q": [
@@ -10033,6 +10298,15 @@
       ],
       "ZT": [
         {
+          "rank": 256,
+          "omega": 2.868643997374835,
+          "complexity": 2537,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 88, "v": 4, "w": 34},
+          "source": "schemes/known/DzialoC/ZT/2x11x15_m256_ZT.json",
+          "path": "schemes/status/ZT/2x11x15_m256_ZT.json"
+        },
+        {
           "rank": 257,
           "omega": 2.8706608510352054,
           "complexity": 1831,
@@ -10059,12 +10333,12 @@
     "ranks": {
       "Q": 254,
       "ZT": 272,
-      "Z": 264
+      "Z": 259
     },
     "omegas": {
       "Q": 2.833057247902562,
       "ZT": 2.8680873157361573,
-      "Z": 2.85281369316901
+      "Z": 2.8430308260986767
     },
     "schemes": {
       "Q": [
@@ -10119,6 +10393,15 @@
         }
       ],
       "Z": [
+        {
+          "rank": 259,
+          "omega": 2.8430308260986767,
+          "complexity": 9585,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 19, "v": 0, "w": 5},
+          "source": "schemes/known/DzialoC/Z/2x11x16_m259_Z.json",
+          "path": "schemes/status/Z/2x11x16_m259_Z.json"
+        },
         {
           "rank": 264,
           "omega": 2.85281369316901,
@@ -10304,12 +10587,12 @@
     "ranks": {
       "Z": 253,
       "Q": 244,
-      "ZT": 260
+      "ZT": 259
     },
     "omegas": {
       "Z": 2.853679087385286,
       "Q": 2.834999060940057,
-      "ZT": 2.867754188343911
+      "ZT": 2.8657668259521554
     },
     "schemes": {
       "Z": [
@@ -10333,6 +10616,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 259,
+          "omega": 2.8657668259521554,
+          "complexity": 2486,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 44, "v": 2, "w": 67},
+          "source": "schemes/known/DzialoC/ZT/2x12x14_m259_ZT.json",
+          "path": "schemes/status/ZT/2x12x14_m259_ZT.json"
+        },
         {
           "rank": 260,
           "omega": 2.867754188343911,
@@ -10397,17 +10689,26 @@
   },
   "2x12x15": {
     "ranks": {
-      "Z": 270,
+      "Z": 267,
       "Q": 259,
-      "ZT": 279
+      "ZT": 278
     },
     "omegas": {
-      "Z": 2.853375643253333,
+      "Z": 2.847680891408093,
       "Q": 2.8321762741579537,
-      "ZT": 2.8700877957982716
+      "ZT": 2.868257722062804
     },
     "schemes": {
       "Z": [
+        {
+          "rank": 267,
+          "omega": 2.847680891408093,
+          "complexity": 10670,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 20, "v": 3, "w": 8},
+          "source": "schemes/known/DzialoC/Z/2x12x15_m267_Z.json",
+          "path": "schemes/status/Z/2x12x15_m267_Z.json"
+        },
         {
           "rank": 270,
           "omega": 2.853375643253333,
@@ -10428,6 +10729,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 278,
+          "omega": 2.868257722062804,
+          "complexity": 3326,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 52, "v": 1, "w": 24},
+          "source": "schemes/known/DzialoC/ZT/2x12x15_m278_ZT.json",
+          "path": "schemes/status/ZT/2x12x15_m278_ZT.json"
+        },
         {
           "rank": 279,
           "omega": 2.8700877957982716,
@@ -10494,12 +10804,12 @@
     "ranks": {
       "Q": 275,
       "Z": 275,
-      "ZT": 296
+      "ZT": 295
     },
     "omegas": {
       "Q": 2.831679628559121,
       "Z": 2.831679628559121,
-      "ZT": 2.8687789952277614
+      "ZT": 2.867072911579987
     },
     "schemes": {
       "Q": [
@@ -10563,6 +10873,15 @@
       ],
       "ZT": [
         {
+          "rank": 295,
+          "omega": 2.867072911579987,
+          "complexity": 3008,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 13, "v": 0, "w": 53},
+          "source": "schemes/known/DzialoC/ZT/2x12x16_m295_ZT.json",
+          "path": "schemes/status/ZT/2x12x16_m295_ZT.json"
+        },
+        {
           "rank": 296,
           "omega": 2.8687789952277614,
           "complexity": 3294,
@@ -10588,12 +10907,12 @@
   "2x13x13": {
     "ranks": {
       "ZT": 260,
-      "Z": 259,
+      "Z": 255,
       "Q": 245
     },
     "omegas": {
       "ZT": 2.864831428855296,
-      "Z": 2.862846091944773,
+      "Z": 2.854827341884851,
       "Q": 2.83421682189321
     },
     "schemes": {
@@ -10630,6 +10949,15 @@
       ],
       "Z": [
         {
+          "rank": 255,
+          "omega": 2.854827341884851,
+          "complexity": 7897,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 13, "v": 2, "w": 18},
+          "source": "schemes/known/DzialoC/Z/2x13x13_m255_Z.json",
+          "path": "schemes/status/Z/2x13x13_m255_Z.json"
+        },
+        {
           "rank": 259,
           "omega": 2.862846091944773,
           "complexity": 8933,
@@ -10644,13 +10972,13 @@
   "2x13x14": {
     "ranks": {
       "Q": 262,
-      "Z": 275,
-      "ZT": 282
+      "Z": 268,
+      "ZT": 280
     },
     "omegas": {
       "Q": 2.832728106851613,
-      "Z": 2.857363682754374,
-      "ZT": 2.8701508545845784
+      "Z": 2.844246787180112,
+      "ZT": 2.8665300565206553
     },
     "schemes": {
       "Q": [
@@ -10684,6 +11012,15 @@
       ],
       "Z": [
         {
+          "rank": 268,
+          "omega": 2.844246787180112,
+          "complexity": 9828,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 16, "v": 1, "w": 7},
+          "source": "schemes/known/DzialoC/Z/2x13x14_m268_Z.json",
+          "path": "schemes/status/Z/2x13x14_m268_Z.json"
+        },
+        {
           "rank": 275,
           "omega": 2.857363682754374,
           "complexity": 12761,
@@ -10713,6 +11050,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 280,
+          "omega": 2.8665300565206553,
+          "complexity": 3076,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 180, "v": 4, "w": 42},
+          "source": "schemes/known/DzialoC/ZT/2x13x14_m280_ZT.json",
+          "path": "schemes/status/ZT/2x13x14_m280_ZT.json"
+        },
         {
           "rank": 282,
           "omega": 2.8701508545845784,
@@ -10769,12 +11115,12 @@
     "ranks": {
       "Q": 279,
       "Z": 279,
-      "ZT": 303
+      "ZT": 300
     },
     "omegas": {
       "Q": 2.8315822731415814,
       "Z": 2.8315822731415814,
-      "ZT": 2.8730769064265096
+      "ZT": 2.8680735107903024
     },
     "schemes": {
       "Q": [
@@ -10830,6 +11176,15 @@
       ],
       "ZT": [
         {
+          "rank": 300,
+          "omega": 2.8680735107903024,
+          "complexity": 3466,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 54, "v": 4, "w": 42},
+          "source": "schemes/known/DzialoC/ZT/2x13x15_m300_ZT.json",
+          "path": "schemes/status/ZT/2x13x15_m300_ZT.json"
+        },
+        {
           "rank": 303,
           "omega": 2.8730769064265096,
           "complexity": 3046,
@@ -10875,12 +11230,12 @@
     "ranks": {
       "Q": 297,
       "Z": 305,
-      "ZT": 323
+      "ZT": 318
     },
     "omegas": {
       "Q": 2.8323806796821795,
       "Z": 2.845602877487721,
-      "ZT": 2.874127271055274
+      "ZT": 2.8663664910928635
     },
     "schemes": {
       "Q": [
@@ -10954,6 +11309,15 @@
       ],
       "ZT": [
         {
+          "rank": 318,
+          "omega": 2.8663664910928635,
+          "complexity": 3550,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 190, "v": 0, "w": 152},
+          "source": "schemes/known/DzialoC/ZT/2x13x16_m318_ZT.json",
+          "path": "schemes/status/ZT/2x13x16_m318_ZT.json"
+        },
+        {
           "rank": 323,
           "omega": 2.874127271055274,
           "complexity": 4087,
@@ -10988,17 +11352,26 @@
   },
   "2x14x14": {
     "ranks": {
-      "ZT": 301,
-      "Z": 296,
+      "ZT": 300,
+      "Z": 288,
       "Q": 280
     },
     "omegas": {
-      "ZT": 2.8672885654010156,
-      "Z": 2.8588728514995454,
+      "ZT": 2.8656166624522124,
+      "Z": 2.845107432268285,
       "Q": 2.830954204162137
     },
     "schemes": {
       "ZT": [
+        {
+          "rank": 300,
+          "omega": 2.8656166624522124,
+          "complexity": 3290,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 30, "v": 4, "w": 166},
+          "source": "schemes/known/DzialoC/ZT/2x14x14_m300_ZT.json",
+          "path": "schemes/status/ZT/2x14x14_m300_ZT.json"
+        },
         {
           "rank": 301,
           "omega": 2.8672885654010156,
@@ -11031,6 +11404,15 @@
       ],
       "Z": [
         {
+          "rank": 288,
+          "omega": 2.845107432268285,
+          "complexity": 8861,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 13, "v": 3, "w": 12},
+          "source": "schemes/known/DzialoC/Z/2x14x14_m288_Z.json",
+          "path": "schemes/status/Z/2x14x14_m288_Z.json"
+        },
+        {
           "rank": 296,
           "omega": 2.8588728514995454,
           "complexity": 12915,
@@ -11044,17 +11426,26 @@
   },
   "2x14x15": {
     "ranks": {
-      "Z": 309,
+      "Z": 306,
       "Q": 301,
-      "ZT": 326
+      "ZT": 319
     },
     "omegas": {
-      "Z": 2.847565980716021,
+      "Z": 2.8427204028000026,
       "Q": 2.834537881702301,
-      "ZT": 2.874165573131704
+      "ZT": 2.8633847635701453
     },
     "schemes": {
       "Z": [
+        {
+          "rank": 306,
+          "omega": 2.8427204028000026,
+          "complexity": 11198,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 11, "v": 9, "w": 10},
+          "source": "schemes/known/DzialoC/Z/2x14x15_m306_Z.json",
+          "path": "schemes/status/Z/2x14x15_m306_Z.json"
+        },
         {
           "rank": 309,
           "omega": 2.847565980716021,
@@ -11075,6 +11466,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 319,
+          "omega": 2.8633847635701453,
+          "complexity": 3903,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 28, "v": 3, "w": 96},
+          "source": "schemes/known/DzialoC/ZT/2x14x15_m319_ZT.json",
+          "path": "schemes/status/ZT/2x14x15_m319_ZT.json"
+        },
         {
           "rank": 326,
           "omega": 2.874165573131704,
@@ -11141,12 +11541,12 @@
     "ranks": {
       "Z": 331,
       "Q": 320,
-      "ZT": 344
+      "ZT": 338
     },
     "omegas": {
       "Z": 2.851260388919911,
       "Q": 2.834651777474808,
-      "ZT": 2.87019138978909
+      "ZT": 2.8615445308928944
     },
     "schemes": {
       "Z": [
@@ -11170,6 +11570,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 338,
+          "omega": 2.8615445308928944,
+          "complexity": 4036,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 180, "v": 0, "w": 172},
+          "source": "schemes/known/DzialoC/ZT/2x14x16_m338_ZT.json",
+          "path": "schemes/status/ZT/2x14x16_m338_ZT.json"
+        },
         {
           "rank": 344,
           "omega": 2.87019138978909,
@@ -11225,17 +11634,26 @@
   },
   "2x15x15": {
     "ranks": {
-      "ZT": 345,
+      "ZT": 343,
       "Z": 332,
       "Q": 322
     },
     "omegas": {
-      "ZT": 2.869524113010602,
+      "ZT": 2.8666691117424477,
       "Z": 2.8506628141708394,
       "Q": 2.8356445539230326
     },
     "schemes": {
       "ZT": [
+        {
+          "rank": 343,
+          "omega": 2.8666691117424477,
+          "complexity": 4875,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 30, "v": 3, "w": 46},
+          "source": "schemes/known/DzialoC/ZT/2x15x15_m343_ZT.json",
+          "path": "schemes/status/ZT/2x15x15_m343_ZT.json"
+        },
         {
           "rank": 345,
           "omega": 2.869524113010602,
@@ -11283,12 +11701,12 @@
     "ranks": {
       "Q": 343,
       "Z": 354,
-      "ZT": 373
+      "ZT": 364
     },
     "omegas": {
       "Q": 2.8367019923850596,
       "Z": 2.8520409426353206,
-      "ZT": 2.8774458589849488
+      "ZT": 2.865577346732003
     },
     "schemes": {
       "Q": [
@@ -11363,6 +11781,15 @@
       ],
       "ZT": [
         {
+          "rank": 364,
+          "omega": 2.865577346732003,
+          "complexity": 4693,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 124, "v": 6, "w": 45},
+          "source": "schemes/known/DzialoC/ZT/2x15x16_m364_ZT.json",
+          "path": "schemes/status/ZT/2x15x16_m364_ZT.json"
+        },
+        {
           "rank": 373,
           "omega": 2.8774458589849488,
           "complexity": 4177,
@@ -11406,17 +11833,26 @@
   },
   "2x16x16": {
     "ranks": {
-      "ZT": 392,
+      "ZT": 388,
       "Z": 377,
       "Q": 366
     },
     "omegas": {
-      "ZT": 2.871569948038403,
+      "ZT": 2.866637614062376,
       "Z": 2.8528069044228883,
       "Q": 2.8385666127613476
     },
     "schemes": {
       "ZT": [
+        {
+          "rank": 388,
+          "omega": 2.866637614062376,
+          "complexity": 5410,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 46, "v": 4, "w": 214},
+          "source": "schemes/known/DzialoC/ZT/2x16x16_m388_ZT.json",
+          "path": "schemes/status/ZT/2x16x16_m388_ZT.json"
+        },
         {
           "rank": 392,
           "omega": 2.871569948038403,
@@ -21001,12 +21437,12 @@
   "3x14x16": {
     "ranks": {
       "Q": 498,
-      "Z": 500,
+      "Z": 498,
       "ZT": 500
     },
     "omegas": {
       "Q": 2.8619141140836435,
-      "Z": 2.8637610552591988,
+      "Z": 2.8619141140836435,
       "ZT": 2.8637610552591988
     },
     "schemes": {
@@ -21041,6 +21477,15 @@
         }
       ],
       "Z": [
+        {
+          "rank": 498,
+          "omega": 2.8619141140836435,
+          "complexity": 18956,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 119, "v": 2, "w": 123},
+          "source": "schemes/known/DzialoC/Z/3x14x16_m498_Z.json",
+          "path": "schemes/status/Z/3x14x16_m498_Z.json"
+        },
         {
           "rank": 504,
           "omega": 2.8674328771281927,
@@ -27258,13 +27703,13 @@
   "4x8x10": {
     "ranks": {
       "Q": 224,
-      "ZT": 229,
-      "Z": 229
+      "ZT": 224,
+      "Z": 224
     },
     "omegas": {
       "Q": 2.814499776868095,
-      "ZT": 2.825981082285372,
-      "Z": 2.825981082285372
+      "ZT": 2.814499776868095,
+      "Z": 2.814499776868095
     },
     "schemes": {
       "Q": [
@@ -27279,6 +27724,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 224,
+          "omega": 2.814499776868095,
+          "complexity": 4522,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 0, "v": 0, "w": 0},
+          "source": "schemes/known/DzialoC/ZT/4x8x10_m224_ZT.json",
+          "path": "schemes/status/ZT/4x8x10_m224_ZT.json"
+        },
         {
           "rank": 229,
           "omega": 2.825981082285372,
@@ -27464,17 +27918,26 @@
   },
   "4x8x15": {
     "ranks": {
-      "ZT": 339,
+      "ZT": 336,
       "Z": 336,
       "Q": 336
     },
     "omegas": {
-      "ZT": 2.831001921348548,
+      "ZT": 2.8266825552735098,
       "Z": 2.8266825552735098,
       "Q": 2.8266825552735098
     },
     "schemes": {
       "ZT": [
+        {
+          "rank": 336,
+          "omega": 2.8266825552735098,
+          "complexity": 7549,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 91, "v": 0, "w": 0},
+          "source": "schemes/known/DzialoC/ZT/4x8x15_m336_ZT.json",
+          "path": "schemes/status/ZT/4x8x15_m336_ZT.json"
+        },
         {
           "rank": 339,
           "omega": 2.831001921348548,
@@ -28272,17 +28735,26 @@
   },
   "4x11x11": {
     "ranks": {
-      "Z": 340,
+      "Z": 336,
       "Q": 336,
       "ZT": 340
     },
     "omegas": {
-      "Z": 2.8286309742902023,
+      "Z": 2.822888029397544,
       "Q": 2.822888029397544,
       "ZT": 2.8286309742902023
     },
     "schemes": {
       "Z": [
+        {
+          "rank": 336,
+          "omega": 2.822888029397544,
+          "complexity": 11892,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 0, "v": 7, "w": 1},
+          "source": "schemes/known/DzialoC/Z/4x11x11_m336_Z.json",
+          "path": "schemes/status/Z/4x11x11_m336_Z.json"
+        },
         {
           "rank": 340,
           "omega": 2.8286309742902023,
@@ -28419,12 +28891,12 @@
     "ranks": {
       "Q": 396,
       "Z": 399,
-      "ZT": 401
+      "ZT": 399
     },
     "omegas": {
       "Q": 2.826248198082649,
       "Z": 2.829814290577535,
-      "ZT": 2.832176820563173
+      "ZT": 2.829814290577535
     },
     "schemes": {
       "Q": [
@@ -28479,6 +28951,15 @@
       ],
       "ZT": [
         {
+          "rank": 399,
+          "omega": 2.829814290577535,
+          "complexity": 6970,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 22, "v": 3, "w": 3},
+          "source": "schemes/known/DzialoC/ZT/4x11x13_m399_ZT.json",
+          "path": "schemes/status/ZT/4x11x13_m399_ZT.json"
+        },
+        {
           "rank": 401,
           "omega": 2.832176820563173,
           "complexity": 7291,
@@ -28515,12 +28996,12 @@
     "ranks": {
       "Q": 425,
       "Z": 425,
-      "ZT": 429
+      "ZT": 425
     },
     "omegas": {
       "Q": 2.8266494515703986,
       "Z": 2.8266494515703986,
-      "ZT": 2.83102469203217
+      "ZT": 2.8266494515703986
     },
     "schemes": {
       "Q": [
@@ -28565,6 +29046,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 425,
+          "omega": 2.8266494515703986,
+          "complexity": 7727,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 27, "v": 2, "w": 0},
+          "source": "schemes/known/DzialoC/ZT/4x11x14_m425_ZT.json",
+          "path": "schemes/status/ZT/4x11x14_m425_ZT.json"
+        },
         {
           "rank": 429,
           "omega": 2.83102469203217,
@@ -28611,12 +29101,12 @@
   "4x11x15": {
     "ranks": {
       "Q": 449,
-      "ZT": 457,
+      "ZT": 453,
       "Z": 453
     },
     "omegas": {
       "Q": 2.8219950477490325,
-      "ZT": 2.830155792084147,
+      "ZT": 2.8260934350388562,
       "Z": 2.8260934350388562
     },
     "schemes": {
@@ -28642,6 +29132,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 453,
+          "omega": 2.8260934350388562,
+          "complexity": 6811,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 74, "v": 1, "w": 24},
+          "source": "schemes/known/DzialoC/ZT/4x11x15_m453_ZT.json",
+          "path": "schemes/status/ZT/4x11x15_m453_ZT.json"
+        },
         {
           "rank": 457,
           "omega": 2.830155792084147,
@@ -28987,12 +29486,12 @@
   "4x12x15": {
     "ranks": {
       "Q": 480,
-      "ZT": 488,
+      "ZT": 486,
       "Z": 486
     },
     "omegas": {
       "Q": 2.8151164494062755,
-      "ZT": 2.8226534630048916,
+      "ZT": 2.820780856919343,
       "Z": 2.820780856919343
     },
     "schemes": {
@@ -29008,6 +29507,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 486,
+          "omega": 2.820780856919343,
+          "complexity": 6973,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 58, "v": 0, "w": 1},
+          "source": "schemes/known/DzialoC/ZT/4x12x15_m486_ZT.json",
+          "path": "schemes/status/ZT/4x12x15_m486_ZT.json"
+        },
         {
           "rank": 488,
           "omega": 2.8226534630048916,
@@ -29102,12 +29610,12 @@
   "4x13x13": {
     "ranks": {
       "Q": 457,
-      "ZT": 472,
+      "ZT": 468,
       "Z": 466
     },
     "omegas": {
       "Q": 2.8197522630560967,
-      "ZT": 2.834620880812415,
+      "ZT": 2.8307026315055315,
       "Z": 2.8287309303563988
     },
     "schemes": {
@@ -29132,6 +29640,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 468,
+          "omega": 2.8307026315055315,
+          "complexity": 9864,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 8, "v": 0, "w": 8},
+          "source": "schemes/known/DzialoC/ZT/4x13x13_m468_ZT.json",
+          "path": "schemes/status/ZT/4x13x13_m468_ZT.json"
+        },
         {
           "rank": 472,
           "omega": 2.834620880812415,
@@ -29160,12 +29677,12 @@
     "ranks": {
       "Q": 491,
       "Z": 495,
-      "ZT": 502
+      "ZT": 499
     },
     "omegas": {
       "Q": 2.8207106545565455,
       "Z": 2.8244040980190666,
-      "ZT": 2.830796381324644
+      "ZT": 2.8280678152562473
     },
     "schemes": {
       "Q": [
@@ -29220,6 +29737,15 @@
       ],
       "ZT": [
         {
+          "rank": 499,
+          "omega": 2.8280678152562473,
+          "complexity": 12662,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 9, "v": 0, "w": 8},
+          "source": "schemes/known/DzialoC/ZT/4x13x14_m499_ZT.json",
+          "path": "schemes/status/ZT/4x13x14_m499_ZT.json"
+        },
+        {
           "rank": 502,
           "omega": 2.830796381324644,
           "complexity": 13380,
@@ -29255,13 +29781,13 @@
   "4x13x15": {
     "ranks": {
       "Q": 520,
-      "ZT": 535,
-      "Z": 532
+      "ZT": 533,
+      "Z": 531
     },
     "omegas": {
       "Q": 2.8173386940124305,
-      "ZT": 2.830149933010221,
-      "Z": 2.8276166655397432
+      "ZT": 2.8284626718191697,
+      "Z": 2.8267690675260204
     },
     "schemes": {
       "Q": [
@@ -29317,6 +29843,15 @@
       ],
       "ZT": [
         {
+          "rank": 533,
+          "omega": 2.8284626718191697,
+          "complexity": 18106,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 67, "v": 7, "w": 20},
+          "source": "schemes/known/DzialoC/ZT/4x13x15_m533_ZT.json",
+          "path": "schemes/status/ZT/4x13x15_m533_ZT.json"
+        },
+        {
           "rank": 535,
           "omega": 2.830149933010221,
           "complexity": 18153,
@@ -29348,6 +29883,15 @@
       ],
       "Z": [
         {
+          "rank": 531,
+          "omega": 2.8267690675260204,
+          "complexity": 17427,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 7, "v": 18, "w": 0},
+          "source": "schemes/known/DzialoC/Z/4x13x15_m531_Z.json",
+          "path": "schemes/status/Z/4x13x15_m531_Z.json"
+        },
+        {
           "rank": 532,
           "omega": 2.8276166655397432,
           "complexity": 18119,
@@ -29362,12 +29906,12 @@
   "4x13x16": {
     "ranks": {
       "ZT": 560,
-      "Z": 560,
+      "Z": 552,
       "Q": 548
     },
     "omegas": {
       "ZT": 2.8233616048988,
-      "Z": 2.8233616048988,
+      "Z": 2.816941722675943,
       "Q": 2.8136968057064515
     },
     "schemes": {
@@ -29393,6 +29937,15 @@
         }
       ],
       "Z": [
+        {
+          "rank": 552,
+          "omega": 2.816941722675943,
+          "complexity": 25341,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 3, "v": 3, "w": 0},
+          "source": "schemes/known/DzialoC/Z/4x13x16_m552_Z.json",
+          "path": "schemes/status/Z/4x13x16_m552_Z.json"
+        },
         {
           "rank": 560,
           "omega": 2.8233616048988,
@@ -29497,13 +30050,13 @@
   "4x14x15": {
     "ranks": {
       "Q": 551,
-      "ZT": 572,
-      "Z": 565
+      "ZT": 568,
+      "Z": 554
     },
     "omegas": {
       "Q": 2.8121304403964293,
-      "ZT": 2.828795500418568,
-      "Z": 2.823309450232725
+      "ZT": 2.8256688909700123,
+      "Z": 2.8145496681574897
     },
     "schemes": {
       "Q": [
@@ -29548,6 +30101,15 @@
       ],
       "ZT": [
         {
+          "rank": 568,
+          "omega": 2.8256688909700123,
+          "complexity": 14664,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 19, "v": 4, "w": 16},
+          "source": "schemes/known/DzialoC/ZT/4x14x15_m568_ZT.json",
+          "path": "schemes/status/ZT/4x14x15_m568_ZT.json"
+        },
+        {
           "rank": 572,
           "omega": 2.828795500418568,
           "complexity": 7622,
@@ -29559,6 +30121,15 @@
         }
       ],
       "Z": [
+        {
+          "rank": 554,
+          "omega": 2.8145496681574897,
+          "complexity": 22891,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 3, "v": 3, "w": 0},
+          "source": "schemes/known/DzialoC/Z/4x14x15_m554_Z.json",
+          "path": "schemes/status/Z/4x14x15_m554_Z.json"
+        },
         {
           "rank": 565,
           "omega": 2.823309450232725,
@@ -29582,17 +30153,26 @@
   },
   "4x14x16": {
     "ranks": {
-      "ZT": 598,
-      "Z": 595,
+      "ZT": 595,
+      "Z": 581,
       "Q": 581
     },
     "omegas": {
-      "ZT": 2.821556397470386,
-      "Z": 2.819336895047828,
+      "ZT": 2.819336895047828,
+      "Z": 2.8088290144631705,
       "Q": 2.8088290144631705
     },
     "schemes": {
       "ZT": [
+        {
+          "rank": 595,
+          "omega": 2.819336895047828,
+          "complexity": 12810,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 28, "v": 14, "w": 21},
+          "source": "schemes/known/DzialoC/ZT/4x14x16_m595_ZT.json",
+          "path": "schemes/status/ZT/4x14x16_m595_ZT.json"
+        },
         {
           "rank": 598,
           "omega": 2.821556397470386,
@@ -29635,6 +30215,15 @@
       ],
       "Z": [
         {
+          "rank": 581,
+          "omega": 2.8088290144631705,
+          "complexity": 23361,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 2, "v": 9, "w": 1},
+          "source": "schemes/known/DzialoC/Z/4x14x16_m581_Z.json",
+          "path": "schemes/status/Z/4x14x16_m581_Z.json"
+        },
+        {
           "rank": 595,
           "omega": 2.819336895047828,
           "complexity": 16074,
@@ -29670,13 +30259,13 @@
   "4x15x15": {
     "ranks": {
       "ZT": 599,
-      "Z": 583,
-      "Q": 583
+      "Z": 582,
+      "Q": 582
     },
     "omegas": {
       "ZT": 2.8204456609587165,
-      "Z": 2.808505272592432,
-      "Q": 2.808505272592432
+      "Z": 2.8077481545426344,
+      "Q": 2.8077481545426344
     },
     "schemes": {
       "ZT": [
@@ -29701,6 +30290,15 @@
         }
       ],
       "Z": [
+        {
+          "rank": 582,
+          "omega": 2.8077481545426344,
+          "complexity": 24512,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 1, "v": 9, "w": 2},
+          "source": "schemes/known/DzialoC/Z/4x15x15_m582_Z.json",
+          "path": "schemes/status/Z/4x15x15_m582_Z.json"
+        },
         {
           "rank": 583,
           "omega": 2.808505272592432,
@@ -38366,12 +38964,12 @@
     "ranks": {
       "Q": 497,
       "Z": 501,
-      "ZT": 502
+      "ZT": 501
     },
     "omegas": {
       "Q": 2.8339880334260705,
       "Z": 2.8376470704209793,
-      "ZT": 2.838557264981504
+      "ZT": 2.8376470704209793
     },
     "schemes": {
       "Q": [
@@ -38416,6 +39014,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 501,
+          "omega": 2.8376470704209793,
+          "complexity": 8548,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 33, "v": 11, "w": 20},
+          "source": "schemes/known/DzialoC/ZT/5x11x13_m501_ZT.json",
+          "path": "schemes/status/ZT/5x11x13_m501_ZT.json"
+        },
         {
           "rank": 502,
           "omega": 2.838557264981504,
@@ -38463,12 +39070,12 @@
     "ranks": {
       "Q": 531,
       "Z": 535,
-      "ZT": 537
+      "ZT": 535
     },
     "omegas": {
       "Q": 2.832257000498726,
       "Z": 2.8356444296472105,
-      "ZT": 2.8373286585250606
+      "ZT": 2.8356444296472105
     },
     "schemes": {
       "Q": [
@@ -38513,6 +39120,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 535,
+          "omega": 2.8356444296472105,
+          "complexity": 8939,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 28, "v": 9, "w": 24},
+          "source": "schemes/known/DzialoC/ZT/5x11x14_m535_ZT.json",
+          "path": "schemes/status/ZT/5x11x14_m535_ZT.json"
+        },
         {
           "rank": 537,
           "omega": 2.8373286585250606,
@@ -38570,12 +39186,12 @@
     "ranks": {
       "Q": 568,
       "Z": 575,
-      "ZT": 577
+      "ZT": 576
     },
     "omegas": {
       "Q": 2.8332506368706705,
       "Z": 2.838722530895869,
-      "ZT": 2.84027369730484
+      "ZT": 2.839498787350002
     },
     "schemes": {
       "Q": [
@@ -38629,6 +39245,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 576,
+          "omega": 2.839498787350002,
+          "complexity": 10051,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 92, "v": 6, "w": 20},
+          "source": "schemes/known/DzialoC/ZT/5x11x15_m576_ZT.json",
+          "path": "schemes/status/ZT/5x11x15_m576_ZT.json"
+        },
         {
           "rank": 577,
           "omega": 2.84027369730484,
@@ -38897,12 +39522,12 @@
     "ranks": {
       "Q": 571,
       "Z": 579,
-      "ZT": 581
+      "ZT": 579
     },
     "omegas": {
       "Q": 2.828015902637879,
       "Z": 2.8342148202758644,
-      "ZT": 2.835751166687815
+      "ZT": 2.8342148202758644
     },
     "schemes": {
       "Q": [
@@ -38947,6 +39572,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 579,
+          "omega": 2.8342148202758644,
+          "complexity": 11230,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 10, "v": 0, "w": 32},
+          "source": "schemes/known/DzialoC/ZT/5x12x14_m579_ZT.json",
+          "path": "schemes/status/ZT/5x12x14_m579_ZT.json"
+        },
         {
           "rank": 581,
           "omega": 2.835751166687815,
@@ -39138,12 +39772,12 @@
     "ranks": {
       "Q": 584,
       "Z": 590,
-      "ZT": 592
+      "ZT": 591
     },
     "omegas": {
       "Q": 2.835546583459289,
       "Z": 2.840096684442542,
-      "ZT": 2.841603107776778
+      "ZT": 2.8408505333448777
     },
     "schemes": {
       "Q": [
@@ -39199,6 +39833,15 @@
       ],
       "ZT": [
         {
+          "rank": 591,
+          "omega": 2.8408505333448777,
+          "complexity": 11483,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 38, "v": 5, "w": 33},
+          "source": "schemes/known/DzialoC/ZT/5x13x13_m591_ZT.json",
+          "path": "schemes/status/ZT/5x13x13_m591_ZT.json"
+        },
+        {
           "rank": 592,
           "omega": 2.841603107776778,
           "complexity": 8488,
@@ -39235,12 +39878,12 @@
     "ranks": {
       "Q": 625,
       "Z": 629,
-      "ZT": 632
+      "ZT": 631
     },
     "omegas": {
       "Q": 2.834580169712631,
       "Z": 2.837389148432953,
-      "ZT": 2.8394841845238425
+      "ZT": 2.838786946181686
     },
     "schemes": {
       "Q": [
@@ -39295,6 +39938,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 631,
+          "omega": 2.838786946181686,
+          "complexity": 12913,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 64, "v": 0, "w": 48},
+          "source": "schemes/known/DzialoC/ZT/5x13x14_m631_ZT.json",
+          "path": "schemes/status/ZT/5x13x14_m631_ZT.json"
+        },
         {
           "rank": 632,
           "omega": 2.8394841845238425,
@@ -39388,12 +40040,12 @@
     "ranks": {
       "Q": 712,
       "Z": 716,
-      "ZT": 718
+      "ZT": 717
     },
     "omegas": {
       "Q": 2.8363756772072963,
       "Z": 2.838794969668511,
-      "ZT": 2.8399995522483565
+      "ZT": 2.8393976809664427
     },
     "schemes": {
       "Q": [
@@ -39447,6 +40099,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 717,
+          "omega": 2.8393976809664427,
+          "complexity": 13800,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 293, "v": 2, "w": 38},
+          "source": "schemes/known/DzialoC/ZT/5x13x16_m717_ZT.json",
+          "path": "schemes/status/ZT/5x13x16_m717_ZT.json"
+        },
         {
           "rank": 718,
           "omega": 2.8399995522483565,
@@ -39607,12 +40268,12 @@
     "ranks": {
       "Q": 759,
       "Z": 762,
-      "ZT": 769
+      "ZT": 767
     },
     "omegas": {
       "Q": 2.833751231773126,
       "Z": 2.8354367741955264,
-      "ZT": 2.839344040024639
+      "ZT": 2.8382313194739517
     },
     "schemes": {
       "Q": [
@@ -39657,6 +40318,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 767,
+          "omega": 2.8382313194739517,
+          "complexity": 12805,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 304, "v": 3, "w": 72},
+          "source": "schemes/known/DzialoC/ZT/5x14x16_m767_ZT.json",
+          "path": "schemes/status/ZT/5x14x16_m767_ZT.json"
+        },
         {
           "rank": 769,
           "omega": 2.839344040024639,
@@ -41390,12 +42060,12 @@
   "6x8x11": {
     "ranks": {
       "Q": 356,
-      "ZT": 357,
+      "ZT": 356,
       "Z": 356
     },
     "omegas": {
       "Q": 2.8113768548050433,
-      "ZT": 2.812719177909044,
+      "ZT": 2.8113768548050433,
       "Z": 2.8113768548050433
     },
     "schemes": {
@@ -41411,6 +42081,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 356,
+          "omega": 2.8113768548050433,
+          "complexity": 6892,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 1, "v": 2, "w": 1},
+          "source": "schemes/known/DzialoC/ZT/6x8x11_m356_ZT.json",
+          "path": "schemes/status/ZT/6x8x11_m356_ZT.json"
+        },
         {
           "rank": 357,
           "omega": 2.812719177909044,
@@ -47501,12 +48180,12 @@
   "7x12x14": {
     "ranks": {
       "Q": 765,
-      "ZT": 780,
+      "ZT": 777,
       "Z": 777
     },
     "omegas": {
       "Q": 2.8175363718706876,
-      "ZT": 2.8257761589606467,
+      "ZT": 2.8241409519204765,
       "Z": 2.8241409519204765
     },
     "schemes": {
@@ -47531,6 +48210,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 777,
+          "omega": 2.8241409519204765,
+          "complexity": 21670,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 70, "v": 0, "w": 0},
+          "source": "schemes/known/DzialoC/ZT/7x12x14_m777_ZT.json",
+          "path": "schemes/status/ZT/7x12x14_m777_ZT.json"
+        },
         {
           "rank": 780,
           "omega": 2.8257761589606467,
@@ -48288,17 +48976,26 @@
   },
   "7x15x15": {
     "ranks": {
-      "ZT": 1032,
+      "ZT": 1030,
       "Z": 1028,
       "Q": 1028
     },
     "omegas": {
-      "ZT": 2.8277277916373458,
+      "ZT": 2.826937301809471,
       "Z": 2.826145275557251,
       "Q": 2.826145275557251
     },
     "schemes": {
       "ZT": [
+        {
+          "rank": 1030,
+          "omega": 2.826937301809471,
+          "complexity": 30064,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 61, "v": 23, "w": 82},
+          "source": "schemes/known/DzialoC/ZT/7x15x15_m1030_ZT.json",
+          "path": "schemes/status/ZT/7x15x15_m1030_ZT.json"
+        },
         {
           "rank": 1032,
           "omega": 2.8277277916373458,
@@ -48529,13 +49226,13 @@
   "8x8x8": {
     "ranks": {
       "Q": 336,
-      "ZT": 343,
-      "Z": 343
+      "ZT": 336,
+      "Z": 336
     },
     "omegas": {
       "Q": 2.7974391409262536,
-      "ZT": 2.807354922057604,
-      "Z": 2.807354922057604
+      "ZT": 2.7974391409262536,
+      "Z": 2.7974391409262536
     },
     "schemes": {
       "Q": [
@@ -48550,6 +49247,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 336,
+          "omega": 2.7974391409262536,
+          "complexity": 6974,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 0, "v": 0, "w": 0},
+          "source": "schemes/known/DzialoC/ZT/8x8x8_m336_ZT.json",
+          "path": "schemes/status/ZT/8x8x8_m336_ZT.json"
+        },
         {
           "rank": 343,
           "omega": 2.807354922057604,
@@ -48869,12 +49575,12 @@
   "8x8x15": {
     "ranks": {
       "Q": 624,
-      "ZT": 639,
+      "ZT": 626,
       "Z": 624
     },
     "omegas": {
       "Q": 2.811801178962723,
-      "ZT": 2.822178774764559,
+      "ZT": 2.813199184126649,
       "Z": 2.811801178962723
     },
     "schemes": {
@@ -48900,6 +49606,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 626,
+          "omega": 2.813199184126649,
+          "complexity": 16283,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 3, "v": 4, "w": 0},
+          "source": "schemes/known/DzialoC/ZT/8x8x15_m626_ZT.json",
+          "path": "schemes/status/ZT/8x8x15_m626_ZT.json"
+        },
         {
           "rank": 639,
           "omega": 2.822178774764559,
@@ -48936,13 +49651,13 @@
   "8x8x16": {
     "ranks": {
       "Q": 665,
-      "ZT": 666,
-      "Z": 666
+      "ZT": 665,
+      "Z": 665
     },
     "omegas": {
       "Q": 2.8131631591165656,
-      "ZT": 2.813813510121379,
-      "Z": 2.813813510121379
+      "ZT": 2.8131631591165656,
+      "Z": 2.8131631591165656
     },
     "schemes": {
       "Q": [
@@ -48987,6 +49702,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 665,
+          "omega": 2.8131631591165656,
+          "complexity": 19008,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 0, "v": 28, "w": 0},
+          "source": "schemes/known/DzialoC/ZT/8x8x16_m665_ZT.json",
+          "path": "schemes/status/ZT/8x8x16_m665_ZT.json"
+        },
         {
           "rank": 666,
           "omega": 2.813813510121379,
@@ -50087,12 +50811,12 @@
   "8x11x12": {
     "ranks": {
       "Q": 676,
-      "ZT": 690,
+      "ZT": 685,
       "Z": 684
     },
     "omegas": {
       "Q": 2.807798855133722,
-      "ZT": 2.816631577654939,
+      "ZT": 2.8134977777384007,
       "Z": 2.8128682734785277
     },
     "schemes": {
@@ -50118,6 +50842,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 685,
+          "omega": 2.8134977777384007,
+          "complexity": 19982,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 22, "v": 22, "w": 2},
+          "source": "schemes/known/DzialoC/ZT/8x11x12_m685_ZT.json",
+          "path": "schemes/status/ZT/8x11x12_m685_ZT.json"
+        },
         {
           "rank": 690,
           "omega": 2.816631577654939,
@@ -50538,12 +51271,12 @@
     "ranks": {
       "Z": 856,
       "Q": 843,
-      "ZT": 859
+      "ZT": 856
     },
     "omegas": {
       "Z": 2.812115890065764,
       "Q": 2.805742480393729,
-      "ZT": 2.813572928337012
+      "ZT": 2.812115890065764
     },
     "schemes": {
       "Z": [
@@ -50567,6 +51300,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 856,
+          "omega": 2.812115890065764,
+          "complexity": 22282,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 21, "v": 6, "w": 6},
+          "source": "schemes/known/DzialoC/ZT/8x12x14_m856_ZT.json",
+          "path": "schemes/status/ZT/8x12x14_m856_ZT.json"
+        },
         {
           "rank": 859,
           "omega": 2.813572928337012,
@@ -50958,13 +51700,13 @@
   "8x13x16": {
     "ranks": {
       "Q": 1044,
-      "Z": 1064,
-      "ZT": 1064
+      "Z": 1056,
+      "ZT": 1056
     },
     "omegas": {
       "Q": 2.811446892103596,
-      "Z": 2.8191222137686185,
-      "ZT": 2.8191222137686185
+      "Z": 2.8160695403001785,
+      "ZT": 2.8160695403001785
     },
     "schemes": {
       "Q": [
@@ -51010,6 +51752,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 1056,
+          "omega": 2.8160695403001785,
+          "complexity": 48534,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 140, "v": 24, "w": 32},
+          "source": "schemes/known/DzialoC/ZT/8x13x16_m1056_ZT.json",
+          "path": "schemes/status/ZT/8x13x16_m1056_ZT.json"
+        },
         {
           "rank": 1064,
           "omega": 2.8191222137686185,
@@ -51328,17 +52079,26 @@
   },
   "8x15x15": {
     "ranks": {
-      "ZT": 1137,
+      "ZT": 1134,
       "Z": 1131,
       "Q": 1122
     },
     "omegas": {
-      "ZT": 2.8161333282210976,
+      "ZT": 2.815075895890273,
       "Z": 2.8140156624109296,
       "Q": 2.8108180056864556
     },
     "schemes": {
       "ZT": [
+        {
+          "rank": 1134,
+          "omega": 2.815075895890273,
+          "complexity": 23387,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 54, "v": 24, "w": 19},
+          "source": "schemes/known/DzialoC/ZT/8x15x15_m1134_ZT.json",
+          "path": "schemes/status/ZT/8x15x15_m1134_ZT.json"
+        },
         {
           "rank": 1137,
           "omega": 2.8161333282210976,
@@ -51417,12 +52177,12 @@
     "ranks": {
       "Q": 1176,
       "Z": 1176,
-      "ZT": 1203
+      "ZT": 1176
     },
     "omegas": {
       "Q": 2.8054757463900195,
       "Z": 2.8054757463900195,
-      "ZT": 2.8144834233404685
+      "ZT": 2.8054757463900195
     },
     "schemes": {
       "Q": [
@@ -51488,6 +52248,15 @@
       ],
       "ZT": [
         {
+          "rank": 1176,
+          "omega": 2.8054757463900195,
+          "complexity": 33592,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 0, "v": 0, "w": 0},
+          "source": "schemes/known/DzialoC/ZT/8x15x16_m1176_ZT.json",
+          "path": "schemes/status/ZT/8x15x16_m1176_ZT.json"
+        },
+        {
           "rank": 1203,
           "omega": 2.8144834233404685,
           "complexity": 32990,
@@ -51533,13 +52302,13 @@
   "8x16x16": {
     "ranks": {
       "Q": 1230,
-      "ZT": 1254,
-      "Z": 1254
+      "ZT": 1248,
+      "Z": 1248
     },
     "omegas": {
       "Q": 2.799393436425437,
-      "ZT": 2.806996808946011,
-      "Z": 2.806996808946011
+      "ZT": 2.8051096960533406,
+      "Z": 2.8051096960533406
     },
     "schemes": {
       "Q": [
@@ -51564,6 +52333,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 1248,
+          "omega": 2.8051096960533406,
+          "complexity": 58156,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 96, "v": 48, "w": 96},
+          "source": "schemes/known/DzialoC/ZT/8x16x16_m1248_ZT.json",
+          "path": "schemes/status/ZT/8x16x16_m1248_ZT.json"
+        },
         {
           "rank": 1254,
           "omega": 2.806996808946011,
@@ -52313,12 +53091,12 @@
   "9x10x11": {
     "ranks": {
       "Q": 640,
-      "ZT": 661,
+      "ZT": 654,
       "Z": 653
     },
     "omegas": {
       "Q": 2.8102687326994946,
-      "ZT": 2.824310648277573,
+      "ZT": 2.819680200114481,
       "Z": 2.8190146647545093
     },
     "schemes": {
@@ -52353,6 +53131,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 654,
+          "omega": 2.819680200114481,
+          "complexity": 16241,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 30, "v": 23, "w": 25},
+          "source": "schemes/known/DzialoC/ZT/9x10x11_m654_ZT.json",
+          "path": "schemes/status/ZT/9x10x11_m654_ZT.json"
+        },
         {
           "rank": 661,
           "omega": 2.824310648277573,
@@ -52883,13 +53670,13 @@
   "9x11x11": {
     "ranks": {
       "Q": 702,
-      "ZT": 721,
-      "Z": 721
+      "ZT": 717,
+      "Z": 717
     },
     "omegas": {
       "Q": 2.8116341615790783,
-      "ZT": 2.823090907827872,
-      "Z": 2.823090907827872
+      "ZT": 2.8207042563245377,
+      "Z": 2.8207042563245377
     },
     "schemes": {
       "Q": [
@@ -52951,6 +53738,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 717,
+          "omega": 2.8207042563245377,
+          "complexity": 19549,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 26, "v": 11, "w": 25},
+          "source": "schemes/known/DzialoC/ZT/9x11x11_m717_ZT.json",
+          "path": "schemes/status/ZT/9x11x11_m717_ZT.json"
+        },
         {
           "rank": 721,
           "omega": 2.823090907827872,
@@ -53150,12 +53946,12 @@
     "ranks": {
       "Z": 889,
       "Q": 882,
-      "ZT": 900
+      "ZT": 890
     },
     "omegas": {
       "Z": 2.8158408621180744,
       "Q": 2.8125625986843663,
-      "ZT": 2.82094062433215
+      "ZT": 2.8163070770797822
     },
     "schemes": {
       "Z": [
@@ -53201,6 +53997,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 890,
+          "omega": 2.8163070770797822,
+          "complexity": 18259,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 157, "v": 19, "w": 16},
+          "source": "schemes/known/DzialoC/ZT/9x11x14_m890_ZT.json",
+          "path": "schemes/status/ZT/9x11x14_m890_ZT.json"
+        },
         {
           "rank": 900,
           "omega": 2.82094062433215,
@@ -53909,12 +54714,12 @@
     "ranks": {
       "Z": 1039,
       "Q": 1024,
-      "ZT": 1043
+      "ZT": 1040
     },
     "omegas": {
       "Z": 2.8154831579837585,
       "Q": 2.8095886581443748,
-      "ZT": 2.8170406544722226
+      "ZT": 2.815873093523599
     },
     "schemes": {
       "Z": [
@@ -54000,6 +54805,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 1040,
+          "omega": 2.815873093523599,
+          "complexity": 22912,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 95, "v": 3, "w": 4},
+          "source": "schemes/known/DzialoC/ZT/9x13x14_m1040_ZT.json",
+          "path": "schemes/status/ZT/9x13x14_m1040_ZT.json"
+        },
         {
           "rank": 1043,
           "omega": 2.8170406544722226,
@@ -54252,12 +55066,12 @@
     "ranks": {
       "Z": 1114,
       "Q": 1101,
-      "ZT": 1125
+      "ZT": 1120
     },
     "omegas": {
       "Z": 2.815542759384949,
       "Q": 2.810831956278999,
-      "ZT": 2.81948608309522
+      "ZT": 2.8176984650854884
     },
     "schemes": {
       "Z": [
@@ -54323,6 +55137,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 1120,
+          "omega": 2.8176984650854884,
+          "complexity": 23009,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 81, "v": 0, "w": 12},
+          "source": "schemes/known/DzialoC/ZT/9x14x14_m1120_ZT.json",
+          "path": "schemes/status/ZT/9x14x14_m1120_ZT.json"
+        },
         {
           "rank": 1125,
           "omega": 2.81948608309522,
@@ -54438,12 +55261,12 @@
   "9x14x16": {
     "ranks": {
       "Q": 1242,
-      "ZT": 1257,
+      "ZT": 1256,
       "Z": 1256
     },
     "omegas": {
       "Q": 2.8090154017708717,
-      "ZT": 2.813748671666709,
+      "ZT": 2.8134348820384356,
       "Z": 2.8134348820384356
     },
     "schemes": {
@@ -54487,6 +55310,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 1256,
+          "omega": 2.8134348820384356,
+          "complexity": 46924,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 76, "v": 0, "w": 45},
+          "source": "schemes/known/DzialoC/ZT/9x14x16_m1256_ZT.json",
+          "path": "schemes/status/ZT/9x14x16_m1256_ZT.json"
+        },
         {
           "rank": 1257,
           "omega": 2.813748671666709,
@@ -56756,12 +57588,12 @@
   "11x12x12": {
     "ranks": {
       "Q": 968,
-      "ZT": 1002,
+      "ZT": 993,
       "Z": 991
     },
     "omegas": {
       "Q": 2.7994723270090938,
-      "ZT": 2.813528743883808,
+      "ZT": 2.809854894337098,
       "Z": 2.809033962145475
     },
     "schemes": {
@@ -56817,6 +57649,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 993,
+          "omega": 2.809854894337098,
+          "complexity": 29261,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 40, "v": 16, "w": 4},
+          "source": "schemes/known/DzialoC/ZT/11x12x12_m993_ZT.json",
+          "path": "schemes/status/ZT/11x12x12_m993_ZT.json"
+        },
         {
           "rank": 1002,
           "omega": 2.813528743883808,
@@ -56931,12 +57772,12 @@
     "ranks": {
       "Z": 1165,
       "Q": 1138,
-      "ZT": 1182
+      "ZT": 1165
     },
     "omegas": {
       "Z": 2.8159831748778936,
       "Q": 2.806630932090316,
-      "ZT": 2.821761067609137
+      "ZT": 2.8159831748778936
     },
     "schemes": {
       "Z": [
@@ -56960,6 +57801,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 1165,
+          "omega": 2.8159831748778936,
+          "complexity": 24043,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 128, "v": 20, "w": 28},
+          "source": "schemes/known/DzialoC/ZT/11x12x14_m1165_ZT.json",
+          "path": "schemes/status/ZT/11x12x14_m1165_ZT.json"
+        },
         {
           "rank": 1182,
           "omega": 2.821761067609137,
@@ -57411,17 +58261,26 @@
   },
   "11x13x16": {
     "ranks": {
-      "Z": 1458,
-      "Q": 1444,
-      "ZT": 1458
+      "Z": 1441,
+      "Q": 1441,
+      "ZT": 1442
     },
     "omegas": {
-      "Z": 2.825240906592982,
-      "Q": 2.8214989340326286,
-      "ZT": 2.825240906592982
+      "Z": 2.8206923637895107,
+      "Q": 2.8206923637895107,
+      "ZT": 2.8209614069628253
     },
     "schemes": {
       "Z": [
+        {
+          "rank": 1441,
+          "omega": 2.8206923637895107,
+          "complexity": 43741,
+          "values": [-2, -1, 0, 1, 2],
+          "buds_count": {"u": 66, "v": 28, "w": 41},
+          "source": "schemes/known/DzialoC/Z/11x13x16_m1441_Z.json",
+          "path": "schemes/status/Z/11x13x16_m1441_Z.json"
+        },
         {
           "rank": 1472,
           "omega": 2.82894711914168,
@@ -57464,6 +58323,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 1442,
+          "omega": 2.8209614069628253,
+          "complexity": 38248,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 79, "v": 30, "w": 44},
+          "source": "schemes/known/DzialoC/ZT/11x13x16_m1442_ZT.json",
+          "path": "schemes/status/ZT/11x13x16_m1442_ZT.json"
+        },
         {
           "rank": 1458,
           "omega": 2.825240906592982,
@@ -57912,13 +58780,13 @@
   "11x16x16": {
     "ranks": {
       "Q": 1714,
-      "ZT": 1749,
-      "Z": 1749
+      "ZT": 1740,
+      "Z": 1740
     },
     "omegas": {
       "Q": 2.812482787533757,
-      "ZT": 2.820117506456916,
-      "Z": 2.820117506456916
+      "ZT": 2.81816898489845,
+      "Z": 2.81816898489845
     },
     "schemes": {
       "Q": [
@@ -57942,6 +58810,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 1740,
+          "omega": 2.81816898489845,
+          "complexity": 97843,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 14, "v": 7, "w": 96},
+          "source": "schemes/known/DzialoC/ZT/11x16x16_m1740_ZT.json",
+          "path": "schemes/status/ZT/11x16x16_m1740_ZT.json"
+        },
         {
           "rank": 1749,
           "omega": 2.820117506456916,
@@ -58415,12 +59292,12 @@
   "12x13x14": {
     "ranks": {
       "Q": 1352,
-      "ZT": 1389,
+      "ZT": 1373,
       "Z": 1373
     },
     "omegas": {
       "Q": 2.8128839306995874,
-      "ZT": 2.823418222725739,
+      "ZT": 2.818897712552673,
       "Z": 2.818897712552673
     },
     "schemes": {
@@ -58456,6 +59333,15 @@
       ],
       "ZT": [
         {
+          "rank": 1373,
+          "omega": 2.818897712552673,
+          "complexity": 41534,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 125, "v": 41, "w": 56},
+          "source": "schemes/known/DzialoC/ZT/12x13x14_m1373_ZT.json",
+          "path": "schemes/status/ZT/12x13x14_m1373_ZT.json"
+        },
+        {
           "rank": 1389,
           "omega": 2.823418222725739,
           "complexity": 26698,
@@ -58482,12 +59368,12 @@
   "12x13x15": {
     "ranks": {
       "Q": 1415,
-      "ZT": 1450,
+      "ZT": 1448,
       "Z": 1443
     },
     "omegas": {
       "Q": 2.8054804796172133,
-      "ZT": 2.8149291728655195,
+      "ZT": 2.8143954222251186,
       "Z": 2.813057813566716
     },
     "schemes": {
@@ -58522,6 +59408,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 1448,
+          "omega": 2.8143954222251186,
+          "complexity": 37570,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 87, "v": 36, "w": 65},
+          "source": "schemes/known/DzialoC/ZT/12x13x15_m1448_ZT.json",
+          "path": "schemes/status/ZT/12x13x15_m1448_ZT.json"
+        },
         {
           "rank": 1450,
           "omega": 2.8149291728655195,
@@ -58567,12 +59462,12 @@
   "12x13x16": {
     "ranks": {
       "Q": 1509,
-      "ZT": 1518,
+      "ZT": 1517,
       "Z": 1516
     },
     "omegas": {
       "Q": 2.807000641823267,
-      "ZT": 2.8092811945379346,
+      "ZT": 2.809028468454275,
       "Z": 2.8087755757197073
     },
     "schemes": {
@@ -58608,6 +59503,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 1517,
+          "omega": 2.809028468454275,
+          "complexity": 42859,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 42, "v": 41, "w": 3},
+          "source": "schemes/known/DzialoC/ZT/12x13x16_m1517_ZT.json",
+          "path": "schemes/status/ZT/12x13x16_m1517_ZT.json"
+        },
         {
           "rank": 1518,
           "omega": 2.8092811945379346,
@@ -58674,12 +59578,12 @@
   "12x14x14": {
     "ranks": {
       "Q": 1442,
-      "ZT": 1484,
+      "ZT": 1472,
       "Z": 1470
     },
     "omegas": {
       "Q": 2.810936371923159,
-      "ZT": 2.8220313199103857,
+      "ZT": 2.8188937047543874,
       "Z": 2.8183682832225183
     },
     "schemes": {
@@ -58744,6 +59648,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 1472,
+          "omega": 2.8188937047543874,
+          "complexity": 33879,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 125, "v": 44, "w": 60},
+          "source": "schemes/known/DzialoC/ZT/12x14x14_m1472_ZT.json",
+          "path": "schemes/status/ZT/12x14x14_m1472_ZT.json"
+        },
         {
           "rank": 1484,
           "omega": 2.8220313199103857,
@@ -59071,13 +59984,13 @@
   "12x16x16": {
     "ranks": {
       "Q": 1815,
-      "ZT": 1848,
-      "Z": 1830
+      "ZT": 1824,
+      "Z": 1824
     },
     "omegas": {
       "Q": 2.8033980685416675,
-      "ZT": 2.810129693749257,
-      "Z": 2.8064729426176656
+      "ZT": 2.8052460282431815,
+      "Z": 2.8052460282431815
     },
     "schemes": {
       "Q": [
@@ -59102,6 +60015,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 1824,
+          "omega": 2.8052460282431815,
+          "complexity": 108254,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 0, "v": 0, "w": 96},
+          "source": "schemes/known/DzialoC/ZT/12x16x16_m1824_ZT.json",
+          "path": "schemes/status/ZT/12x16x16_m1824_ZT.json"
+        },
         {
           "rank": 1848,
           "omega": 2.810129693749257,
@@ -59778,14 +60700,14 @@
   },
   "13x16x16": {
     "ranks": {
-      "Q": 2022,
-      "ZT": 2038,
-      "Z": 2038
+      "Q": 2000,
+      "ZT": 2000,
+      "Z": 2000
     },
     "omegas": {
-      "Q": 2.8156806615250125,
-      "ZT": 2.8185962068899877,
-      "Z": 2.8185962068899877
+      "Q": 2.8116338912442878,
+      "ZT": 2.8116338912442878,
+      "Z": 2.8116338912442878
     },
     "schemes": {
       "Q": [
@@ -59800,6 +60722,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 2000,
+          "omega": 2.8116338912442878,
+          "complexity": 109194,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 16, "v": 0, "w": 86},
+          "source": "schemes/known/DzialoC/ZT/13x16x16_m2000_ZT.json",
+          "path": "schemes/status/ZT/13x16x16_m2000_ZT.json"
+        },
         {
           "rank": 2038,
           "omega": 2.8185962068899877,
@@ -59996,13 +60927,13 @@
   "14x14x16": {
     "ranks": {
       "Q": 1866,
-      "ZT": 1943,
-      "Z": 1943
+      "ZT": 1939,
+      "Z": 1939
     },
     "omegas": {
       "Q": 2.8065444810979248,
-      "ZT": 2.8216125066060633,
-      "Z": 2.8216125066060633
+      "ZT": 2.8208445758910163,
+      "Z": 2.8208445758910163
     },
     "schemes": {
       "Q": [
@@ -60095,6 +61026,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 1939,
+          "omega": 2.8208445758910163,
+          "complexity": 48746,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 149, "v": 56, "w": 42},
+          "source": "schemes/known/DzialoC/ZT/14x14x16_m1939_ZT.json",
+          "path": "schemes/status/ZT/14x14x16_m1939_ZT.json"
+        },
         {
           "rank": 1943,
           "omega": 2.8216125066060633,
@@ -60216,12 +61156,12 @@
   "14x15x16": {
     "ranks": {
       "Q": 2010,
-      "ZT": 2043,
+      "ZT": 2032,
       "Z": 2030
     },
     "omegas": {
       "Q": 2.810163002692251,
-      "ZT": 2.816179703289359,
+      "ZT": 2.8141850032595586,
       "Z": 2.813821170685582
     },
     "schemes": {
@@ -60246,6 +61186,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 2032,
+          "omega": 2.8141850032595586,
+          "complexity": 58562,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 72, "v": 152, "w": 80},
+          "source": "schemes/known/DzialoC/ZT/14x15x16_m2032_ZT.json",
+          "path": "schemes/status/ZT/14x15x16_m2032_ZT.json"
+        },
         {
           "rank": 2043,
           "omega": 2.816179703289359,
@@ -60273,13 +61222,13 @@
   "14x16x16": {
     "ranks": {
       "Q": 2110,
-      "ZT": 2170,
-      "Z": 2163
+      "ZT": 2142,
+      "Z": 2142
     },
     "omegas": {
       "Q": 2.8058004582291676,
-      "ZT": 2.816078469859459,
-      "Z": 2.814894112126342
+      "ZT": 2.811317904253037,
+      "Z": 2.811317904253037
     },
     "schemes": {
       "Q": [
@@ -60313,6 +61262,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 2142,
+          "omega": 2.811317904253037,
+          "complexity": 65870,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 79, "v": 0, "w": 79},
+          "source": "schemes/known/DzialoC/ZT/14x16x16_m2142_ZT.json",
+          "path": "schemes/status/ZT/14x16x16_m2142_ZT.json"
+        },
         {
           "rank": 2170,
           "omega": 2.816078469859459,
@@ -60464,12 +61422,12 @@
   "15x16x16": {
     "ranks": {
       "Q": 2173,
-      "ZT": 2302,
+      "ZT": 2274,
       "Z": 2265
     },
     "omegas": {
       "Q": 2.793039636209426,
-      "ZT": 2.814002201948033,
+      "ZT": 2.8095537913999857,
       "Z": 2.808112305754499
     },
     "schemes": {
@@ -60515,6 +61473,15 @@
       ],
       "ZT": [
         {
+          "rank": 2274,
+          "omega": 2.8095537913999857,
+          "complexity": 71442,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 47, "v": 0, "w": 47},
+          "source": "schemes/known/DzialoC/ZT/15x16x16_m2274_ZT.json",
+          "path": "schemes/status/ZT/15x16x16_m2274_ZT.json"
+        },
+        {
           "rank": 2302,
           "omega": 2.814002201948033,
           "complexity": 51980,
@@ -60541,13 +61508,13 @@
   "16x16x16": {
     "ranks": {
       "Q": 2228,
-      "ZT": 2401,
-      "Z": 2401
+      "ZT": 2352,
+      "Z": 2352
     },
     "omegas": {
       "Q": 2.7803833793350083,
-      "ZT": 2.807354922057604,
-      "Z": 2.807354922057604
+      "ZT": 2.7999180862090913,
+      "Z": 2.7999180862090913
     },
     "schemes": {
       "Q": [
@@ -60598,6 +61565,15 @@
         }
       ],
       "ZT": [
+        {
+          "rank": 2352,
+          "omega": 2.7999180862090913,
+          "complexity": 91304,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 0, "v": 0, "w": 0},
+          "source": "schemes/known/DzialoC/ZT/16x16x16_m2352_ZT.json",
+          "path": "schemes/status/ZT/16x16x16_m2352_ZT.json"
+        },
         {
           "rank": 2401,
           "omega": 2.807354922057604,
