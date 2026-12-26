@@ -2,6 +2,7 @@
 
 ## 26/12/2026
 * Add new [@DzialoC](https://github.com/DzialoC) schemes from [DzialoC/fmm-schemes](https://github.com/DzialoC/fmm-schemes);
+* Add `9x11x11` rank 716 `ZT` scheme from [@taiwancapex](https://github.com/taiwancapex);
 
 
 ## 23/12/2026

@@ -94,6 +94,7 @@ This research consolidates and analyzes schemes from several leading sources in 
 | smrt-fmm-schemes                    | Schemes from [smrt-fmm-schemes](https://github.com/lclarko/smrt-fmm-schemes) discovered by [@lclarko](https://github.com/lclarko)                                                                |
 | ganador1                            | Schemes from [FastMatrixMultiplication](https://github.com/Ganador1/FastMatrixMultiplication) fork discovered by [@Ganador1](https://github.com/Ganador1)                                        |
 | DzialoC                             | Schemes from [smrt-fmm-schemes](https://github.com/DzialoC/fmm-schemes) discovered by [@DzialoC](https://github.com/DzialoC)                                                                     |
+| taiwancapex                         | Schemes from [@taiwancapex](https://github.com/taiwancapex)                                                                                                                                      |
 
 
 ## Contributing
