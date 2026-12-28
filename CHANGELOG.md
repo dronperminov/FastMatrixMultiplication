@@ -3,6 +3,7 @@
 ## 29/12/2026
 * Add new [@Mizar-107](https://github.com/Mizar-107) schemes from [FastMatrixMultiplication](https://github.com/Mizar-107/FastMatrixMultiplication) fork;
 * Add `2x8x8` rank 97 `ZT` scheme from [@taiwancapex](https://github.com/taiwancapex);
+* Add new [@compxed](https://github.com/compxed) schemes from [compxed/fmm-4x4x6](https://github.com/compxed/fmm-4x4x6);
 
 
 ## 26/12/2026
