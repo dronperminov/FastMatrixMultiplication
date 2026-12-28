@@ -5,6 +5,11 @@
 * Add `2x8x8` rank 97 `ZT` scheme from [@taiwancapex](https://github.com/taiwancapex);
 * Add new [@compxed](https://github.com/compxed) schemes from [compxed/fmm-4x4x6](https://github.com/compxed/fmm-4x4x6);
 
+### Rank improvement
+* `5x6x13`: found [scheme](schemes/results/ZT/5x6x13_m270_ZT.json) with `270` multiplications;
+* `6x7x15`: found [scheme](schemes/results/ZT/6x7x15_m420_ZT.json) with `420` multiplications;
+* `7x7x15`: found [scheme](schemes/results/ZT/7x7x15_m483_ZT.json) with `483` multiplications;
+
 
 ## 26/12/2026
 * Add new [@DzialoC](https://github.com/DzialoC) schemes from [DzialoC/fmm-schemes](https://github.com/DzialoC/fmm-schemes);
