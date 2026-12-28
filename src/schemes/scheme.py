@@ -16,6 +16,12 @@ from src.utils.algebra import rank_z2
 from src.utils.utils import pretty_matrix
 
 
+def _mod_two(value: Union[int, Fraction]) -> int:
+    if value.denominator % 2 == 0:
+        raise ValueError("Cannot reduce a coefficient with even denominator modulo two")
+    return value.numerator % 2
+
+
 class Scheme:
     def __init__(self, n1: int, n2: int, n3: int, m: int, u: List[List[Union[int, Fraction]]], v: List[List[Union[int, Fraction]]], w: List[List[Union[int, Fraction]]], z2: bool, validate: bool = True) -> None:
         self.n = [n1, n2, n3]
@@ -24,9 +30,9 @@ class Scheme:
         self.z2 = z2
 
         assert len(u) == len(v) == len(w) == m
-        self.u = [[abs(u[index][i]) % 2 if z2 else u[index][i] for i in range(self.nn[0])] for index in range(self.m)]
-        self.v = [[abs(v[index][i]) % 2 if z2 else v[index][i] for i in range(self.nn[1])] for index in range(self.m)]
-        self.w = [[abs(w[index][i]) % 2 if z2 else w[index][i] for i in range(self.nn[2])] for index in range(self.m)]
+        self.u = [[_mod_two(u[index][i]) if z2 else u[index][i] for i in range(self.nn[0])] for index in range(self.m)]
+        self.v = [[_mod_two(v[index][i]) if z2 else v[index][i] for i in range(self.nn[1])] for index in range(self.m)]
+        self.w = [[_mod_two(w[index][i]) if z2 else w[index][i] for i in range(self.nn[2])] for index in range(self.m)]
 
         if validate:
             assert self.validate()
@@ -445,10 +451,9 @@ class Scheme:
         if den % 2 == 0:
             raise ValueError("den must be odd")
 
-        u = [[abs(int(self.u[index][i] * den)) % 2 for i in range(self.nn[0])] for index in range(self.m)]
-        v = [[abs(int(self.v[index][i] * den)) % 2 for i in range(self.nn[1])] for index in range(self.m)]
-        w = [[abs(int(self.w[index][i] * den)) % 2 for i in range(self.nn[2])] for index in range(self.m)]
-        return Scheme(n1=self.n[0], n2=self.n[1], n3=self.n[2], m=self.m, u=u, v=v, w=w, z2=True, validate=validate)
+        # Any odd scale is one modulo two. Reduce each fraction directly.
+        return Scheme(n1=self.n[0], n2=self.n[1], n3=self.n[2], m=self.m,
+                      u=self.u, v=self.v, w=self.w, z2=True, validate=validate)
 
     def show(self) -> None:
         print(f"n: {self.n[0]}{self.n[1]}{self.n[2]}, m: {self.m}")
