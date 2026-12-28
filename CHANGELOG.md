@@ -1,5 +1,9 @@
 # Changelog
 
+## 29/12/2026
+* Add new [@Mizar-107](https://github.com/Mizar-107) schemes from [FastMatrixMultiplication](https://github.com/Mizar-107/FastMatrixMultiplication) fork;
+
+
 ## 26/12/2026
 * Add new [@DzialoC](https://github.com/DzialoC) schemes from [DzialoC/fmm-schemes](https://github.com/DzialoC/fmm-schemes);
 * Add `9x11x11` rank 716 `ZT` scheme from [@taiwancapex](https://github.com/taiwancapex);
