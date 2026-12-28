@@ -7730,17 +7730,26 @@
   },
   "2x8x8": {
     "ranks": {
-      "ZT": 98,
+      "ZT": 97,
       "Z": 97,
       "Q": 96
     },
     "omegas": {
-      "ZT": 2.8348756474779466,
+      "ZT": 2.8285340752230548,
       "Z": 2.8285340752230548,
       "Q": 2.8221267860233525
     },
     "schemes": {
       "ZT": [
+        {
+          "rank": 97,
+          "omega": 2.8285340752230548,
+          "complexity": 1621,
+          "values": [-1, 0, 1],
+          "buds_count": {"u": 1, "v": 0, "w": 3},
+          "source": "schemes/known/taiwancapex/2x8x8_m97_ZT.json",
+          "path": "schemes/status/ZT/2x8x8_m97_ZT.json"
+        },
         {
           "rank": 98,
           "omega": 2.8348756474779466,
