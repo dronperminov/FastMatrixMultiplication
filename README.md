@@ -96,6 +96,7 @@ This research consolidates and analyzes schemes from several leading sources in 
 | DzialoC                             | Schemes from [smrt-fmm-schemes](https://github.com/DzialoC/fmm-schemes) discovered by [@DzialoC](https://github.com/DzialoC)                                                                     |
 | taiwancapex                         | Schemes from [@taiwancapex](https://github.com/taiwancapex)                                                                                                                                      |
 | compxed                             | Schemes from [compxed/fmm-4x4x6](https://github.com/compxed/fmm-4x4x6) discovered by [@compxed](https://github.com/compxed)                                                                      |
+| waydelyle                           | Schemes from [waydelyle/fmm-ternary-records](https://github.com/compxed/fmm-4x4x6) discovered by [@waydelyle](https://github.com/waydelyle)                                                      |
 
 
 ## Contributing
