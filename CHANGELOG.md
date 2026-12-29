@@ -7,6 +7,7 @@
 * Add new [@waydelyle](https://github.com/waydelyle) schemes from [waydelyle/fmm-ternary-records](https://github.com/waydelyle/fmm-ternary-records);
 
 ### Rank improvement
+* `3x4x8`: found [scheme](schemes/results/Q/3x4x8_m72_Q.json) with `72` multiplications;
 * `3x10x15`: found [scheme](schemes/results/Q/3x10x15_m330_c3509_Q.json) with `330` multiplications;
 * `3x15x15`: found [scheme](schemes/results/Q/3x15x15_m495_c5286_Q.json) with `495` multiplications;
 * `5x6x13`: found [scheme](schemes/results/ZT/5x6x13_m270_ZT.json) with `270` multiplications;
