@@ -6,9 +6,24 @@
 * Add new [@compxed](https://github.com/compxed) schemes from [compxed/fmm-4x4x6](https://github.com/compxed/fmm-4x4x6);
 
 ### Rank improvement
+* `3x10x15`: found [scheme](schemes/results/Q/3x10x15_m330_c3509_Q.json) with `330` multiplications;
+* `3x15x15`: found [scheme](schemes/results/Q/3x15x15_m495_c5286_Q.json) with `495` multiplications;
 * `5x6x13`: found [scheme](schemes/results/ZT/5x6x13_m270_ZT.json) with `270` multiplications;
 * `6x7x15`: found [scheme](schemes/results/ZT/6x7x15_m420_ZT.json) with `420` multiplications;
+* `6x8x16`: found [scheme](schemes/results/Q/6x8x16_m509_Q.json) with `509` multiplications;
+* `7x7x10`: found [scheme](schemes/results/Q/7x7x10_m344_Q.json) with `344` multiplications;
+* `7x7x11`: found [scheme](schemes/results/Q/7x7x11_m375_Q.json) with `375` multiplications;
+* `7x7x12`: found [scheme](schemes/results/Q/7x7x12_m400_Q.json) with `400` multiplications;
 * `7x7x15`: found [scheme](schemes/results/ZT/7x7x15_m483_ZT.json) with `483` multiplications;
+* `7x8x11`: found [scheme](schemes/results/Q/7x8x11_m421_Q.json) with `421` multiplications;
+* `7x8x12`: found [scheme](schemes/results/Q/7x8x12_m450_c14045_Q.json) with `450` multiplications;
+* `7x8x13`: found [scheme](schemes/results/Q/7x8x13_m494_Q.json) with `494` multiplications;
+* `8x8x11`: found [scheme](schemes/results/Q/8x8x11_m471_c14905_Q.json) with `471` multiplications;
+* `8x8x13`: found [scheme](schemes/results/Q/8x8x13_m556_c24435_Q.json) with `556` multiplications;
+* `8x12x14`: found [scheme](schemes/results/Q/8x12x14_m840_c38820_Q.json) with `840` multiplications;
+* `8x12x15`: found [scheme](schemes/results/Q/8x12x15_m903_c42262_Q.json) with `903` multiplications;
+* `12x14x16`: found [scheme](schemes/results/Q/12x14x16_m1616_c101198_Q.json) with `1616` multiplications;
+* `12x16x16`: found [scheme](schemes/results/Q/12x16x16_m1800_c159940_Q.json) with `1800` multiplications;
 
 
 ## 26/12/2026
