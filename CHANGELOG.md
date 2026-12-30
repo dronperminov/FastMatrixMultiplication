@@ -3,6 +3,7 @@
 ## 30/12/2026
 * Add new [@compxed](https://github.com/compxed) schemes from [compxed/fmm-4x4x6](https://github.com/compxed/fmm-4x4x6);
 * Add new [@waydelyle](https://github.com/waydelyle) schemes from [waydelyle/fmm-ternary-records](https://github.com/waydelyle/fmm-ternary-records);
+* Add new [@lclarko](https://github.com/lclarko) schemes from [lclarko/smrt-fmm-schemes](https://github.com/lclarko/smrt-fmm-schemes);
 
 ### Rank improvement
 * `7x11x12`: found [scheme](schemes/results/Q/7x11x12_m616_Q.json) with `616` multiplications;
